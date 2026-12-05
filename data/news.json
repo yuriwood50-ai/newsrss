@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+    "link": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral Vibe는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함 코드베이스 전반의 코드 작성, 테스트, 배포를 지원하며, 비동기 에이전트에 작업을 맡겨 팀이 오프라인인 동안에도 구현과 PR…",
+    "pubDate": "2026-12-05T20:32:55.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
+    "link": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "중고로 구매한 Telstra 5G Modem 2가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음 Tailscale 노드 등록은 구매자가 판매자에게 처음 문의한 날, 거래에 합…",
+    "pubDate": "2026-12-05T19:40:10.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+    "link": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 존재하던 약점임 발견한 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며, 대중에게 즉각적인 위협이 되지는…",
+    "pubDate": "2026-12-05T19:37:10.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218143",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -8,6 +38,16 @@
     "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한…",
     "pubDate": "2026-12-05T18:36:44.000Z",
     "collectedAt": "2026-12-05T13:08:16.133Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
+    "link": "https://news.hada.io/topic?id=38429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
+    "pubDate": "2026-12-05T18:31:20.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218144",
@@ -30,6 +70,36 @@
     "collectedAt": "2026-12-05T13:08:16.133Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+    "link": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다. thrift-mode는 서브에이전트 호…",
+    "pubDate": "2026-12-05T17:41:20.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "BetterSPICE, 무료 오픈소스 SPICE 회로 시뮬레이터",
+    "link": "https://news.hada.io/topic?id=38427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "회로를 그리는 동안 시뮬레이션이 실행되며, 배선 색상으로 전압을, 움직이는 점으로 전류를 보여줌. 같은 회로도에서 F5를 눌러 과도 응답, AC, DC, 잡음 분석을 실행할 수 있음 값을 수정해도 커패시터 전압과 인덕터 전류를 유지해 시뮬레이션을 재시작하지 않으며, 부품 허용오차에 따른…",
+    "pubDate": "2026-12-05T17:37:43.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "OpenSSH: 기본 생성 키 유형을 ECDSA NISTP384로 변경",
+    "link": "https://news.hada.io/topic?id=38426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenSSH의 ssh-keygen 기본 생성 키가 Ed25519에서 ECDSA NISTP384로 변경됨 DEFAULT_KEY_TYPE_NAME 값이 ed25519에서 ecdsa로 바뀜 ECDSA 키의 기본 비트 수인 DEFAULT_BITS_ECDSA는 256에서 384로 늘어남 같은…",
+    "pubDate": "2026-12-05T17:34:43.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218141",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -50,6 +120,16 @@
     "collectedAt": "2026-12-05T13:08:16.133Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+    "link": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Freehand는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claud…",
+    "pubDate": "2026-12-05T16:32:51.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218136",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -60,6 +140,26 @@
     "collectedAt": "2026-12-05T13:08:16.133Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=38424&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
+    "link": "https://news.hada.io/topic?id=38424&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다. 영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움…",
+    "pubDate": "2026-12-05T15:48:38.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+    "link": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제…",
+    "pubDate": "2026-12-05T15:35:15.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218137",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -68,6 +168,56 @@
     "summary": "찰스 3세 영국 국왕과 엔비디아, 오픈AI, 구글 딥마인드, 앤트로픽, 마이크로소프트, 아마존 등 주요 빅테크 기업들이 인간의 통제권과 책임을 핵심으로 하는 AI 개발 원칙을 발표했다. AI의 발전을 장려하되 중대한 결과를 초래하는 결정과 그에 따른 책임은 인간의 몫이라는 내용이다.찰스…",
     "pubDate": "2026-12-05T15:33:25.000Z",
     "collectedAt": "2026-12-05T13:08:16.133Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
+    "link": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다. 관심 있으시면 한번 플레이해 보세요. 저도 아직 클리어하지 못했습니다 ㅎㅎ",
+    "pubDate": "2026-12-05T15:00:11.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38421&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG",
+    "link": "https://news.hada.io/topic?id=38421&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Icewind Dale은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임 Black Isle은 전투 중심이라는 명확한 목표 아래 공식 개발 기간 10개월 만에 게임을 완성했으며, 각 디자이너가 담당 구역을 맡는 수평적 조…",
+    "pubDate": "2026-12-05T14:39:14.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38420&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+    "link": "https://news.hada.io/topic?id=38420&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+    "pubDate": "2026-12-05T14:36:14.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+    "link": "https://news.hada.io/topic?id=38419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "X에서 입소문을 탄 Jev, Griffin, Tacit, Truffle의 출시에는 유료 마케팅 대행사 Doomers AI가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이터를 통해 출시 소식을 퍼뜨리는 방식 Doomers AI의 공개 출시 대행 시작가는 10만 달러에서 현재 20만 달러…",
+    "pubDate": "2026-12-05T13:32:01.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38418&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Deno의 몰락",
+    "link": "https://news.hada.io/topic?id=38418&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Deno의 초기 기여자이자 세 번째 직원인 Kitson Kelly가 팀의 Cloudflare 합류를 계기로, 웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타임으로 자리 잡기 어려웠는지 돌아봄 Node.js 호환성은 기존 패키지 생태계와 함께 쓰이려면 필요했지만, 호환성을 높…",
+    "pubDate": "2026-12-05T13:02:39.000Z",
+    "collectedAt": "2026-12-05T21:49:15.036Z"
   },
   {
     "id": "https://news.hada.io/topic?id=38417&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -14847,156 +14997,6 @@
     "link": "https://www.hankyung.com/article/2026113099371",
     "summary": "",
     "pubDate": "2026-11-30T09:06:26.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099121",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망",
-    "link": "https://www.hankyung.com/article/2026113099121",
-    "summary": "",
-    "pubDate": "2026-11-30T09:05:58.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099351",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "VIG·글랜우드 '차기 리더' 줄줄이 독립",
-    "link": "https://www.hankyung.com/article/2026113099351",
-    "summary": "",
-    "pubDate": "2026-11-30T09:05:53.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099401",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "새도약기금 빚 탕감 15만명, 10년 이상 장기연체자 76%",
-    "link": "https://www.hankyung.com/article/2026113099401",
-    "summary": "",
-    "pubDate": "2026-11-30T09:04:52.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099361",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "[포토] 광주에 'NH금융허브' 개소",
-    "link": "https://www.hankyung.com/article/2026113099361",
-    "summary": "",
-    "pubDate": "2026-11-30T09:04:37.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099391",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "70년대생 은행장 시대…세대교체 신호탄",
-    "link": "https://www.hankyung.com/article/2026113099391",
-    "summary": "",
-    "pubDate": "2026-11-30T09:04:06.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099411",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "내년부터 카드포인트로 지역상품권 산다",
-    "link": "https://www.hankyung.com/article/2026113099411",
-    "summary": "",
-    "pubDate": "2026-11-30T09:03:41.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099441",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "차기 국민은행장 서기원 내정…5대銀 첫 70년대생 행장",
-    "link": "https://www.hankyung.com/article/2026113099441",
-    "summary": "",
-    "pubDate": "2026-11-30T09:03:22.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113098661",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "한식 셰프서 K전통주 선봉장으로…\"한국의 술 문화 알릴 것\"",
-    "link": "https://www.hankyung.com/article/2026113098661",
-    "summary": "",
-    "pubDate": "2026-11-30T09:03:00.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113098691",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "지재처, 연공서열 깬 파격 인사…비고시 출신 2명 서기관 특진",
-    "link": "https://www.hankyung.com/article/2026113098691",
-    "summary": "",
-    "pubDate": "2026-11-30T08:58:38.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099451",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[단독] GS '15조 AI센터' 꽂힌 앤트로픽…강원도에 무슨 일?",
-    "link": "https://www.hankyung.com/article/2026113099451",
-    "summary": "",
-    "pubDate": "2026-11-30T08:58:16.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "20261130000484",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "최태원 '한일 경제연대' 첫 결실…양국 의원연맹, 경협 특별결의 채택",
-    "link": "https://www.etnews.com/20261130000484",
-    "summary": "한일의원연맹과 일한의원연맹이 양국 경제계의 협력 강화 건의를 받아들여 특별결의문을 채택했다. 1972년 연맹 출범 이후 처음이다. 최태원 대한상공회의소 회장이 주창해 온 '한일 경제연대론'이 양국 입법부의 초당적 지지를 끌어내며 첫 결실을 맺었다. 대한상의에 따르면 양 연맹은 30일 일…",
-    "pubDate": "2026-11-30T08:57:58.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "20261130000481",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "차기 KB국민은행장에 서기원 부행장",
-    "link": "https://www.etnews.com/20261130000481",
-    "summary": "차기 KB국민은행장에 서기원 경영기획그룹 부행장이 내정됐다. 30일 KB금융지주는 계열사대표이사후보추천위원회를 열고 서 부행장을 차기 국민은행장 최종 후보로 추천했다. 서 후보는 1972년생으로 KB국민은행 구조화금융3부장, KB금융지주 이사회사무국장 상무, KB국민은행 전략본부장, 경…",
-    "pubDate": "2026-11-30T08:55:46.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099161",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "정부 '증시 살리기' 나서자…외국인 하루 새 3조 쓸어담았다",
-    "link": "https://www.hankyung.com/article/2026113099161",
-    "summary": "",
-    "pubDate": "2026-11-30T08:55:08.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026113099481",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "증안펀드 투입 초읽기…코스피 5200선 탈환",
-    "link": "https://www.hankyung.com/article/2026113099481",
-    "summary": "",
-    "pubDate": "2026-11-30T08:52:18.000Z",
-    "collectedAt": "2026-11-30T21:01:08.600Z"
-  },
-  {
-    "id": "20261130000478",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "LG유플러스 평촌2센터 사망사고 산재 인정…1년만에 중대재해 공시",
-    "link": "https://www.etnews.com/20261130000478",
-    "summary": "지난해 LG유플러스 IDC평촌2센터에서 발생한 근로자 사망 사고가 업무상 질병에 따른 산업재해로 인정됐다. LG유플러스는 사고 발생 약 1년 만에 이를 중대재해로 공시하고 고용노동부에 관련 보고서를 제출했다. LG유플러스는 지난해 11월 평촌2센터 사무동 5층에서 근로자 1명이 쓰러진…",
-    "pubDate": "2026-11-30T08:51:38.000Z",
     "collectedAt": "2026-11-30T21:01:08.600Z"
   }
 ]
