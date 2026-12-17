@@ -10,6 +10,26 @@
     "collectedAt": "2026-12-17T12:42:40.147Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+    "link": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "X.Org X 서버 26.1.0이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨 macOS용 XQuartz에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨 Rootless…",
+    "pubDate": "2026-12-17T17:38:55.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
+    "link": "https://news.hada.io/topic?id=39185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐 무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버에 가입해야 하는 일에 지친 탓이 큰 듯함 주제별 포럼과 IRC 채널은…",
+    "pubDate": "2026-12-17T17:35:55.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218581",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -28,6 +48,26 @@
     "summary": "국산 AI 반도체가 공공 CCTV 1만7600여 대에 적용돼 재난·사고 관제에 투입됐다. 공공 영상관제 현장에 국산 신경망처리장치(NPU)를 대규모로 도입한 첫 사례이다.과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 17일 '국산 NPU 기반 AI CCTV 전환' 사업 성과 보고회…",
     "pubDate": "2026-12-17T16:51:18.000Z",
     "collectedAt": "2026-12-17T12:42:40.147Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
+    "link": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI를 Electron과 SolidJS에서 Rust 기반 Rune으로 전환해 브라우저에서도 같은 앱을 사용할 수 있음 OpenCode 측 측정 결과 속도는 최대 100배 빨라졌으며, Windows 작업 관리자에 표시된 메모리 사용량은…",
+    "pubDate": "2026-12-17T16:40:13.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+    "link": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정이 갑자기 비활성화돼 해결 방법을 찾고 있음 SMS 인증이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함 Google One에 전화로 문의하고 BBB에 민원도 제기했지만, 계정 복구 도구를 사용하라는 똑…",
+    "pubDate": "2026-12-17T16:37:13.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218577",
@@ -90,6 +130,36 @@
     "collectedAt": "2026-12-17T12:42:40.147Z"
   },
   {
+    "id": "https://www.hankyung.com/article/202612187539i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "글로벌 큰손들,190조원 산타랠리 되살리나…나스닥 2.9% 급등",
+    "link": "https://www.hankyung.com/article/202612187539i",
+    "summary": "",
+    "pubDate": "2026-12-17T15:47:48.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
+    "link": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "캐나다 하원이 상원이 추가한 주요 개인정보 보호 장치를 거부하고 합법적 접근법(Lawful Access Act) C-22를 통과시켰으며, 하원안이 최종안이 될 가능성이 높음 공공안전부 장관은 디지털 서비스 사업자에게 감시 기능 구축을 요구하는 비밀 명령을 내리고 갱신할 수 있으며, 사업…",
+    "pubDate": "2026-12-17T15:33:43.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612187536i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "트럼프의 엔비디아 구출작전…마이크론 실적 앞두고 월가 긴장[박신영의 개장전 요것만]",
+    "link": "https://www.hankyung.com/article/202612187536i",
+    "summary": "",
+    "pubDate": "2026-12-17T15:28:53.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218560",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -130,6 +200,106 @@
     "collectedAt": "2026-12-17T12:42:40.147Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "PgBouncer 1.26.2, 비밀번호 &#039;md5&#039;로 로그인할 수 있는 취약점 등 CVE 10건 수정",
+    "link": "https://news.hada.io/topic?id=39180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "PgBouncer 1.6.0부터 1.26.1까지 auth_query가 비밀번호로 NULL을 반환하면 문자열 md5를 실제 비밀번호로 저장하고 인증을 허용하는 취약점이 있었음 비밀번호가 만료됐거나 설정되지 않은 계정이 영향을 받았으며, SCRAM-SHA-256 인증을 사용해도 취약했고 기…",
+    "pubDate": "2026-12-17T14:50:32.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "iOS의 ‘시스템 데이터’에서 뭐가 이렇게 많은 용량을 차지할까?",
+    "link": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Apple의 디스크 공간 진단 프로파일을 설치하면 시스템 데이터에 포함된 파일까지 iPhone의 저장 공간 사용량을 파일별, 폴더별로 확인할 수 있음 iOS 18을 사용 중인 iPhone 14 Pro에서 약 4개월마다 시스템 데이터가 10GB에서 50GB로 증가하는 현상이 반복됨 파일…",
+    "pubDate": "2026-12-17T14:47:32.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39178&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Alpöge와 Anthropic의 반과학적 행태를 규탄하라",
+    "link": "https://news.hada.io/topic?id=39178&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "수학계에 보낸 공개서한은 Levent Alpöge가 Claude로 주요 수학 난제를 풀었다고 발표하면서 사람이 이해하기 어려운 형태로 증명을 공개한 점을 반과학적이라고 비판함 ABC 추측, Vojta 추측, ERH 등의 증명으로 공개한 1,450만 줄의 Lean 코드에서 폴더, 파일,…",
+    "pubDate": "2026-12-17T14:44:32.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "화웨이 가속기로 로컬 AI를 돌리는 법을 묻자 Claude Opus 5.5가 Opus 5로 전환",
+    "link": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "한 Hacker News 사용자가 화웨이 Atlas 300i 두 장으로 로컬 AI 모델을 실행하는 방법을 묻자, Claude가 요청을 ‘Frontier AI’ 항목으로 분류하고 Opus 5.5에서 Opus 5로 전환했다고 전함 사용자가 물은 내용은 리눅스용 드라이버, 필요한 하드웨어,…",
+    "pubDate": "2026-12-17T14:41:32.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39176&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Muse Ember 1.1 - 대량의 하위 작업을 병렬 처리하는 경량 멀티모달 모델",
+    "link": "https://news.hada.io/topic?id=39176&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Meta가 코드 수정, 도구 호출, 문서 요약·정보 추출을 병렬로 처리하는 Muse Ember 1.1을 공개함 Meta의 멀티모달 모델 중 가장 작고 비용 효율이 높은 모델로, 텍스트·이미지·오디오·동영상을 직접 처리함 Muse Wonder나 Muse Spark가 계획을 세우고 작업을…",
+    "pubDate": "2026-12-17T14:26:42.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612177515i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+    "link": "https://www.hankyung.com/article/202612177515i",
+    "summary": "",
+    "pubDate": "2026-12-17T14:24:46.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612177508i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "美이어 유럽도 금리인상…영란은행은 '깜짝 동결'",
+    "link": "https://www.hankyung.com/article/202612177508i",
+    "summary": "",
+    "pubDate": "2026-12-17T14:13:09.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "20261217000521",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "인천시교육청, 교사 등 90여명과 'AI 시대 진로교육' 방향 논의",
+    "link": "https://www.etnews.com/20261217000521",
+    "summary": "인천시교육청이 교사들의 현장 의견을 내년 진로교육 계획에 반영한다. 인천시교육청은 지난 14일 송도센트럴파크호텔에서 교사 등 90여명이 참석한 가운데 '2026 초·중·고 진로교육 운영지원단 워크숍'을 열고 학교 안팎의 진로교육 방향과 지원 방안을 논의했다고 17일 밝혔다. 이 연수는…",
+    "pubDate": "2026-12-17T14:01:31.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39175&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
+    "link": "https://news.hada.io/topic?id=39175&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "PHP 보안팀이 2026년 12월 17일 목요일 14:00~14:30 UTC에 보안 업데이트를 배포할 예정임 이번 업데이트는 정규 4주 릴리스 주기의 일부로, 현재 지원하는 모든 PHP 버전에 영향을 미치는 보안 취약점을 수정함 최고 심각도는 치명적(CRITICAL) 등급이며, 해당 등…",
+    "pubDate": "2026-12-17T13:53:25.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show HN: 여든 살에 AI로 ‘지혜 놀이터’를 만들었습니다",
+    "link": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "The Wisdom Table은 역사 속 현자들을 한자리에 불러 삶의 큰 질문을 탐구할 수 있는 AI 기반 놀이터임 슬픔, 사랑, 삶의 목적, 걱정, 용서, 나이 듦, 일, 기쁨 등 8가지 주제 중 하나를 골라 시작할 수 있음 철학자, 종교 지도자, 과학자뿐 아니라 바텐더, 농부, 다섯…",
+    "pubDate": "2026-12-17T13:50:25.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218553",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -140,6 +310,46 @@
     "collectedAt": "2026-12-17T05:20:24.054Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Linux v4.20부터 모든 커널에서 권한 상승 취약점 발견",
+    "link": "https://news.hada.io/topic?id=39173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Linux TLS 모듈인 kTLS의 Dirty Wrap(CVE-2026-145930) 취약점으로 일반 사용자가 읽기 권한만 있는 파일의 페이지 캐시를 덮어써 root 권한을 획득할 수 있음 kTLS가 데이터 전송 과정에서 메모리 버퍼 내 위치를 추적하는 커서를 검증하지 않아 파일의 페이…",
+    "pubDate": "2026-12-17T13:47:25.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39172&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "RSS 리더는 왜 읽고 싶은 글을 숙제로 만들까?",
+    "link": "https://news.hada.io/topic?id=39172&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "정말 읽고 싶은 글은 바로 읽고, ‘언젠가 읽어야지’ 하며 미룬 글만 RSS 리더에 쌓이다가 결국 ‘모두 읽음’ 을 누르게 됨 읽지 않은 글 수는 부담을 키우고, 모든 새 글을 최신순으로 나열하면 글을 자주 올리는 블로그가 첫 화면을 독차지함 Dynomight가 몇 달간 써 본 대안은…",
+    "pubDate": "2026-12-17T13:45:56.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Windscribe, 캐나다를 떠난다",
+    "link": "https://news.hada.io/topic?id=39171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "VPN 제공업체 Windscribe가 캐나다의 합법적 접근법(C-22) 제정에 따라 기존 무로그 정책을 유지하기 위해 본사를 해외로 이전하기로 결정함 C-22는 정부가 사업자에게 사용자 메타데이터를 최대 6개월간 보관하도록 강제하면서 그 사실을 공개하지 못하게 할 수 있는 권한을 부여함…",
+    "pubDate": "2026-12-17T13:44:25.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39170&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "구형 CPU도 빠르다. 암호 연산 비용이 크다고 단정하지 말자",
+    "link": "https://news.hada.io/topic?id=39170&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "2017년 출시된 Intel Xeon Gold 6134 두 개를 탑재한 워크스테이션에서 AES-256-GCM 처리량이 단일 코어 3.7GB/s, 전체 32개 스레드에서 56.3GB/s에 달함 암호 강도가 높아져도 연산이 반드시 느려지지는 않으며, 이 환경에서는 P-521의 ECDH 공유…",
+    "pubDate": "2026-12-17T13:42:57.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218542",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -148,6 +358,26 @@
     "summary": "구글이 아동의 AI 서비스 이용과 개인정보 보호 문제를 둘러싸고 미국 연방거래위원회(FTC)와 10억달러(약 1조3500억원) 규모의 합의에 도달했다. 이에 따라 전 세계 초·중·고교와 학부모는 학생과 자녀가 사용하는 구글 검색의 AI 기능을 끌 수 있게 된다.로이터와 월스트리트저널(W…",
     "pubDate": "2026-12-17T13:40:58.000Z",
     "collectedAt": "2026-12-17T05:20:24.054Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612177486i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "이익 700%늘어도 반등 어렵다?…마이크론 딜레마",
+    "link": "https://www.hankyung.com/article/202612177486i",
+    "summary": "",
+    "pubDate": "2026-12-17T13:40:37.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "인터넷 친구들 - xkcd가 그린 온라인 우정과 신뢰의 변화",
+    "link": "https://news.hada.io/topic?id=39169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "전화선 모뎀부터 생성형 AI까지 인터넷의 역사를 따라가는 xkcd 장편 만화로, 인터넷의 가치는 정보의 양보다 화면 너머의 사람과 관계를 맺는 데 있었음을 보여줌 낯선 사람과 공통 관심사를 나누며 친구가 되던 작은 커뮤니티들이 대형 플랫폼에 흡수되고, 사람들은 저마다 다른 개인화 피드를…",
+    "pubDate": "2026-12-17T13:39:56.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218556",
@@ -198,6 +428,26 @@
     "summary": "미국 4개 주가 오픈AI와 앤트로픽, 구글, 메타는 물론 중국의 알리바바와 딥시크 등 주요 AI 기업을 상대로 소송을 제기했다. 독립적인 외부 평가를 통해 안전성이 확인될 때까지 고위험 AI 모델의 개발과 출시를 중단하라는 요구다.로이터와 CNBC 등은 16일(현지시간) 로드아일랜드와…",
     "pubDate": "2026-12-17T13:02:13.000Z",
     "collectedAt": "2026-12-17T05:20:24.054Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026121768026",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "AI 신사업으로 승부수 던졌는데…네카오 개미 속 타는 이유 [분석+]",
+    "link": "https://www.hankyung.com/article/2026121768026",
+    "summary": "",
+    "pubDate": "2026-12-17T13:00:02.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612177480i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]",
+    "link": "https://www.hankyung.com/article/202612177480i",
+    "summary": "",
+    "pubDate": "2026-12-17T12:58:22.000Z",
+    "collectedAt": "2026-12-17T18:54:10.077Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218544",
@@ -14748,255 +14998,5 @@
     "summary": "",
     "pubDate": "2026-12-13T22:59:13.000Z",
     "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121472476",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"실리콘투, K뷰티 경쟁 심화에도 자체 물류로 수익성 차별화\"-NH",
-    "link": "https://www.hankyung.com/article/2026121472476",
-    "summary": "",
-    "pubDate": "2026-12-13T22:58:15.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121472326",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-    "link": "https://www.hankyung.com/article/2026121472326",
-    "summary": "",
-    "pubDate": "2026-12-13T22:48:24.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121472086",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"보안株, AI 위협 대응 지원 등에 예산 투입 전망…산업의 전환점\"-SK",
-    "link": "https://www.hankyung.com/article/2026121472086",
-    "summary": "",
-    "pubDate": "2026-12-13T22:41:24.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121472196",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"AI 토큰 가격 급반등…삼전닉스 메모리 수요 확대 기대\"",
-    "link": "https://www.hankyung.com/article/2026121472196",
-    "summary": "",
-    "pubDate": "2026-12-13T22:40:30.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121472186",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"삼성전자, 4분기 실적 기대치 밑돌 전망…목표가↓\"-키움",
-    "link": "https://www.hankyung.com/article/2026121472186",
-    "summary": "",
-    "pubDate": "2026-12-13T22:40:05.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121472057",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "정년 65세로 늘리면 노후 지갑 두둑해진다…한은의 달라진 분석",
-    "link": "https://www.hankyung.com/article/2026121472057",
-    "summary": "",
-    "pubDate": "2026-12-13T22:39:15.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612114432i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "삼성전자 버리고 미국행…퇴직연금 1위 휩쓴 '이 종목'",
-    "link": "https://www.hankyung.com/article/202612114432i",
-    "summary": "",
-    "pubDate": "2026-12-13T22:30:06.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612135996i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "글로벌 로봇 양산 경쟁에…휴머노이드 ETF '질주'",
-    "link": "https://www.hankyung.com/article/202612135996i",
-    "summary": "",
-    "pubDate": "2026-12-13T22:30:03.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121471947",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "어쩐지 중국인 많이 보이더라 …'역대 최대' 신기록 눈앞",
-    "link": "https://www.hankyung.com/article/2026121471947",
-    "summary": "",
-    "pubDate": "2026-12-13T22:28:10.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612114394g",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "\"퇴사하면 어떡해야 하나\"…특급 비서와 '생이별 걱정' 왜? [리멤버 오피스워]",
-    "link": "https://www.hankyung.com/article/202612114394g",
-    "summary": "",
-    "pubDate": "2026-12-13T22:00:13.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612075235i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"본전 찾으려면 레버리지 뿐\"…독해진 개미들, 아찔한 베팅",
-    "link": "https://www.hankyung.com/article/202612075235i",
-    "summary": "",
-    "pubDate": "2026-12-13T22:00:10.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612114914i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "'반도체 피크아웃' 논란 후 첫 실적…마이크론에 쏠린 눈",
-    "link": "https://www.hankyung.com/article/202612114914i",
-    "summary": "",
-    "pubDate": "2026-12-13T22:00:07.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612136642i",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
-    "link": "https://www.hankyung.com/article/202612136642i",
-    "summary": "",
-    "pubDate": "2026-12-13T21:00:24.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218392",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218392",
-    "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다. 전문 게임 엔진을 활용한 3D 게임 제작부터 전자회로 설계, 영상과 음악 분석에 이르기까지 다양한 활용 사례가 등장하며, AI에 맡길 수 있는 작업의 범위가 넓어졌다는 평가가 나온다.오픈…",
-    "pubDate": "2026-12-13T18:20:00.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218395",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218395",
-    "summary": "미국에서 AI 규제에 가장 적극적인 캘리포니아주가 AI의 재귀적 자기개선(RSI)을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 제도 마련에 나섰다. 내년부터 AI로 인한 대규모 해고의 신고도 의무화하는 등 개빈 뉴섬 주지사가 퇴임을 앞두고 AI 규제에 속도를 내고 있다.캘리포니…",
-    "pubDate": "2026-12-13T18:15:00.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-    "summary": "SK텔레콤이 초개인화 AI 추천 기술 연구로 세계적 AI 학회에서 잇따라 성과를 거뒀다.SKT는 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스의 이용 이력을 효과적으로 활용하는 AI 기술에 관한 논문이 각각 '뉴립스(NeurIPS) 2026'과 'CIKM 20…",
-    "pubDate": "2026-12-13T18:05:00.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218394",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218394",
-    "summary": "소프트뱅크가 젠슨 황 엔비디아 CEO의 추천으로 투자한 데이터센터 기업을 인수 직후 되판 것으로 알려졌다. 앨리스 황과의 연관 가능성 때문으로, 엔비디아 AI 칩의 중국 밀수 파문이 글로벌 AI 인프라 투자에까지 영향을 미치고 있다.월스트리트저널(WSJ)은 11일(현지시간) 복수의 소식…",
-    "pubDate": "2026-12-13T18:03:37.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121257376",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "'이러다 다 털린다' 난리…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터]",
-    "link": "https://www.hankyung.com/article/2026121257376",
-    "summary": "",
-    "pubDate": "2026-12-13T16:30:02.000Z",
-    "collectedAt": "2026-12-14T06:14:43.626Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218388",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\"",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218388",
-    "summary": "구글이 AI 연구·문서 분석 서비스 '제미나이 노트북(Gemini Notebook)'의 기반 모델을 '제미나이 4'로 교체한 결과 환각이 93% 줄었다고 밝혔다. 사용자가 제공한 자료를 근거로 답변하는 서비스에서도 사실 오류와 잘못된 출처 인용 문제가 제기돼 온 만큼, 최신 모델의 성능…",
-    "pubDate": "2026-12-13T16:12:13.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38914&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "전자기 결함 주입으로 스마트 홈 기기 펌웨어 추출하기",
-    "link": "https://news.hada.io/topic?id=38914&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Bosch 스마트 홈 기기에 탑재된 EFM32 마이크로컨트롤러의 디버그 잠금을 우회해 펌웨어 전체를 추출하는 데 성공함 정상적인 절차로 잠금을 해제하면 플래시 메모리와 SRAM의 내용이 삭제되므로 기존 펌웨어를 보존할 수 없음 전자기 결함 주입(EM-FI)은 국소적으로 발생시킨 순간적인…",
-    "pubDate": "2026-12-13T15:37:29.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38913&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "사라져 가는 화이트 크리스마스",
-    "link": "https://news.hada.io/topic?id=38913&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "2021~2025년 화이트 크리스마스를 맞은 도시 비율은 연평균 미국 16%, 독일, 오스트리아, 스위스 3개국 5% 에 그침 미국 28개 대도시권과 유럽 3개국 22개 도시의 1951년 이후 적설 기록을 바탕으로 해마다 화이트 크리스마스를 맞은 도시 비율을 비교함 유럽 조사 대상 22…",
-    "pubDate": "2026-12-13T15:34:29.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38912&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "미국인들은 의료비에 짓눌리는데, 헬스케어 기업 CEO들은 43억 달러 챙겨",
-    "link": "https://news.hada.io/topic?id=38912&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "2025 회계연도 미국 주요 헬스케어 기업 237곳의 CEO 평균 보수는 1,700만 달러로 전년 대비 19% 증가함 미국 헬스케어 기업 CEO 350명이 넘는 인원이 받은 보수는 총 43억 달러로, 1억 달러 이상을 받은 CEO도 6명에 달함 STAT은 미국 증권거래위원회(SEC) 공…",
-    "pubDate": "2026-12-13T14:32:33.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38911&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
-    "link": "https://news.hada.io/topic?id=38911&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
-    "pubDate": "2026-12-13T13:32:07.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "Show GN: BitChord - 아이폰·아이패드용 오픈소스 YouTube Music 클라이언트",
-    "link": "https://news.hada.io/topic?id=38910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "안녕하세요. Bitchord 라는 안드로이드 유튜브 뮤직 클라이언트가 무척 탐나서 , 아이폰에서 쓰기 편하도록 개선한 포크를 만들어보았습니다. YouTube Music에서 곡을 검색하고 재생할 수 있고, 재생 위치에 맞춰 가사가 표시됩니다. 곡을 내려받아 오프라인에서 듣거나, 같은 앱에…",
-    "pubDate": "2026-12-13T13:21:24.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38909&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
-    "link": "https://news.hada.io/topic?id=38909&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "HN에서 연례 질문 시리즈를 시작해 보려 함 Brockman과 edge.org의 연례 질문 형식을 본보기로 삼음 이번 질문의 주제는 각자 무엇을 낙관하는지임 edge.org에서 역대 연례 질문 목록을 확인할 수 있음 같은 질문의 원문도 edge.org에 공개돼 있음 연례 질문 시리즈와…",
-    "pubDate": "2026-12-13T12:36:33.000Z",
-    "collectedAt": "2026-12-13T15:46:53.423Z"
   }
 ]
