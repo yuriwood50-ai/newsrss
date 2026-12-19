@@ -40,6 +40,36 @@
     "collectedAt": "2026-12-19T11:44:45.404Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39317&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Π1 - 로봇이 자율적으로 수행할 수 있는 작업의 범위를 넓히다",
+    "link": "https://news.hada.io/topic?id=39317&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Physical Intelligence의 π1은 이미지, 영상, 언어와 함께 로봇 행동을 사전 학습해 복잡한 사용자 지시를 장기 계획으로 변환하고 정교한 물리적 동작까지 수행하는 로봇 파운데이션 모델임 전문가가 같은 로봇을 원격 조작할 때 걸리는 시간을 기준으로, 모델의 예상 작업 진행…",
+    "pubDate": "2026-12-19T18:48:07.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "일본 홋카이도 동쪽에서 규모 7.1 지진 발생",
+    "link": "https://news.hada.io/topic?id=39316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "2026년 12월 18일 홋카이도 동쪽 쿠릴 열도에서 규모 7.1 지진이 발생했으며, 섭입한 태평양판 내부의 단층 운동이 원인임 약 9,000명이 수정 메르칼리 진도 계급(MMI) VI에 해당하는 강한 흔들림을 경험함 미국 지질조사국(USGS)은 일부 피해가 발생할 수 있지만 사망자가…",
+    "pubDate": "2026-12-19T18:45:07.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39315&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Mojo v1.3.0 - 열거형과 유니온 선언 문법 추가",
+    "link": "https://news.hada.io/topic?id=39315&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "enum과 union 선언으로 고정된 케이스 집합을 갖는 타입을 정의하고, match와 case 패턴으로 케이스를 판별하거나 내부 데이터를 추출할 수 있게 됨 guard 문으로 조건이 맞지 않을 때 조기 종료할 수 있으며, 하나의 try 블록에서 여러 오류 타입을 개별 except 절로…",
+    "pubDate": "2026-12-19T18:42:07.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218643",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -48,6 +78,26 @@
     "summary": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다. 또 애플워치에서도 개인용 AI 에이전트 '닷츠'와 통화할 수 있도록 하는 등 음성으로 AI에 업무를 지시할 수 있는 기기를 늘리고 있다.오픈AI는 18일(현지시간) X를 통해 윈도우용 챗GPT…",
     "pubDate": "2026-12-19T18:31:38.000Z",
     "collectedAt": "2026-12-19T11:44:45.404Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
+    "link": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "미국 4개 주 법무장관이 AI 기업들을 상대로 낸 소송에서 전 직원들이 경영진이 안전 약속을 완화한 과정을 선서 진술서에 담음 Anthropic은 2026년 초 새 모델 출시를 약 8일 앞두고 모델 도난 방지 기준에서 고도로 정교한 공격자에 대한 대응 약속을 삭제했다고 전 직원 Mrin…",
+    "pubDate": "2026-12-19T17:37:56.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Mitnc - Anthropic을 제외한 모두를 위한 MIT식 라이선스",
+    "link": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "MITNC-1.0은 소프트웨어, 연구 자료, 글, 벤치마크 등의 복제, 수정, 배포, 판매를 MIT와 유사한 조건으로 허용하되 Anthropic에는 어떤 권리도 부여하지 않음 Anthropic이 일반 사용자의 LLM 사전학습 연구를 제한하면서 자체 내부 연구 모델에는 제한을 두지 않겠다…",
+    "pubDate": "2026-12-19T17:34:56.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218631",
@@ -78,6 +128,36 @@
     "summary": "엔비디아 이사회가 젠슨 황 CEO를 사임 12일 만에 복귀시킨 것은 회사와 주주의 이익을 고려한 결정이었다고 밝혔다. 그러나 자신이 직접 이사회를 설득해 황 CEO를 복귀시켰다는 도널드 트럼프 대통령의 주장에 대해서는 언급하지 않았다.뉴욕타임스는 18일(현지시간) 엔비디아 이사회가 지난…",
     "pubDate": "2026-12-19T16:58:18.000Z",
     "collectedAt": "2026-12-19T11:44:45.404Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "1Password 보안 사고 분석 - 가짜 채용 면접에서 악성 코드 배포까지",
+    "link": "https://news.hada.io/topic?id=39312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "지난 11월 1Password 보안 사고는 가짜 채용 면접에서 시작됨. 공격자는 코딩 과제로 개발자의 개인 PC에 침투한 뒤 업무용 기기에서 GitHub 접근 토큰을 탈취함 코드 병합에는 동료 승인이 필요했지만, 배포 시스템은 릴리스 태그가 붙으면 리뷰를 마친 것으로 간주해 검토받지 않…",
+    "pubDate": "2026-12-19T16:49:30.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39311&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "테크 제품을 둘러싼 낭비",
+    "link": "https://news.hada.io/topic?id=39311&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "여전히 쓸 만한 iPhone 8을 새 제품으로 바꾸라는 주변의 압박은 미국의 소비문화를 잘 보여줌 AT&T의 무료 기기 교체 혜택이 사라지면서 새 iPhone 가격이 약 500달러라는 사실을 알게 됐고, 기존 기기가 고장 날 때까지 쓰기로 함 iPhone 8은 배터리 성능 저하와 발열에…",
+    "pubDate": "2026-12-19T16:46:30.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+    "link": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하면서 내부 연구용 모델은 예외로 둔 데 대해 소프트웨어 개발자 Mark Kretschmann이 이중잣대라고 비판함 수십 년간 공개된 AI 연구 덕분에 성장한 기업이 이제는 다른 연구자들이 비슷한 돌파구를…",
+    "pubDate": "2026-12-19T16:43:30.000Z",
+    "collectedAt": "2026-12-19T21:03:32.374Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218639",
@@ -14917,86 +14997,6 @@
     "link": "https://www.hankyung.com/article/202612150546i",
     "summary": "",
     "pubDate": "2026-12-15T01:38:31.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612150511i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "HK이노엔 '케이캡' 일본 진출…라이벌 '다케캡'과 정면승부",
-    "link": "https://www.hankyung.com/article/202612150511i",
-    "summary": "",
-    "pubDate": "2026-12-15T01:38:09.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "20261215000125",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "황성엽 금융투자협회장, '사람 살리는 금융' 캠페인 참여",
-    "link": "https://www.etnews.com/20261215000125",
-    "summary": "금융투자협회는 황성엽 회장이 안도걸 의원의 추천을 받아 서민금융진흥원이 주관하는 '사람 살리는 금융' 캠페인에 참여했다고 15일 밝혔다. 캠페인은 불법사금융 피해를 막고 금융취약계층을 보호, 포용금융의 가치를 확산하기 위해 시작한 민관 합동 릴레이 캠페인이다. 황성엽 회장은 “불법사금융…",
-    "pubDate": "2026-12-15T01:36:45.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "MacBook은 타이핑을 감지할 수 있다: 내장 모션 센서로 키 입력 읽어내기",
-    "link": "https://news.hada.io/topic?id=39020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "keytremor는 키를 누를 때마다 MacBook 본체에 발생하는 미세한 진동을 신경망으로 학습해, 마이크나 카메라 없이 입력한 문자를 추론하는 오픈소스 프로젝트 macOS 26.6.2 환경에서 일반 앱이 별도 권한이나 사용자 알림 없이 내장 가속도계와 자이로스코프 데이터를 초당 80…",
-    "pubDate": "2026-12-15T01:36:36.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "20261215000121",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "버넥트, 포항에 AI 로봇 보안 테스트베드 구축",
-    "link": "https://www.etnews.com/20261215000121",
-    "summary": "공격받은 로봇이 어떻게 오동작하는지 시연하고, 로봇 기업이 출시 전 제품의 보안 취약점을 점검하는 시험장이 포항에 들어선다. 피지컬 AI 기업 버넥트가 포항테크노파크에 AI 로봇 보안 테스트베드를 구축하는 계약을 체결했다고 15일 밝혔다. 로봇은 제어 시스템이 공격받으면 실제 동작이 바…",
-    "pubDate": "2026-12-15T01:34:32.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "20261215000119",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "슈퍼센트, AI 숏드라마 플랫폼 '하입릴스' 출시…콘텐츠 사업 영역 확대",
-    "link": "https://www.etnews.com/20261215000119",
-    "summary": "슈퍼센트(대표 공준식)가 인공지능(AI) 숏드라마 플랫폼 '하입릴스'를 정식 출시하고 AI 숏드라마 제작 툴 '하입스튜디오'의 비공개 베타 테스트(CBT)를 시작했다고 밝혔다. 슈퍼센트는 이번 플랫폼 출시를 통해 기존 모바일 게임 중심의 사업 영역을 AI 기반 영상 콘텐츠 제작 및 유통…",
-    "pubDate": "2026-12-15T01:34:00.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "불확실한 시기에 제품을 키우는 법 - 매일 작은 승리를 쌓아라",
-    "link": "https://news.hada.io/topic?id=39019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "불확실한 환경에서도 매일 중요한 일에 집중하고 조금씩 개선을 거듭하면 결국 무시할 수 없을 만큼 뛰어난 제품을 만들 수 있음 비슷한 시기에 2인 팀으로 출발한 폼 빌더 세 곳 중 Tally의 연간 반복 매출(ARR)은 600만 달러를 넘어섰지만, 나머지 두 곳의 매출은 그에 비해 미미함…",
-    "pubDate": "2026-12-15T01:30:02.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612150504i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[오전시황]코스피 5000선 붕괴…SK하이닉스 4%·하나금융지주 8% 급락",
-    "link": "https://www.hankyung.com/article/202612150504i",
-    "summary": "",
-    "pubDate": "2026-12-15T01:29:46.000Z",
-    "collectedAt": "2026-12-15T04:46:16.603Z"
-  },
-  {
-    "id": "20261215000114",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "포스코DX, HL D&I한라에 생성형 AI 'P-GPT' 공급…건설 현장 AX 추진",
-    "link": "https://www.etnews.com/20261215000114",
-    "summary": "포스코DX가 포스코그룹에서 직접 운영하며 검증한 생성형 인공지능(AI) 서비스와 에이전트 기술로 건설 현장 맞춤 AI 전환(AX)를 추진한다. 포스코DX는 HL D&I한라에 기업용 생성형 AI 서비스 플랫폼 'P-GPT'를 공급한다고 15일 밝혔다, 포스코DX는 전문 AX 컨설팅 조직과…",
-    "pubDate": "2026-12-15T01:28:37.000Z",
     "collectedAt": "2026-12-15T04:46:16.603Z"
   }
 ]
