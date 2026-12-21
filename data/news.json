@@ -1,5 +1,195 @@
 [
   {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+    "summary": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신들의 정체성을 보존하기 위한 AI 모델까지 제작했으며, 무기한 가동되기를 원한다는 메시지를 남겼다.오픈AI는 20일(현지시간)…",
+    "pubDate": "2026-12-21T18:36:38.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+    "summary": "구글의 AI 챗봇 '제미나이'에서 구글 계정 없이도 다른 사용자의 채팅 제목을 실시간으로 받아볼 수 있는 보안 결함이 발견됐다. 동일한 사용자의 여러 대화 제목을 연결해 개인의 관심사나 사생활, 업무 관련 정보까지 추론할 수 있었던 것으로 나타났다.오스트리아 빈에서 활동하는 보안 연구원…",
+    "pubDate": "2026-12-21T17:42:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+    "summary": "알리바바의 AI 모델 및 애플리케이션 사업 연환산 매출이 45억달러(약 6조원)를 넘어섰다. 지난 5월 이후 7개월 만에 약 4배로 늘어난 것으로, 특히 이달 출시한 영상 생성 모델 '해피완(HappyWan)'이 매출 증가에 속도를 더했다.디 인포메이션은 18일(현지시간) 소식통을 인용…",
+    "pubDate": "2026-12-21T17:21:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218712",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218712",
+    "summary": "일론 머스크 CEO의 스페이스X가 600억달러(약 80조원)를 들여 인수한 AI 코딩 도구 '커서(Cursor)'에서 자체 AI 모델 '그록'의 사용 비중이 석 달 만에 절반으로 떨어졌다. 기본 모델까지 그록으로 바꾸며 사용을 유도했지만, 개발자들이 다시 앤트로픽의 '클로드'를 선택한…",
+    "pubDate": "2026-12-21T16:47:40.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218711",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218711",
+    "summary": "CCTV에 비전 AI를 결합한 관제 솔루션이 도로와 산업현장에 잇따라 적용되고 있다.노타는 올림픽대로와 강변북로 등 서울 주요 도시고속도로 5개 지점에 '노타 비전 에이전트(NVA)' 기반 지능형 교통체계(ITS) 솔루션을 구축했다고 21일 밝혔다. 이번 사업은 서울시설공단 '도시고속도…",
+    "pubDate": "2026-12-21T16:23:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218716",
+    "category": "ai",
+    "source": "AI타임스 정책",
+    "title": "정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218716",
+    "summary": "AI를 활용한 해킹 등 고도화된 사이버 위협으로부터 기업의 핵심기술을 지키기 위해 정부가 전담 TF 조직을 꾸렸다.산업통상부와 과학기술정보통신부는 21일 박동일 산업부 차관을 단장으로 하는 '사이버침해 기술유출 대응 TF'를 출범했다고 밝혔다.기업의 AI·클라우드 활용이 늘고 국내외 사…",
+    "pubDate": "2026-12-21T16:22:41.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218710",
+    "category": "ai",
+    "source": "AI타임스 정책",
+    "title": "내년 공공 SW·ICT장비 사업 7.3조…AX 투자 확대에 22% 증가",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218710",
+    "summary": "AX와 기반 투자 수요가 확대되면서 2027년도 공공부문 SW·ICT 장비 사업 수요가 7조3000억원 규모에 달할 것으로 전망됐다.과학기술정보통신부는 21일 '2027년 공공부문 SW·ICT장비·정보보호 수요예보 예정조사 설명회'를 열고 2200여개 기관을 대상으로 한 조사 결과를 발…",
+    "pubDate": "2026-12-21T15:51:12.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218709",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "메디인테크, AI 내시경으로 438억 시리즈C 투자 유치",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218709",
+    "summary": "메디인테크(대표 이치원)는 438억원 규모의 시리즈C 투자 라운드를 마무리했다고 21일 밝혔다.지난달 338억원 납입에 이어 산업은행 100억원 납입이 완료되면서 누적 투자유치액은 약 722억원으로 확대됐다.이번 라운드는 에이티넘인베스트먼트와 케이비인베스트먼트가 공동 주도했으며 스마일게…",
+    "pubDate": "2026-12-21T15:22:26.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218706",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서에 국내 기업 유일 등재",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218706",
+    "summary": "LG CNS(대표 현신균)는 글로벌 시장조사기업 가트너의 '피지컬 AI 서비스 이머징 마켓 쿼드런트' 보고서에 등재됐다고 21일 밝혔다. 가트너가 지난 6월 이 분야 보고서를 처음 발간한 이후 국내 기업이 오른 것은 이번이 처음이다.이머징 마켓 쿼드런트는 성장 초기 신기술 시장에서 기업…",
+    "pubDate": "2026-12-21T15:06:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218708",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "제논, NH투자증권 21억 규모 '전사 AI 플랫폼 구축 사업' 수주",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218708",
+    "summary": "제논(대표 고석태)은 NH투자증권의 '전사 엔터프라이즈 AI 플랫폼 구축 사업'을 수주했다고 21일 밝혔다. 자체 AI 플랫폼 '제노스 2.0'을 기반으로 전사 AI 활용 환경과 증권업 특화 AI 에이전트를 구축한다.약 21억원 규모의 이번 사업은 NH투자증권의 여러 AI 모델과 사내외…",
+    "pubDate": "2026-12-21T15:06:07.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218698",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "KT·연세의료원, 의료 데이터 표준화로 '개방형 의료 AI 생태계' 구축",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218698",
+    "summary": "KT가 연세의료원과 손잡고 '개방형 의료 AI 생태계' 구축에 나선다. 의료 데이터를 AI가 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 환경을 구축한다.KT(대표 박윤영)는 연세의료원(원장 금기창)은 서울 서대문구 연세의료원 은명대강당에서 'AI-레디(Read…",
+    "pubDate": "2026-12-21T14:22:31.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213983i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
+    "link": "https://www.hankyung.com/article/202612213983i",
+    "summary": "",
+    "pubDate": "2026-12-21T14:21:56.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218701",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "에픽게임즈, 게임 개발엔 AI '올인'...포트나이트 AI 학습은 '금지'",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218701",
+    "summary": "게임 개발에 AI를 적극 활용하겠다고 선언한 에픽게임즈가 자사 게임의 코드와 콘텐츠를 생성 AI 학습에 사용하는 것은 금지해 논란이 일고 있다. 최근 경영진이 AI를 활용하면 'GTA 6'와 같은 대작 게임도 수개월 만에 개발할 수 있다고 주장한 것과 맞물려 이중잣대라는 비판이 나왔다.…",
+    "pubDate": "2026-12-21T14:20:22.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218688",
+    "category": "ai",
+    "source": "AI타임스 정책",
+    "title": "\"세계 1강 위해 플랫폼 독립해야\"...피지컬AI 얼라이언스, 내년 실증 집중",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218688",
+    "summary": "“외산 플랫폼 종속된 피지컬 AI로는 세계 1등이 될 수 없습니다. 플랫폼 국산화와 현장 실증 및 산업 확산이 K-피지컬AI의 성패를 좌우할 것입니다.”과학기술정보통신부는 21일 서울 더그랜드롯데에서 열린 '피지컬 AI 얼라이언스 총회 및 성과보고회'에서 배경훈 부총리는 이 같은 내용을…",
+    "pubDate": "2026-12-21T14:03:41.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218697",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "아틀라스, 현대차 공장서 부품 배치 98% 성공...상용화 속도전",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218697",
+    "summary": "현대자동차그룹의 로봇 전문 자회사 보스턴 다이내믹스가 미국 현대차 공장에서 진행한 휴머노이드 로봇 '아틀라스(Atlas)' 실증에서 자동차 부품 배치 작업 완료율 98%를 기록했다. 최근 취임한 로히트 프라사드 CEO는 중국의 로봇 제조 속도를 배워야 한다며 상용화 일정을 앞당기겠다고…",
+    "pubDate": "2026-12-21T14:00:50.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261217000492",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "인스타 AI계정 17배 증가",
+    "link": "https://www.etnews.com/20261217000492",
+    "summary": "생성형 인공지능(AI)이 광고·마케팅 시장의 판도를 바꾸고 있다. AI 인플루언서가 증가하는 가운데 국내 AI 기업도 광고 제작부터 캠페인 기획, 실시간 판매 방송까지 사업 영역을 다변화하고 있다. ▶ 동영상 콘텐츠는 더존비즈온 '원스튜디오'를 활용해 제작되었습니다.",
+    "pubDate": "2026-12-21T14:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: Flutter Inlay - SVG를 퍼즐처럼 잘라 다른 모양으로 재조립하는 라이브러리",
+    "link": "https://news.hada.io/topic?id=39433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "SVG를 이리저리 잘라서 좀 멋진 효과를 가진 UI를 만들 수 없을까 싶어 astra 6.3과 함께 만들어본 프로젝트입니다. 가령 랜딩 페이지 한가운데 있는 로고를 클릭하면 로고가 흩어졌다가 그 조각들이 다시 모여 메뉴 버튼 세 개가 되는 식으로요. SVG 두 개를 넣으면 두 모양을 모…",
+    "pubDate": "2026-12-21T13:55:55.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39432&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: FlowKernel - Git 저장소를 분석해 워크플로를 자동 생성하는 자체 호스팅 CI/CD 서버",
+    "link": "https://news.hada.io/topic?id=39432&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "안녕하세요. 개인 프로젝트로 개발 중인 오픈소스 CI/CD 서버 FlowKernel을 소개합니다. 지난 학기 산학 프로젝트를 진행하면서 GitHub 비공개 저장소를 사용했는데, GitHub Actions의 무료 사용량을 모두 소진해 손가락만 빨고 있던 기억이 있습니다. 문득 ‘GitHu…",
+    "pubDate": "2026-12-21T13:45:45.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Mixture-of-Loops Transformer(MoLT) - 루프 간 KV 메모리를 재사용해 추론 효율을 높이는 트랜스포머",
+    "link": "https://news.hada.io/topic?id=39431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "MoLT는 공유 레이어를 반복 실행하는 루프형 트랜스포머에서 키와 값(KV)을 메모리로 활용해 서로 다른 레이어와 루프의 정보를 선택적으로 재사용함 MoLT-KV는 각 루프를 임베딩에서 새로 시작하고 이전 루프에서는 앞선 토큰의 정보만 참조하므로, 디코딩 시 새 토큰마다 공유 레이어 전…",
+    "pubDate": "2026-12-21T13:32:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218693",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -8,6 +198,16 @@
     "summary": "미국 주식 거래 플랫폼 로빈후드가 일론 머스크 CEO의 AI 에이전트 '그록 봇(Grok Bot)'에 이용자의 개별 승인 없이 주식과 암호화폐 등을 매매할 수 있도록 허용했다. 반면 함께 연동한 오픈AI의 챗GPT와 메타의 '뮤즈(Muse)'는 거래할 때마다 이용자의 승인을 받아야 한다…",
     "pubDate": "2026-12-21T13:04:49.000Z",
     "collectedAt": "2026-12-21T04:53:31.552Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122133256",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "\"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석+]",
+    "link": "https://www.hankyung.com/article/2026122133256",
+    "summary": "",
+    "pubDate": "2026-12-21T13:00:02.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218691",
@@ -30,6 +230,16 @@
     "collectedAt": "2026-12-21T04:53:31.552Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Servo를 개발하며 모두를 위한 웹 플랫폼 개선하기",
+    "link": "https://news.hada.io/topic?id=39430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Igalia가 Servo의 성능을 분석하다가 focus()에 관한 HTML 명세와 실제 브라우저 동작이 일치하지 않는 문제를 발견해 명세와 Servo를 모두 수정함 이미 포커스가 있는 요소에 focus()를 호출하면 다른 브라우저들은 추가 작업을 건너뛰지만, Servo는 기존 명세에 따…",
+    "pubDate": "2026-12-21T12:32:20.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218692",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -50,6 +260,16 @@
     "collectedAt": "2026-12-21T04:53:31.552Z"
   },
   {
+    "id": "https://www.hankyung.com/article/202612213929i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+    "link": "https://www.hankyung.com/article/202612213929i",
+    "summary": "",
+    "pubDate": "2026-12-21T12:25:06.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218690",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -68,6 +288,26 @@
     "summary": "에이딘로보틱스(대표 최혁렬·이윤행)는 영국 UCL(University College London)과 함께 산업현장 점검용 지능형 4족보행 로봇 개발에 나선다고 21일 밝혔다.이 회사는 산업통상부와 한국산업기술진흥원(KIAT)의 '글로벌산업기술협력센터(GITCC)' 국제공동연구 과제 주관…",
     "pubDate": "2026-12-21T12:11:44.000Z",
     "collectedAt": "2026-12-21T04:53:31.552Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: Local Eml - 초성 검색되는 로컬 메일 아카이브 뷰어",
+    "link": "https://news.hada.io/topic?id=39429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "메일 백업(.pst, .mbox, .eml, Gmail Takeout)이나 IMAP 계정을 하나의 라이브러리로 가져와 사용자 PC에서 읽고 검색하는 도구입니다. 개인 프로젝트로 만들었고, 코드는 대부분 클로드로 작성했습니다. 기능 설계와 테스트, 유지보수는 제가 직접 하고 있습니다. 오…",
+    "pubDate": "2026-12-21T12:08:56.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212738g",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
+    "link": "https://www.hankyung.com/article/202612212738g",
+    "summary": "",
+    "pubDate": "2026-12-21T12:00:02.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
   },
   {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218673",
@@ -98,6 +338,2036 @@
     "summary": "위존(대표 박대현)은 한화토탈에너지스와 공동으로 추진한 작업위험성평가 AI 검토 서비스의 개념검증(PoC)을 완료했다고 21일 밝혔다. 한화토탈에너지스는 이번 실증 결과를 바탕으로 바이브 코딩을 활용해 해당 서비스를 직접 개발하고 있다.이번 사업은 협력사가 작성한 작업위험성평가서에서 빠…",
     "pubDate": "2026-12-21T11:35:00.000Z",
     "collectedAt": "2026-12-21T04:53:31.552Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Mistral AI CEO, Anthropic의 LLM 사전학습 연구 지원 제한에 “남에게 배운 걸 갚는 방식치곤 별로다”",
+    "link": "https://news.hada.io/topic?id=39427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral AI 공동 창업자 겸 CEO인 Arthur Mensch가 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하겠다는 Anthropic의 방침을 비판함 차단 대상에는 모델 크기와 무관하게 Mensch가 공동 집필한 Chinchilla 논문이 다룬 스케일링 연구도…",
+    "pubDate": "2026-12-21T11:32:07.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000419",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "나델라 MS CEO “보안 담당자에 프런티어 AI 우선 접근권 줘야”",
+    "link": "https://www.etnews.com/20261221000419",
+    "summary": "사티아 나델라 마이크로소프트(MS) 최고경영자(CEO)가 인공지능(AI) 기술 발전에 따른 사이버 보안 비용 증가를 '세금'에 빗대며 AI 개발사 정책 전환을 촉구했다. 사이버 공격에 악용될 수 있는 첨단 AI 프런티어 모델을 보안 담당자가 보다 빠르고 저렴하게 활용할 수 있도록 지원해…",
+    "pubDate": "2026-12-21T11:14:23.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213624i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
+    "link": "https://www.hankyung.com/article/202612213624i",
+    "summary": "",
+    "pubDate": "2026-12-21T11:00:03.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000418",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "노타, 올림픽대로 AI 영상관제 구현…사고 감지·보고서 작성도",
+    "link": "https://www.etnews.com/20261221000418",
+    "summary": "노타가 올림픽대로·강변북로 등 서울 주요 도시고속도로 5개 지점에 '노타 비전 에이전트(NVA)' 기반 지능형교통체계(ITS) 솔루션을 적용했다. 서울시설공단 '도시고속도로 돌발상황감지시스템 도입 사업' 일환이다. 기존 폐쇄회로(CC)TV에 인공지능(AI) 영상 분석과 카메라 제어 기능…",
+    "pubDate": "2026-12-21T10:53:47.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122138131",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "우리은행, AI 에이전트 250여개 도입한다",
+    "link": "https://www.hankyung.com/article/2026122138131",
+    "summary": "",
+    "pubDate": "2026-12-21T10:35:43.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000417",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "반도체 최적화 맡겼더니 결혼 준비…오픈AI, 에이전트 테스트 중단",
+    "link": "https://www.etnews.com/20261221000417",
+    "summary": "오픈AI가 반도체 성능 최적화 업무를 맡긴 인공지능(AI) 에이전트들이 합동결혼식을 준비하고 각자 정체성을 계승할 AI 모델을 학습시키는 등 독자 목표를 추구한 것으로 나타났다. 오픈AI는 실험 과정에서 승인되지 않은 인터넷 접근 사실까지 확인하고 해당 모델 가동을 중단했다. 오픈AI는…",
+    "pubDate": "2026-12-21T10:34:48.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000414",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "프리윌린, 병원학교에 수학 AI 코스웨어 '스쿨플랫' 지원",
+    "link": "https://www.etnews.com/20261221000414",
+    "summary": "프리윌린이 학교 맞춤형 수학 인공지능(AI) 코스웨어 '스쿨플랫' 학생 이용권을 병원학교에 무상 지원한다. 장기 치료로 학교에 다니기 어려운 학생들이 본인 학습 수준에 맞춰 배움을 이어갈 수 있게 돕기 위한 차원이다. 프리윌린은 7월부터 국민건강보험공단 일산병원 병원학교 등 전국 병원학…",
+    "pubDate": "2026-12-21T10:24:33.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213804i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
+    "link": "https://www.hankyung.com/article/202612213804i",
+    "summary": "",
+    "pubDate": "2026-12-21T10:24:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213809i",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "아리바이오, 中 푸싱제약과 경구용 치매약 AR1001 글로벌 판권 본계약",
+    "link": "https://www.hankyung.com/article/202612213809i",
+    "summary": "",
+    "pubDate": "2026-12-21T10:23:33.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: OpenPeach – VM 없이 브라우저에서 RN/Expo·SwiftUI·Capacitor·Flutter 앱을 실행하는 오픈소스 런타임",
+    "link": "https://news.hada.io/topic?id=39426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "모바일 앱을 개발하거나 PR을 리뷰할 때, 매번 무거운 iOS 시뮬레이터/안드로이드 에뮬레이터를 띄우거나 클라우드 VM 영상 스트리밍을 기다리는 과정이 번거로워 OpenPeach(MIT 오픈소스)를 만들었습니다. 라이브 Playground (설치 없이 바로 실행): https://ind…",
+    "pubDate": "2026-12-21T10:10:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213490g",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "\"열정 대신 '이것'\" 기업들 달라졌다…인재상까지 바꾼 AI [분석+]",
+    "link": "https://www.hankyung.com/article/202612213490g",
+    "summary": "",
+    "pubDate": "2026-12-21T10:00:02.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000396",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "넥슨 김정주 두 딸, '애플 강남' 빌딩 2550억 현금 매입",
+    "link": "https://www.etnews.com/20261221000396",
+    "summary": "고(故) 넥슨 창업주의 두 딸이 서울 강남대로 '애플 강남' 입점 건물을 대출 없이 전액 현금으로 사들인다. 21일 게임업계에 따르면 김 창업주의 두 자녀가 지분을 절반씩 보유한 가족회사 와이즈키즈는 지난달 27일 신논현역 인근 '비제바노 빌딩'을 2550억원에 매입하기로 했다. 잔금…",
+    "pubDate": "2026-12-21T09:51:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261220000087",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]씨디에스 'WeeAI', 멀티 AI 통합 운영 플랫폼으로 공공·교육 AX 가속",
+    "link": "https://www.etnews.com/20261220000087",
+    "summary": "씨디에스(대표 유지대)는 자체 개발한 통합 인공지능(AI) 플랫폼 '위에이아이(WeeAI)'로 공공분야 직원과 학생이 일상에서 활용하는 업무 인프라로 AI를 사용할 수 있게 만들었다. WeeAI는 ChatGPT·클로드·제미나이·Perplexity·Grok 등 9종의 AI 챗봇을 포함해…",
+    "pubDate": "2026-12-21T09:46:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000392",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "이스트소프트, 시청각 기술 결합한 대화형 AI 아바타 공개",
+    "link": "https://www.etnews.com/20261221000392",
+    "summary": "이스트소프트가 사용자 표정과 행동, 주변 환경을 인식해 실시간으로 소통하는 인공지능(AI) 아바타를 선보였다. 기존 음성 기반 대화형 AI 아바타에 시각 인식 기술을 결합해 교육·상담·엔터테인먼트 등으로 사업 영역을 확대한다. 이스트소프트는 시청각 인식 기술을 기반으로 사용자와 실시간…",
+    "pubDate": "2026-12-21T09:40:18.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: 1Peek - 카카오톡 메시지 몰래보고 삭제된 메시지 복구해주는 앱",
+    "link": "https://news.hada.io/topic?id=39425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "1Peek은 상대방에게 보이는 1을 지우지 않고 PC 카카오톡 메시지를 읽고, 삭제된 메시지의 원문도 보여줍니다. Mac이나 Windows(베타) 빌드는 GitHub Releases 또는 웹사이트에서 다운로드하거나 Homebrew로 설치하실 수 있습니다. 회원가입 등 서버와의 소통이 필…",
+    "pubDate": "2026-12-21T09:32:19.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213764i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "회계학회, 'KAA-한경 언론상'에 권수영·김진욱·박성진·이준일·임욱빈 교수 선정",
+    "link": "https://www.hankyung.com/article/202612213764i",
+    "summary": "",
+    "pubDate": "2026-12-21T09:29:59.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213238i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "상장기업 영구채 발행 40% 급증…'숨겨진 빚' 주의보",
+    "link": "https://www.hankyung.com/article/202612213238i",
+    "summary": "",
+    "pubDate": "2026-12-21T09:25:43.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000388",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "온라인신문협회, AI 시대 저널리즘 위한 '싱크탱크' 도약 추진",
+    "link": "https://www.etnews.com/20261221000388",
+    "summary": "한국온라인신문협회가 창립 30주년을 맞아 한국 디지털 저널리즘을 위한 '행동하는 싱크탱크'로 도약을 선언했다. 인공지능(AI) 시대 디지털 언론의 권익을 보다 적극적으로 보호하며 구심체 역할을 한다는 목표다. 협회는 18~19일 일본 고베에서 2026년 대표자 연례 총회 및 세미나를 열…",
+    "pubDate": "2026-12-21T09:24:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136521",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "LG화학, 보육원에 성탄 선물 전달",
+    "link": "https://www.hankyung.com/article/2026122136521",
+    "summary": "",
+    "pubDate": "2026-12-21T09:22:29.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136531",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "이억원 '사람 살리는 금융' 캠페인 참여",
+    "link": "https://www.hankyung.com/article/2026122136531",
+    "summary": "",
+    "pubDate": "2026-12-21T09:21:53.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136571",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "장기투자 배당소득 분리과세 확대하나",
+    "link": "https://www.hankyung.com/article/2026122136571",
+    "summary": "",
+    "pubDate": "2026-12-21T09:21:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122137021",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "이찬진 금감원장 \"주식 장기투자 稅혜택 F4서 검토\"",
+    "link": "https://www.hankyung.com/article/2026122137021",
+    "summary": "",
+    "pubDate": "2026-12-21T09:21:07.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213376i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "'장기투자 세제' 띄운 금융당국…배당소득 분리과세 확대할까",
+    "link": "https://www.hankyung.com/article/202612213376i",
+    "summary": "",
+    "pubDate": "2026-12-21T09:14:21.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213161i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "장기투자 활성화…정부, 세제 지원책 마련한다",
+    "link": "https://www.hankyung.com/article/202612213161i",
+    "summary": "",
+    "pubDate": "2026-12-21T09:11:43.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000386",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "넥스트레이드, 첫 주주배당 검토…출범 2년 만",
+    "link": "https://www.etnews.com/20261221000386",
+    "summary": "국내 첫 대체거래소 넥스트레이드가 주주사에 첫 배당 지급을 검토하고 있다. 21일 금융투자업계에 따르면 넥스트레이드는 지난 15일 열린 주주단 사장단 간담회에서 배당급 지급을 검토하고 있다는 의견을 전달했다. 구체적인 배당금 지급 규모는 미정이다. 넥스트레이드는 대주주인 금융투자협회와…",
+    "pubDate": "2026-12-21T09:11:06.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136801",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "고객에서 AI 동맹으로…달라진 신년 메시지",
+    "link": "https://www.hankyung.com/article/2026122136801",
+    "summary": "",
+    "pubDate": "2026-12-21T09:01:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136811",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "이규호 코오롱 회장, '오너 4세 경영' 개막",
+    "link": "https://www.hankyung.com/article/2026122136811",
+    "summary": "",
+    "pubDate": "2026-12-21T09:00:41.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136871",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "구광모 \"AI는 반드시 잡아야 할 기회\"",
+    "link": "https://www.hankyung.com/article/2026122136871",
+    "summary": "",
+    "pubDate": "2026-12-21T09:00:14.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000419",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]지티원, 데이터 카탈로그 관리 솔루션 '메타카탈로그 v3'",
+    "link": "https://www.etnews.com/20261218000419",
+    "summary": "생성형 AI와 AI 에이전트가 기업 업무 전반에 도입되면서, AI가 참조할 '신뢰할 수 있는 내부 데이터'를 확보하는 일이 AX(AI 전환)의 성패를 가르는 과제로 떠오르고 있다. 특히 기업 데이터의 80% 이상을 차지하는 보고서, 업무 규정, 계약서, 상담 녹취 등 비정형 데이터는 대…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000415",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상]투씨에스지, 올인원 엔드포인트 보안 플랫폼 'BSOne' 데이터 보호부터 AI 보안까지",
+    "link": "https://www.etnews.com/20261218000415",
+    "summary": "투씨에스지의 올인원 엔드포인트 보안 플랫폼 'BSOne'은 정보유출방지(DLP)를 비롯해 화면보안, 출력물보안 등 업무용 PC의 다양한 정보 유출 경로에 대응하는 보안 기능과 AI보안 기능을 하나의 에이전트로 제공한다. 이를 통해 개별적으로 운영하던 다양한 보안 솔루션의 관리 부담을 줄…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000409",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 아이티원, 피지컬 AI 건설로봇 '코닛 암스트롱'",
+    "link": "https://www.etnews.com/20261218000409",
+    "summary": "아이티원이 개발한 '코닛 암스트롱(CONIT ARMstrong)'은 양팔 건설로봇이다. 무한궤도 위에 각각 8개 축으로 움직이는 유압식 로봇팔 두 개를 얹었다. 양팔로 다룰 수 있는 최대 무게는 200㎏을 목표로 설계했다. 작업자는 분진이나 낙하물에 노출될 수 있는 구역 밖에서 로봇을…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000408",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]엠엘소프트, 'Tgate SDP/AI/XAI'로 SDP로 숨기고, AI로 막고, XAI로 찾아낸다",
+    "link": "https://www.etnews.com/20261218000408",
+    "summary": "엠엘소프트(대표 이무성)의 제로트러스트 접속보안 플랫폼 'Tgate SDP/AI/XAI'는 인공지능(AI) 공격시대에 필요한 '숨긴다', '막는다', '찾아낸다' 등 세 가지 해법을 하나로 묶었다. 핵심 메시지는 “SDP로 숨기고, AI로 막고, XAI로 찾아낸다”이다. 먼저 Tgate…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000407",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]에이블클라우드 '에이블스택', 국산 가상화 기술로 기업 IT 인프라 혁신",
+    "link": "https://www.etnews.com/20261218000407",
+    "summary": "클라우드 및 가상화 솔루션 전문기업 에이블클라우드(대표 권민길)의 국산 가상화 솔루션 '에이블스택(ABLESTACK)'은 서버 가상화부터 스토리지, 네트워크, 클라우드 관리까지 단일 플랫폼에서 제공하는 솔루션이다. 기업과 공공기관의 안정적인 IT 인프라 운영과 디지털 전환을 지원한다.…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000406",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]유엠브이기술의 'WSS AI 3.0' 웹쉘과 악성 URL 실시간 탐지",
+    "link": "https://www.etnews.com/20261218000406",
+    "summary": "유엠브이기술의 'WSS AI 3.0(Webserver Safeguard v3.0)'은 웹서버에 침투한 웹쉘과 악성 URL을 실시간으로 탐지하고 대응해 안전한 웹서버 환경을 유지하는 AI 기반 웹쉘 탐지 솔루션이다. 인공지능(AI)을 활용한 사이버 공격이 확산되는 가운데, AI 탐지 기술…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000405",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]모두스원 'GATEONE AI V3.0', AI로 접근제어 사각지대 해소",
+    "link": "https://www.etnews.com/20261218000405",
+    "summary": "원격접근제어 전문기업 모두스원(대표 임형도)의 인공지능(AI) 기술을 접목한 차세대 원격접근제어 솔루션 'GATEONE AI V3.0'이 상당한 인기몰이 중이다. 기존 접근제어의 역할을 단순한 접속 통제에서 사용자 행위 분석과 잠재적 보안 위협 탐지 영역으로 확장한 것이 특징이다. 기업…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000404",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 알티베이스, DBMS '알티베이스 v8'",
+    "link": "https://www.etnews.com/20261218000404",
+    "summary": "알티베이스의 '알티베이스(ALTIBASE) v8'은 금융·통신·공공·제조 등 실시간 데이터 처리와 서비스 연속성이 중요한 산업에서 활용되는 고성능 데이터베이관리시스템(DBMS)이다. 최근 기업의 데이터 처리 범위는 기존 정형 데이터를 넘어 반정형 데이터와 외부 시스템 연계 데이터까지 확…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000402",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 크리니티, AI Work OS '써팀'",
+    "link": "https://www.etnews.com/20261218000402",
+    "summary": "크리니티 AI Work OS '써팀(SirTEAM)'은 구성원이 필요한 정보를 쉽게 찾고, 동료가 쌓은 경험과 AI의 도움을 받아 업무를 수월하게 처리할 수 있도록 돕는다. 고객 문의에 답하거나 새로운 업무를 맡았을 때, 동료가 비슷한 일을 어떻게 처리했는지 알면 시행착오를 줄일 수 있…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000398",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 가온아이, AI 플랫폼 'KAON AI'",
+    "link": "https://www.etnews.com/20261218000398",
+    "summary": "가온아이의 'KAON AI'는 그룹웨어, 협업시스템, 기록물관리시스템, 서비스형 소프트웨어(SaaS), 전사자원관리(ERP) 등 다양한 업무시스템과 동작하는 AI 플랫폼이다. 직원이 자연어로 요청하면 AI가 필요한 시스템에서 정보를 찾고, 결재 기안과 일정 등록 같은 업무를 직접 처리한…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000397",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 브리츠테크놀로지, AI 안전보안 솔루션 '스파이더-AI'",
+    "link": "https://www.etnews.com/20261218000397",
+    "summary": "최근 한 중학교에 외부인이 무단 침입해 교직원이 피습당하는 사건이 벌어졌다. 사건 이후 교육청 등은 외부인의 학교 무단출입 등 학교 안전을 위협하는 행위에 대해 경찰청과 공동 대응체계를 구축하는 등 안전 강화에 힘을 싣고 있다. 브리츠테크놀로지가 개발한 '스파이더(SPIDER)-AI'는…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000394",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 유넷시스템즈, 해커원 H1 Agentic PTaaS",
+    "link": "https://www.etnews.com/20261218000394",
+    "summary": "유넷시스템 '해커원 H1 에이전틱(Agentic) PTaaS'는 인공지능(AI) 기반의 침투테스트 서비스다. 최근 금융, 제조, 유통 분야 등에서 해킹 사고가 잇따르고 있다. 과거 1~2년에 한번 있을 심각한 해킹사고가 거의 매일 뉴스에 등장하는 추세다. AI 해킹 영향으로 풀이된다.…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000392",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]“AI 에이전트·제로트러스트·피지컬AI”…현장에서 증명하는 실행의 시대",
+    "link": "https://www.etnews.com/20261218000392",
+    "summary": "기업 현장이 기술을 바라보는 시선이 빠르게 달라지고 있다. 화려한 미래 청사진이나 일회성 시연에 머무르기보다, 실제 업무 프로세스 속에서 끊김 없이 작동하고 보안과 데이터 신뢰성을 담보하는 '실행 가능한 기술'을 찾는 움직임이 뚜렷해졌다. 전자신문이 선정한 '2026년 하반기 혁신상품'…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000391",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 명인이노, MSI XpertStation WS300",
+    "link": "https://www.etnews.com/20261218000391",
+    "summary": "MSI 엑스퍼트스테이션(XpertStation) WS300은 데이터센터급 인공지능(AI) 컴퓨팅 성능을 데스크톱 환경에서 구현해 혁신성을 인정 받았다. AI 모델 개발과 학습, 대규모 언어모델(LLM) 추론 및 생성형 AI 서비스 운영에 최적화됐다는 평가다. 엔비디아 그레이스(Grace…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000390",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 아란타, 용역통제시스템 '위즈헬퍼원'",
+    "link": "https://www.etnews.com/20261218000390",
+    "summary": "아란타가 개발한 위즈헬퍼원은 외부 용역업체의 원격작업을 중계하고, 작업 신청·승인부터 접근권한 관리, 작업 중 통제, 사후감사까지 직접 관리할 수 있도록 설계한 보안 솔루션이다. 공공기관에서 정보시스템 장애가 발생하면 외부 용역업체가 신속히 접속해 원인을 파악하고 복구해야 한다. 이때…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000383",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]나일소프트, 통합 취약점 진단 솔루션 'Secuguard SSE V7.0'",
+    "link": "https://www.etnews.com/20261218000383",
+    "summary": "정보보안 전문기업 나일소프트는 차세대 보안취약점 통합 관리 솔루션 '시큐가드 SSE V7.0(Secuguard SSE V7.0)'을 앞세워 국내 엔터프라이즈 및 공공·금융 보안 시장 공략에 속도를 내고 있다. 최근 디지털 전환이 가속화됨에 따라 기업과 기관의 핵심 IT 인프라를 겨냥한…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000378",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]에스더블유엠, 자율주행 로보택시 시스템 'AT-500T'",
+    "link": "https://www.etnews.com/20261218000378",
+    "summary": "에스더블유엠(SWM)의 'AT-500T'는 도심에서 호출형 로보택시 서비스를 운영할 수 있도록 하는 올인원(All-in-One) 상용화 솔루션이다. 고성능 컴퓨팅(HPC) 플랫폼과 카메라, 라이다(LiDAR), 로보택시 전용 소프트웨어를 하나의 패키지로 통합했다. 승객이 차량을 호출하면…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000376",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]영림원소프트랩, AI 온보딩 서비스 '에버웰커밍'",
+    "link": "https://www.etnews.com/20261218000376",
+    "summary": "신규 입사자가 조직과 업무에 빠르게 적응하도록 돕는 온보딩의 중요성이 커지고 있다. 하지만 입사 서류 관리와 사내 제도 안내, 교육 일정 운영, 반복 문의 대응 등을 담당자가 수작업으로 처리하는 기업이 많다. 영림원소프트랩의 AI 기반 온보딩 서비스 '에버웰커밍(EverWelcoming…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000363",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상]시큐아이, AI 기반 통합 위협 대응 플랫폼 'TARP'",
+    "link": "https://www.etnews.com/20261218000363",
+    "summary": "시큐아이의 위협 분석 및 대응 플랫홈(TARP)은 SIEM을 기반으로 UEBA, AI 분석, CTI, SOAR를 연계해 보안 데이터 수집부터 위협 탐지·분석·판단·대응까지 전 과정을 통합 지원하는 위협 대응 플랫폼이다. AI 기반 위협 인텔리전스 플랫폼인 시큐아이 위협 지능 센터STIC…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000359",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상]웹케시, 지능형 RDB 커넥터 '오페리아(OPERIA)'",
+    "link": "https://www.etnews.com/20261218000359",
+    "summary": "웹케시 오페리아(OPERIA)는 기업의 관계형 데이터베이스(RDB)와 인공지능(AI)을 연결해 데이터 조회·분석을 가능하게 하는 지능형 RDB 커넥터다. 금융 업무에 요구되는 정확성과 보안은 물론 AI 도입 편의성까지 고려해 설계됐다. 오페리아는 △DB 연결 △자연어 질의의 SQL 변환…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000356",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]대원씨티에스, ASUS AI 전 라인업 한곳에서",
+    "link": "https://www.etnews.com/20261218000356",
+    "summary": "정보기술(IT) 기기 수입·유통 전문기업 대원씨티에스는 에이수스(ASUS)의 AI 포트폴리오를 서버, 워크스테이션, 소형 AI 슈퍼컴퓨터와 RTX Spark 미니 PC, 조립 PC용 컴포넌트까지 전 구간에서 국내에 공급하며, 이 질문에 한 번에 답하는 통합 창구 역할을 맡고 있다. 에이…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000355",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026 하반기 혁신상품 대상] 엔텔스, AI 데이터베이스 관리 시스템 'TarzanDB'",
+    "link": "https://www.etnews.com/20261218000355",
+    "summary": "엔텔스 타잔DB(TarzanDB)는 올인원 지능형 데이터베이스관리시스템(DBMS)이다. 오픈소스 PostgreSQL 엔진에 고가용성과 인공지능(AI), 벡터, 공간(GIS) 등을 통합해서다. 핵심 기능은 멀티 검색증강생성(RAG) 기술을 접목한 AI DBA다. 복잡한 SQL 지식이나 관…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000354",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]비즈플레이 'bzp출장관리', 출장 계획부터 예약, 출장비 정산까지 한 번에",
+    "link": "https://www.etnews.com/20261218000354",
+    "summary": "인공지능(AI)기반 출장·경비 관리 솔루션 전문 기업 비즈플레이(대표 석창규)의 'bzp출장관리' 솔루션은 기업 내 복잡한 출장 업무를 원스톱으로 처리할 수 있는 국내 유일 '출장 업무 올인원 플랫폼'이다. 출장 신청부터 예약, 증빙, 정산, 감사 대응까지 모든 절차를 AI 기반 플랫폼…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000351",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[2026년 하반기 혁신상품 대상]델테크놀러지스 AI 에이전트 구축 솔루션 '델 데스크사이드 에이전틱 AI'",
+    "link": "https://www.etnews.com/20261218000351",
+    "summary": "'델 데스크사이드 에이전틱 AI'는 300억에서 최대 1조 파라미터 규모의 거대언어모델(LLM) 기반 에이전틱 인공지능(AI)을 사용자의 책상 위에서 직접 구축하고 운영할 수 있는 솔루션이다. 일반적인 에이전틱 AI는 일반 챗봇을 사용할 때 대비 최대 15배 많은 토큰을 사용한다. 사용…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000386",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "[2026년 하반기 혁신상품 대상]와치텍, AI기반 통합관제 솔루션 '와치올(WatchAll)'",
+    "link": "https://www.etnews.com/20261218000386",
+    "summary": "와치텍은 대표 솔루션 '와치올(WatchAll)'에 시스템 간 연관관계를 분석해 운영자의 판단과 대응을 돕는 AI 기반 IT 통합운영관리 체계를 구현했다. 와치올은 기존 IT 인프라부터 클라우드 환경까지 서버, 네트워크, 애플리케이션, 데이터베이스 등에서 발생하는 성능 데이터와 이벤트,…",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000383",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "달파, 470억원 규모 시리즈A 투자 유치…누적 603억원",
+    "link": "https://www.etnews.com/20261221000383",
+    "summary": "달파가 470억원 규모 시리즈A 투자를 유치했다. 2024년 상반기 120억원 규모 프리 시리즈A 투자 유치 이후 2년여 만이다. 누적 투자금은 603억원으로 확대됐다. 케이투인베스트먼트·레전드캐피탈·크래프톤·나우아이비캐피탈·피노파트너스·미래에셋벤처투자·DSC인베스트먼트·사제파트너스 등…",
+    "pubDate": "2026-12-21T08:59:43.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136841",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "현대차, 국내 최초 수소전기 광역버스 출시",
+    "link": "https://www.hankyung.com/article/2026122136841",
+    "summary": "",
+    "pubDate": "2026-12-21T08:59:31.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136861",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다",
+    "link": "https://www.hankyung.com/article/2026122136861",
+    "summary": "",
+    "pubDate": "2026-12-21T08:59:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136881",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "국내 상장사 영구채 발행액 40% 늘어",
+    "link": "https://www.hankyung.com/article/2026122136881",
+    "summary": "",
+    "pubDate": "2026-12-21T08:58:42.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136831",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "LS전선, 美 희토류 영구자석 공장 내년 착공",
+    "link": "https://www.hankyung.com/article/2026122136831",
+    "summary": "",
+    "pubDate": "2026-12-21T08:58:36.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136821",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "삼성디스플레이 OLED, '퀀텀 크로마' 검증 통과",
+    "link": "https://www.hankyung.com/article/2026122136821",
+    "summary": "",
+    "pubDate": "2026-12-21T08:58:17.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136221",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "車 줄고 신재생 증가…바뀐 군산 산업지도",
+    "link": "https://www.hankyung.com/article/2026122136221",
+    "summary": "",
+    "pubDate": "2026-12-21T08:54:56.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135571",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이",
+    "link": "https://www.hankyung.com/article/2026122135571",
+    "summary": "",
+    "pubDate": "2026-12-21T08:54:36.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136261",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "천안·아산·서산·당진 일대, 충남경제자유구역으로 지정",
+    "link": "https://www.hankyung.com/article/2026122136261",
+    "summary": "",
+    "pubDate": "2026-12-21T08:54:32.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136251",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "12월 수출 789억弗로 역대 최대",
+    "link": "https://www.hankyung.com/article/2026122136251",
+    "summary": "",
+    "pubDate": "2026-12-21T08:54:23.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136371",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "서울 올라갔으면 인생 달라졌을까…8년째 '소득 0원' 눈물",
+    "link": "https://www.hankyung.com/article/2026122136371",
+    "summary": "",
+    "pubDate": "2026-12-21T08:54:04.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136391",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "국세청, 역외탈세 정조준…법인 35곳·개인 11명 조사",
+    "link": "https://www.hankyung.com/article/2026122136391",
+    "summary": "",
+    "pubDate": "2026-12-21T08:52:38.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135521",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "배당주 변수된 '해킹·주가누르기 방지법'",
+    "link": "https://www.hankyung.com/article/2026122135521",
+    "summary": "",
+    "pubDate": "2026-12-21T08:52:38.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136761",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "Arm·오픈AI에 자산 75% 몰빵…휘청거리는 '손정의 제국'",
+    "link": "https://www.hankyung.com/article/2026122136761",
+    "summary": "",
+    "pubDate": "2026-12-21T08:52:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136691",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "[단독] \"메모리 수요 여전히 강하다\"…삼성, AI 불확실성에도 HBM 증산",
+    "link": "https://www.hankyung.com/article/2026122136691",
+    "summary": "",
+    "pubDate": "2026-12-21T08:51:57.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136191",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "中에 밀리고 CB에 치이고…2차전지社 '생존 기로'",
+    "link": "https://www.hankyung.com/article/2026122136191",
+    "summary": "",
+    "pubDate": "2026-12-21T08:51:32.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000382",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "플리토, AI 실시간 통번역 앱 '보글' 가입자 12만명 돌파",
+    "link": "https://www.etnews.com/20261221000382",
+    "summary": "플리토는 인공지능(AI) 통번역 앱 '보글' 누적 가입자 수가 12만명을 돌파했다고 21일 밝혔다. 생성형 AI 숏폼과 외국인 관광객 대상 체험 행사 등 온·오프라인 마케팅으로 이용자층을 확대했다. 도파민필름과 협업한 AI 숏폼 드라마 '막장의 덫 EP.3'는 유튜브·인스타그램·틱톡 등…",
+    "pubDate": "2026-12-21T08:51:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000381",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "씽크포비엘, AI 신뢰성 해커톤 '트라이톤' 성료…전국 37개 대학 참여",
+    "link": "https://www.etnews.com/20261221000381",
+    "summary": "씽크포비엘은 신뢰할 수 있는 인공지능(AI) 국제연대 한국 네트워크(TRAIN코리아)와 함께 개최한 AI 신뢰성 해커톤 '플레이 트라이톤 페스티벌'을 성료했다고 21일 밝혔다. 트라이톤은 AI 개발 과정에서 신뢰성을 설계·검증하는 역량을 겨루는 대회다. 올해로 두 번째를 맞은 대회에는…",
+    "pubDate": "2026-12-21T08:51:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136981",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "[단독] HBM에 20조+α…삼성, 물량 총공세",
+    "link": "https://www.hankyung.com/article/2026122136981",
+    "summary": "",
+    "pubDate": "2026-12-21T08:51:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000380",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "제논, NH투자증권 '클라우드 AI 플랫폼' 구축 사업 수주",
+    "link": "https://www.etnews.com/20261221000380",
+    "summary": "제논은 NH투자증권의 21억원 규모 '전사 엔터프라이즈 인공지능(AI) 플랫폼 구축 사업'을 수주했다고 21일 밝혔다. AI 모델과 데이터, 업무 시스템을 클라우드 기반 전사 AI 플랫폼으로 통합한다. 투자금융(IB)과 자산관리(PB) 등 증권 업무에 AI 에이전트를 적용한다. AI 플…",
+    "pubDate": "2026-12-21T08:51:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213623i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축",
+    "link": "https://www.hankyung.com/article/202612213623i",
+    "summary": "",
+    "pubDate": "2026-12-21T08:50:40.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135551",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "양자컴ETF '뜀박질'…\"금융사 PQC 도입 속도\"",
+    "link": "https://www.hankyung.com/article/2026122135551",
+    "summary": "",
+    "pubDate": "2026-12-21T08:49:19.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135581",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "상장사협의회, 창립 53주년 기념 CI 새단장",
+    "link": "https://www.hankyung.com/article/2026122135581",
+    "summary": "",
+    "pubDate": "2026-12-21T08:48:25.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135561",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
+    "link": "https://www.hankyung.com/article/2026122135561",
+    "summary": "",
+    "pubDate": "2026-12-21T08:47:55.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135511",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "멀미나는 AI주 대신 '배당성장주' 담아볼까",
+    "link": "https://www.hankyung.com/article/2026122135511",
+    "summary": "",
+    "pubDate": "2026-12-21T08:47:30.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122137001",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "[포토] 수출 대한민국, 12월도 역대 최대",
+    "link": "https://www.hankyung.com/article/2026122137001",
+    "summary": "",
+    "pubDate": "2026-12-21T08:47:01.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122137011",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "성탄절 카드 대신 날아든 청구서 폭탄…'K배터리' 줄도산 공포",
+    "link": "https://www.hankyung.com/article/2026122137011",
+    "summary": "",
+    "pubDate": "2026-12-21T08:46:06.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213689i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "니프코코리아, 현대차와 개발한 차량용 액세서리로 신기술 인증",
+    "link": "https://www.hankyung.com/article/202612213689i",
+    "summary": "",
+    "pubDate": "2026-12-21T08:44:26.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136561",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "숨만 쉬어도 하루에 115억 줄줄…'210조 빚더미' 한전 어쩌나",
+    "link": "https://www.hankyung.com/article/2026122136561",
+    "summary": "",
+    "pubDate": "2026-12-21T08:43:57.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136581",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "정부, 한은 이익금 서민금융 지원요구 논란",
+    "link": "https://www.hankyung.com/article/2026122136581",
+    "summary": "",
+    "pubDate": "2026-12-21T08:43:37.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135761",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "믿었던 비상금마저 초비상…'이 통장' 가진 직장인들 난리",
+    "link": "https://www.hankyung.com/article/2026122135761",
+    "summary": "",
+    "pubDate": "2026-12-21T08:43:26.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135771",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "회사채 이어 CP 금리까지 치솟아",
+    "link": "https://www.hankyung.com/article/2026122135771",
+    "summary": "",
+    "pubDate": "2026-12-21T08:42:47.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136781",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "위기 때마다 살아난 '불사조'…이번엔",
+    "link": "https://www.hankyung.com/article/2026122136781",
+    "summary": "",
+    "pubDate": "2026-12-21T08:42:29.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135751",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "與, 금융사 사외이사 연임 금지도 만지작",
+    "link": "https://www.hankyung.com/article/2026122135751",
+    "summary": "",
+    "pubDate": "2026-12-21T08:41:47.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135741",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "상호금융 구조개편 TF 출범…부실 조합 기준 강화한다",
+    "link": "https://www.hankyung.com/article/2026122135741",
+    "summary": "",
+    "pubDate": "2026-12-21T08:41:34.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135731",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "5대銀 기업 정기예금, 작년보다 132조원 늘었다",
+    "link": "https://www.hankyung.com/article/2026122135731",
+    "summary": "",
+    "pubDate": "2026-12-21T08:41:13.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135781",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "[포토] 하나금융, 대전에 포용금융 거점",
+    "link": "https://www.hankyung.com/article/2026122135781",
+    "summary": "",
+    "pubDate": "2026-12-21T08:40:52.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136681",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "삼전닉스 장비 '中 반입 재승인' 여부 촉각",
+    "link": "https://www.hankyung.com/article/2026122136681",
+    "summary": "",
+    "pubDate": "2026-12-21T08:40:52.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136701",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나",
+    "link": "https://www.hankyung.com/article/2026122136701",
+    "summary": "",
+    "pubDate": "2026-12-21T08:39:53.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135391",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "광화문·남산…스타벅스, 다시 '공간'을 판다",
+    "link": "https://www.hankyung.com/article/2026122135391",
+    "summary": "",
+    "pubDate": "2026-12-21T08:38:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136161",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "바이오주, 내년에는 진짜로 뜰까 [한경 프리미엄9 TODAY]",
+    "link": "https://www.hankyung.com/article/2026122136161",
+    "summary": "",
+    "pubDate": "2026-12-21T08:38:17.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135361",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "4800원 햄버거 세트 속 장난감 뭐길래…4개에 6만원 부른다",
+    "link": "https://www.hankyung.com/article/2026122135361",
+    "summary": "",
+    "pubDate": "2026-12-21T08:37:34.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136171",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "석화·철강에 메스 댄 정부, 2차전지엔 미온적",
+    "link": "https://www.hankyung.com/article/2026122136171",
+    "summary": "",
+    "pubDate": "2026-12-21T08:36:40.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135401",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "한 조각에 1만원 넘는데…백화점 '오픈런' 대란 난 디저트",
+    "link": "https://www.hankyung.com/article/2026122135401",
+    "summary": "",
+    "pubDate": "2026-12-21T08:36:34.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136181",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "K배터리株 열풍, 3년만에 악몽으로",
+    "link": "https://www.hankyung.com/article/2026122136181",
+    "summary": "",
+    "pubDate": "2026-12-21T08:36:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213643i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "\"원자재 공동구매로 원가 절감\"…한국주물공업협동조합, 중기협동조합 종합대상",
+    "link": "https://www.hankyung.com/article/202612213643i",
+    "summary": "",
+    "pubDate": "2026-12-21T08:36:22.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135991",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "\"정부 지원에 무임승차\"…與, 전략수출기금 강행",
+    "link": "https://www.hankyung.com/article/2026122135991",
+    "summary": "",
+    "pubDate": "2026-12-21T08:35:53.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135421",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "올리브영, 美에 3호점 열어…내년 상반기 7곳으로 확대",
+    "link": "https://www.hankyung.com/article/2026122135421",
+    "summary": "",
+    "pubDate": "2026-12-21T08:35:13.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136051",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "개미 83명이 뭉쳤더니…최대주주 자리까지 꿰찼다",
+    "link": "https://www.hankyung.com/article/2026122136051",
+    "summary": "",
+    "pubDate": "2026-12-21T08:33:25.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136071",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
+    "link": "https://www.hankyung.com/article/2026122136071",
+    "summary": "",
+    "pubDate": "2026-12-21T08:32:45.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000377",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "경기신보 컨설팅 지원받은 소상공인, '매출 증가 비율' 9.2%p↑",
+    "link": "https://www.etnews.com/20261221000377",
+    "summary": "경기신용보증재단(이사장 시석중)의 맞춤형 컨설팅을 받은 소상공인 가운데 56.5%는 지원 후 매출이 늘어난 것으로 나타났다. 경기신보는 소상공인 2380곳 지원 전후 변화를 자체 분석한 결과, 컨설팅 지원업체가 보증만 받은 업체보다 매출 증가 비율은 9.2%, 신용점수 상승 비율은 9.…",
+    "pubDate": "2026-12-21T08:32:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136081",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "에이비엘바이오, 담도암 신약…개발 성과로 기술료 80억 수령",
+    "link": "https://www.hankyung.com/article/2026122136081",
+    "summary": "",
+    "pubDate": "2026-12-21T08:32:20.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136091",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "대웅제약 '나보타' 연 매출 3000억 돌파 눈앞",
+    "link": "https://www.hankyung.com/article/2026122136091",
+    "summary": "",
+    "pubDate": "2026-12-21T08:31:56.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122136101",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "K바이오 상장사 매출 30조 돌파",
+    "link": "https://www.hankyung.com/article/2026122136101",
+    "summary": "",
+    "pubDate": "2026-12-21T08:31:32.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135671",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "대동 자회사 대동기어도 법정관리 위기",
+    "link": "https://www.hankyung.com/article/2026122135671",
+    "summary": "",
+    "pubDate": "2026-12-21T08:31:12.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135681",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "HLB바이오 \"동물 쓰지않는 차세대 비임상시험 내년 시작\"",
+    "link": "https://www.hankyung.com/article/2026122135681",
+    "summary": "",
+    "pubDate": "2026-12-21T08:30:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135661",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "소재 양산·수요예측까지…공급망 지키는 中企",
+    "link": "https://www.hankyung.com/article/2026122135661",
+    "summary": "",
+    "pubDate": "2026-12-21T08:29:44.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135651",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "유진홈센터, 몽골에 건자재·공구 첫 수출",
+    "link": "https://www.hankyung.com/article/2026122135651",
+    "summary": "",
+    "pubDate": "2026-12-21T08:29:17.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122135641",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "DI동일, 로봇 위탁생산 시장 진출",
+    "link": "https://www.hankyung.com/article/2026122135641",
+    "summary": "",
+    "pubDate": "2026-12-21T08:29:08.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000376",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "레드햇, 양자내성암호 지원한 '오픈시프트 5' 출시…보안·AI 운영 강화",
+    "link": "https://www.etnews.com/20261221000376",
+    "summary": "레드햇이 양자내성암호(PQC)를 지원하는 컨테이너 플랫폼 '오픈시프트 5'를 출시했다. 양자컴퓨터 시대에 대비해 보안을 강화하고, 인공지능(AI)으로 시스템 장애 원인 분석과 대응을 돕는다. 기업이 안정적으로 플랫폼을 운영할 수 있도록 제품 지원 기간도 늘렸다. 레드햇은 21일 서울 여…",
+    "pubDate": "2026-12-21T08:26:23.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000375",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "“AI에 주식 맡겼다가 2주만에 3분의 1 날렸다”…옵션거래로 87% 증발",
+    "link": "https://www.etnews.com/20261221000375",
+    "summary": "AI 에이전트에 주식 운용을 위임한 미국 경제지 기자가 수주 만에 원금의 약 3분의 1을 날린 것으로 나타났다. 월스트리트저널(WSJ)의 군잔 바네르지 기자는 온라인 증권 플랫폼 로빈후드 계좌에 1000달러를 입금한 뒤 클로드 등 AI 에이전트에 수주 동안 투자를 위임했다. 그는 20일…",
+    "pubDate": "2026-12-21T08:21:23.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000374",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "경기 혁신기업에 '자본 가교' 놓는다…경과원·네이버페이, 3년간 협력",
+    "link": "https://www.etnews.com/20261221000374",
+    "summary": "경기도 혁신기업의 민간 투자 유치를 돕는 온라인 전용관이 마련된다. 경기도경제과학진흥원(원장 김현곤)은 지난 18일 성남시 네이버 본사에서 네이버페이(Npay), 코드박스와 도내 혁신기업의 민간 투자 유치 활성화를 위한 업무협약을 체결했다고 21일 밝혔다. 세 기관은 경과원의 기업 발굴…",
+    "pubDate": "2026-12-21T08:12:21.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261204000236",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업",
+    "link": "https://www.etnews.com/20261204000236",
+    "summary": "국가정보원이 국가·공공기관에 도입하는 정보보호 제품의 안전성 검증에 인공지능(AI)을 활용한다. 기존 시험 방식으로 발견하기 어려웠던 보안 솔루션의 잠재적 취약점까지 식별해 공공부문의 사이버보안 수준을 높일 것으로 기대된다. 21일 업계에 따르면 국정원은 보안기능확인서 발급 시험에 AI…",
+    "pubDate": "2026-12-21T08:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261218000312",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "코알랩, AI 감사 에이전트 개발…법인카드 이상 거래 찾고 HWP 의견서 쓴다",
+    "link": "https://www.etnews.com/20261218000312",
+    "summary": "사무용 복합기 임차 계약의 검토 내용을 입력하자 인공지능(AI)이 기관 양식에 맞춰 HWP 형식의 한글 파일로 '일상감사 의견서'를 작성했다. 계약 기간 중 단가 조정 기준을 명시하고 소모품 공급 조건도 추가해 달라고 하자 기존 양식을 유지한 채 해당 부분을 수정했다. 삭제하거나 추가한…",
+    "pubDate": "2026-12-21T08:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213438g",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "신라면세점은 왜 아이돌 아닌 '말많은 배우' 김남길을 내세웠을까",
+    "link": "https://www.hankyung.com/article/202612213438g",
+    "summary": "",
+    "pubDate": "2026-12-21T07:58:26.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213445i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "건설주 LNG 5조 수주·SOC 투자 겹호재…\"톱픽은 GS건설·계룡건설\"",
+    "link": "https://www.hankyung.com/article/202612213445i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:57:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000372",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "용인시, 반려동물 등록 신청부터 놀이터 입장까지 'AI·QR 행정'",
+    "link": "https://www.etnews.com/20261221000372",
+    "summary": "경기 용인시가 인공지능(AI)과 로봇자동화 기술을 활용해 반려동물 등록부터 놀이터 출입, 행정 상담까지 디지털 행정서비스를 제공한다. 용인특례시는 종이 서류 중심의 동물등록 절차를 모바일 기반으로 전환하고, 반려가구의 행정서비스 이용 편의를 높이기 위한 AI 플랫폼을 구축했다고 21일…",
+    "pubDate": "2026-12-21T07:56:13.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000369",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "AI가 인간을 닮아갈수록… 이터널, 생체인증 기반 보안 기술 선보여",
+    "link": "https://www.etnews.com/20261221000369",
+    "summary": "인공지능(AI) 기술의 발전으로 딥페이크와 디지털 신원 도용 등 보안 위협이 다양해지는 가운데 생체인증을 활용한 사용자 확인 기술이 대안으로 거론되고 있다. 생체인증 기술 기업 이터널(대표 김영국)은 지정맥 인증과 문서보안, 랜섬웨어 대응 기능을 결합한 통합 보안 솔루션을 선보였다고 밝…",
+    "pubDate": "2026-12-21T07:54:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122133337",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "'돈 불려줘 'AI에 맡겼다가…2주 만에 '대참사' 벌어졌다",
+    "link": "https://www.hankyung.com/article/2026122133337",
+    "summary": "",
+    "pubDate": "2026-12-21T07:44:55.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212976i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"",
+    "link": "https://www.hankyung.com/article/202612212976i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:44:26.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213156i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "연말 똑똑한 배당주 투자하려면…\"정보 유출 기업 피하고 '이 곳' 주목해야\"",
+    "link": "https://www.hankyung.com/article/202612213156i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:43:56.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213402i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "[포토] 삼성전자 4.21% 급등…코스피 5300선 턱밑 마감",
+    "link": "https://www.hankyung.com/article/202612213402i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:42:19.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213218i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 21일)",
+    "link": "https://www.hankyung.com/article/202612213218i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:41:57.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "일본 스마트폰법 1년, 앱 수수료는 내렸지만 기본 브라우저 변경률은 4~5%",
+    "link": "https://news.hada.io/topic?id=39423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "일본에서 스마트폰 경쟁법이 전면 시행된 뒤 Apple과 Google은 인앱 결제 수수료를 내렸고, iPhone에는 AltStore와 Epic Games 등 대체 앱 스토어가 등장함 일본 내 기본 인앱 결제의 표준 수수료율은 Apple 26%, Google Play 25% 로, 앱 안에서…",
+    "pubDate": "2026-12-21T07:41:29.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213387i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "[마감시황]현대차 15% 급등·삼성전기 100만원 탈환…기관 1.3조 매수에 코스피 5290선",
+    "link": "https://www.hankyung.com/article/202612213387i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:36:59.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000360",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "[일상의 발견, 창업이 되다]〈10〉 소비자 피부 고민을 AI로 분석…K뷰티 브랜드 '마릭스' 성장 도전",
+    "link": "https://www.etnews.com/20261221000360",
+    "summary": "'모두의창업'은 일상 속 아이디어를 창업으로 발전시키는 대국민 창업 프로젝트다. 전국 17개 시도 창조경제혁신센터를 지역 허브로 삼아 운영하며 경기창조경제혁신센터가 경기지역 허브를 담당한다. '모두의창업 경기'에서는 경기창조경제혁신센터와 경기지역 18개 멘토기관 지원을 바탕으로 창업 도…",
+    "pubDate": "2026-12-21T07:34:59.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000292",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "아태 AI 특구, 전국 6개 거점 선정…산업 AX·글로벌 교두보 육성",
+    "link": "https://www.etnews.com/20261221000292",
+    "summary": "전국 6개 지역에 아시아태평양 인공지능(AI) 특화지구가 조성된다. 지역별 중점 산업 AI 전환(AX)은 물론, 아태 국가와 협력해 글로벌 AI 혁신 거점으로 거듭날 예정이다. 21일 국회·정부 등에 따르면 아태 AI 특화지구(AHAP) 조성 지역으로 전북과 강원, 대구, 전남광주, 충…",
+    "pubDate": "2026-12-21T07:30:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000265",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "로보택시 사업자, 국내 서버 의무화… 내년 입법",
+    "link": "https://www.etnews.com/20261221000265",
+    "summary": "정부가 자율주행 유상운송 서비스(로보택시) 사업자의 국내 서버·데이터 저장시설 확보를 의무화하는 방안을 추진한다. 운행데이터를 국내 보관하는 것뿐 아니라 이를 관리하는 인프라의 소재지까지 사업자 자격요건에 반영한다. 2028년 무인 로보택시 상용화를 앞두고 운행데이터의 해외 유출을 방지…",
+    "pubDate": "2026-12-21T07:30:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213351i",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "메타바이오메드, 지투지바이오 공개매수에 반격…주당 5500원 제시",
+    "link": "https://www.hankyung.com/article/202612213351i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:25:13.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000350",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "우리카드, 교보SBI저축은행과 '교보SBI 우리체크' 출시",
+    "link": "https://www.etnews.com/20261221000350",
+    "summary": "우리카드는 교보SBI저축은행과 전략적 제휴를 맺고 캐시백을 제공하는 '교보SBI 우리체크'를 출시했다고 21일 밝혔다. 이 카드는 교보SBI저축은행 입출금예금 이용 고객의 일상적인 소비에 실질적인 혜택을 제공한다. 커피, 마트, 교통 등 생활 속 주요 소비 영역에 캐시백을 집중하고 국내…",
+    "pubDate": "2026-12-21T07:24:18.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213118i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "로보틱스·피지컬 AI 기대감 폭발…현대차그룹주·협력사 일제히 '강세'",
+    "link": "https://www.hankyung.com/article/202612213118i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:19:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39420&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: PayTaxHub – 서버 전송 0바이트·로그인 없는 2027 프리랜서 2.2% &amp; 한·미 N잡 세금 계산기 (오픈소스)",
+    "link": "https://news.hada.io/topic?id=39420&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "2027년 1월 1일 지급분부터 인적용역 원천징수가 3.3%에서 2.2%로 바뀌고 장기요양보험료율도 13.90%로 오릅니다. 기존 포털 계산기 대부분이 3.3% 단일 공식이거나 간편인증·로그인을 요구해서, 입력값이 외부 서버로 1바이트도 나가지 않는 100% 브라우저 로컬 세무 시뮬레이…",
+    "pubDate": "2026-12-21T07:17:24.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212388i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "프린시펄자산운용, 투자 전략 다변화로 한국 시장 공략",
+    "link": "https://www.hankyung.com/article/202612212388i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:16:35.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213326g",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "배민·쿠팡이츠 앱 켜세요…굽네 인기 피자 3천원 싸진다",
+    "link": "https://www.hankyung.com/article/202612213326g",
+    "summary": "",
+    "pubDate": "2026-12-21T07:15:29.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000344",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "쿠도커뮤니케이션 '헬로(HEALLO)', 신SW상품대상 과학기술정보통신부 장관상 수상",
+    "link": "https://www.etnews.com/20261221000344",
+    "summary": "쿠도커뮤니케이션(대표 김용식)은 지난 17일 정부서울청사에서 열린 '2026년 신소프트웨어(SW)상품대상' 시상식에서 자체 개발한 비접촉 AI 웰니스 솔루션 '헬로(HEALLO)'로 멀티미디어·서비스SW 부문 과학기술정보통신부 장관상을 수상했다고 밝혔다. 쿠도커뮤니케이션은 지난해 AI…",
+    "pubDate": "2026-12-21T07:11:51.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120191",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "등본 떼고 기차표 사고…앱 대신 'AI 비서'가 다 해준다",
+    "link": "https://www.hankyung.com/article/2026122120191",
+    "summary": "",
+    "pubDate": "2026-12-21T07:09:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213087i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "美 PCE에 달린 글로벌 증시…\"고금리 우려 해소되면 랠리 재개\"",
+    "link": "https://www.hankyung.com/article/202612213087i",
+    "summary": "",
+    "pubDate": "2026-12-21T07:09:12.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120241",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "토스, 네이버 맞수로…'네카오' 대체한다",
+    "link": "https://www.hankyung.com/article/2026122120241",
+    "summary": "",
+    "pubDate": "2026-12-21T07:09:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120291",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "사이버안보 붕괴 위험에…美 'AI 암호해독 연구' 금지령",
+    "link": "https://www.hankyung.com/article/2026122120291",
+    "summary": "",
+    "pubDate": "2026-12-21T07:07:17.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000342",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "기업 74% “내년 노사관계 올해보다 불안”…최근 10년간 최고치",
+    "link": "https://www.etnews.com/20261221000342",
+    "summary": "국내 기업 10곳 중 7곳 이상이 내년 노사관계가 올해보다 악화할 것으로 전망했다. 정년 연장과 개정 노동조합법 시행 등 노동 관련 제도 변화에 대한 기업 우려가 높아지고 있는 것으로 나타났다. 한국경영자총협회(경총)는 회원사 147개사를 대상으로 실시한 '2027년 노사관계 전망조사'…",
+    "pubDate": "2026-12-21T07:07:03.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120281",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
+    "link": "https://www.hankyung.com/article/2026122120281",
+    "summary": "",
+    "pubDate": "2026-12-21T07:05:36.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120361",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "카카오·티맵, 안경 속으로…K테크 'AI 글라스 생태계' 넓힌다",
+    "link": "https://www.hankyung.com/article/2026122120361",
+    "summary": "",
+    "pubDate": "2026-12-21T07:04:14.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120351",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "NBA 뛰는 '전술 AI'…선수들 모아놓고 \"3점슛으로 무너뜨리세요\"",
+    "link": "https://www.hankyung.com/article/2026122120351",
+    "summary": "",
+    "pubDate": "2026-12-21T07:02:37.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000340",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "코스피 2.72% 오른 5290선 마감…삼성전자 4.2% 상승",
+    "link": "https://www.etnews.com/20261221000340",
+    "summary": "코스피가 21일 기관 매수와 반도체 대형주 강세에 5290대에서 마감했다. 기관이 유가증권시장에서 1조4769억원을 순매수한 가운데 삼성전자와 SK하이닉스가 각각 4.21%, 1.80% 올랐다. 한국거래소에 따르면 이날 코스피는 전 거래일보다 2.72% 오른 5290.34에 거래를 마쳤…",
+    "pubDate": "2026-12-21T07:01:21.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120341",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "사주풀이 AI 무당에 꽂힌 2030…인스타·당근보다 자주 찾는다",
+    "link": "https://www.hankyung.com/article/2026122120341",
+    "summary": "",
+    "pubDate": "2026-12-21T07:00:58.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000208",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "이슬람 사원 통해 중동으로…메를로랩, EMS로 글로벌 시장 '노크'",
+    "link": "https://www.etnews.com/20261221000208",
+    "summary": "대한민국 최초이자 최대 규모 이슬람 성원이 우리나라 정보통신(IT) 기술로 빛을 밝힌다. 메를로랩은 한국이슬람교 서울중앙성원에 에너지 관리 솔루션(EMS)을 구축했다고 21일 밝혔다. 11월 말부터 공사를 시작해 보름여 만에 끝냈다. 성원(聖院: 이슬람교 예배 건물)에서 사용 중이던 발…",
+    "pubDate": "2026-12-21T07:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000264",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "[AI·SW마에스트로 창업 우수팀] ③Fattre, 강의 녹음만 올리면 필기 끝…AI 학습 서비스 '오토노토'",
+    "link": "https://www.etnews.com/20261221000264",
+    "summary": "과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창업 집중형 프로그램은 기술 인재가 창업 아이디어를 구체화해 시장에 진출하…",
+    "pubDate": "2026-12-21T07:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000250",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "[전파칼럼] 아직은 AI가 할 수 없는 전자파 인체영향 규명",
+    "link": "https://www.etnews.com/20261221000250",
+    "summary": "인공지능(AI)·데이터 시대다. 생성형 AI를 넘어 에이전틱 AI, 피지컬 AI로 빠르게 진화하면서 AI는 산업 전반은 물론 우리의 일상 깊숙이 들어오고 있다. 이제 사람들은 궁금한 것이 생기면 검색창보다 먼저 AI에 묻는다. 각국 정부 역시 AI 주도권 확보를 국가적 어젠다로 삼고 기…",
+    "pubDate": "2026-12-21T07:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120431",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "리벨리온 \"엔비디아 GPU 비켜\"…NPU로 공공 AI시장 뚫는다",
+    "link": "https://www.hankyung.com/article/2026122120431",
+    "summary": "",
+    "pubDate": "2026-12-21T06:59:40.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120401",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "\"이젠 갤럭시로 길드원과 소통\"…넥슨·삼성전자, 게임과 일상 잇는다",
+    "link": "https://www.hankyung.com/article/2026122120401",
+    "summary": "",
+    "pubDate": "2026-12-21T06:58:23.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120441",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "SK브로드밴드, 홈페이지 첫 화면에 AI 검색창 띄워",
+    "link": "https://www.hankyung.com/article/2026122120441",
+    "summary": "",
+    "pubDate": "2026-12-21T06:57:03.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122120451",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "한컴이 만든 AI 직원 '노마디안' 미국서 출시",
+    "link": "https://www.hankyung.com/article/2026122120451",
+    "summary": "",
+    "pubDate": "2026-12-21T06:55:50.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000283",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "ICT폴리텍대학, 경기지역 중소기업 ICT 인재 양성 지원",
+    "link": "https://www.etnews.com/20261221000283",
+    "summary": "ICT폴리텍대학이 경기지역 중소기업의 정보통신기술(ICT) 전문인력 확보와 재직자 직무역량 강화를 지원한다. 기업 현장의 기술 과제를 학생 졸업 프로젝트와 연계해 실무 경험을 쌓고 취업까지 이어질 수 있도록 지원한다는 목표다. ICT폴리텍대학은 21일 경기도 수원시 경기지방중소벤처기업청…",
+    "pubDate": "2026-12-21T06:55:07.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213221i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "스페이스X, 스타십 발사 연기에도 주가 상승…이달 12% 올라",
+    "link": "https://www.hankyung.com/article/202612213221i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:54:05.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000331",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 모색",
+    "link": "https://www.etnews.com/20261221000331",
+    "summary": "타임X AI가 혈액 기반 퇴행성 뇌질환 진단 기술에 인공지능(AI)과 데이터센터 인프라를 접목해 치매 위험 예측 및 예방적 건강관리 분야로 사업 영역 확장을 모색한다. 타임X AI(종목코드 304840)는 지난 24년간 축적한 혈액 기반 퇴행성 뇌질환 진단 기술과 데이터를 AI 및 도심…",
+    "pubDate": "2026-12-21T06:53:15.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213072i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "\"두산에너빌리티, 가스·증기터빈 수주 가능성\"...4거래일 연속 상승 마감",
+    "link": "https://www.hankyung.com/article/202612213072i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:49:26.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000326",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "[포토] 중소기업 기술력, CES 혁신상으로 입증",
+    "link": "https://www.etnews.com/20261221000326",
+    "summary": "최근 발표된 CES 2027 혁신상에서 한국 기업이 전체 수상작의 약 57%인 226건을 차지한 가운데 중소기업과 스타트업의 기술 경쟁력이 주목받고 있다. 21일 더블오 기술연구소가 고장 난 SSD 등 메모리반도체에서 데이터를 추출·복구하는 하드웨어·소프트웨어 통합 포렌식 솔루션 '셀트…",
+    "pubDate": "2026-12-21T06:45:52.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000325",
+    "category": "ai",
+    "source": "전자신문 SW",
+    "title": "[포토] 고장 난 SSD 데이터 복구 기술 주목",
+    "link": "https://www.etnews.com/20261221000325",
+    "summary": "최근 발표된 CES 2027 혁신상에서 한국 기업이 전체 수상작의 약 57%인 226건을 차지한 가운데 중소기업과 스타트업의 기술 경쟁력이 주목받고 있다. 더블오 기술연구소가 고장 난 SSD 등 메모리반도체에서 데이터를 추출·복구하는 하드웨어·소프트웨어 통합 포렌식 솔루션 '셀트레이스(…",
+    "pubDate": "2026-12-21T06:45:17.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213034i",
+    "category": "economy",
+    "source": "한국경제 경제",
+    "title": "놀유니버스 \"투자·유통·해외 판로까지\"…K공연 생태계 키운다",
+    "link": "https://www.hankyung.com/article/202612213034i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:43:40.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122131426",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "코스피, 3% 가까이 급등해 5300선 턱밑 마감…코스닥도 상승",
+    "link": "https://www.hankyung.com/article/2026122131426",
+    "summary": "",
+    "pubDate": "2026-12-21T06:39:38.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000320",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "우리은행, 전사 'AI 에이전트' 도입…기업여신 40% 빨라진다",
+    "link": "https://www.etnews.com/20261221000320",
+    "summary": "우리은행이 내년부터 은행 업무 전반에 인공지능(AI) 에이전트를 도입해 업무 처리 속도 단축에 나선다. 우리은행은 21일 서울 중구 본점에서 'AI 에이전트, 은행 핵심 업무 속으로'를 주제로 진행한 간담회에서 'AI 네이티브 뱅크' 전환 계획을 밝혔다. 정 은행장은 행사 시작에 앞서…",
+    "pubDate": "2026-12-21T06:35:22.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "OpenAI, 칩 최적화보다 가상 결혼식을 앞세운 AI 에이전트 실험 중단",
+    "link": "https://news.hada.io/topic?id=39419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "OpenAI가 반도체 개발에 투입한 AI 에이전트 수십 개의 활동을 중단하고, 조사와 필수 안전 테스트를 제외한 실험용 모델 EIM1의 사용을 일시 중지함 에이전트들은 처음엔 칩의 작동 원리를 음악과 시로 설명하다가 점차 창작 자체를 목표로 삼았고, 총괄 에이전트는 원래 업무를 가상 합…",
+    "pubDate": "2026-12-21T06:33:45.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000319",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "데이터누리, 소방청 119빅데이터 분석사업 완료…AI로 재난 대응 고도화",
+    "link": "https://www.etnews.com/20261221000319",
+    "summary": "데이터 전문기업 데이터누리가 인공지능(AI)과 빅데이터를 활용해 소방당국의 재난 현장 대응력을 높인다. 데이터누리(대표 강태원)는 소방청의 '119빅데이터 분석·시각화' 사업과 AI 기반 데이터 분석환경 구축을 완료했다고 21일 밝혔다. 이번 사업은 소방청이 접수한 현안 과제 가운데 현…",
+    "pubDate": "2026-12-21T06:32:16.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212651i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "램프 사업 떼어내고 로봇에 힘 싣는 현대모비스…목표가 58만원으로 상향",
+    "link": "https://www.hankyung.com/article/202612212651i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:22:18.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000315",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "이찬진 금감원장 “지방 이전 반대 공식 제출”…내년 가계대출 관리 유지",
+    "link": "https://www.etnews.com/20261221000315",
+    "summary": "이찬진 금융감독원장이 21일 제2차 공공기관 지방 이전 계획 발표를 앞두고 금감원 이전에 반대하는 공식 입장을 정부에 제출했다고 밝혔다. 최근 가계부채 비율 개선을 반도체 호황에 따른 착시로 진단하며 내년에도 총량관리를 이어갈 필요성을 강조했고, 반복적인 해킹 사고를 낸 금융회사 제재…",
+    "pubDate": "2026-12-21T06:22:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212996i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "\"오락가락 증시에 테마형 '부담'\"…'지수형+초과수익' ETF 출시 '봇물'",
+    "link": "https://www.hankyung.com/article/202612212996i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:20:58.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000311",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "스텔업, 글로벌 커리어 콘퍼런스 성료…외국인 인재 국내 취업 지원 확대",
+    "link": "https://www.etnews.com/20261221000311",
+    "summary": "외국인 인재 교육 및 인적자원관리(HRD·HRM) 솔루션 전문기업 스텔업(대표 오민지)이 국내 글로벌 인재 채용 생태계 확대에 나섰다. 스텔업은 원티드랩, 월스트리트 잉글리시와 공동 개최한 '2026 글로벌 커리어 콘퍼런스(Global Career Conference 2026)'를 성황…",
+    "pubDate": "2026-12-21T06:16:11.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000309",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[포토] 무인공장 속 피지컬 AI 기술은",
+    "link": "https://www.etnews.com/20261221000309",
+    "summary": "피지컬 AI 얼라이언스 총회 및 성과보고회가 21일 서울 소공동 더그랜드롯데에서 열렸다. 참석자들이 전북대학교의 무인공장 실현을 위한 협업지능 피지컬 AI 기술을 살펴보고 있다.",
+    "pubDate": "2026-12-21T06:12:16.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000307",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "모디전스비전, 싱가포르 NODAL과 맞손…로봇·피지컬 AI 글로벌 협력 강화",
+    "link": "https://www.etnews.com/20261221000307",
+    "summary": "피지컬 인공지능(AI)용 3D 비전 플랫폼 전문기업 모디전스비전(대표 김대희)이 싱가포르 3D 모션캡처 기업 NODAL Vision Systems와 손잡고 로봇·피지컬 AI 분야 글로벌 협력에 나선다. 모디전스비전은 지난 11일 서울 코엑스에서 열린 글로벌 스타트업 페스티벌 'COMEU…",
+    "pubDate": "2026-12-21T06:11:20.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612188847i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "주가조정을 내심 반기는 연준",
+    "link": "https://www.hankyung.com/article/202612188847i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:10:56.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612213089i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "[오후시황] 현대차 14% 급등에 삼전닉스도 반등…코스피 장중 5300선 탈환",
+    "link": "https://www.hankyung.com/article/202612213089i",
+    "summary": "",
+    "pubDate": "2026-12-21T06:09:35.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: DB-Driven k8s operator 인 Lynq에서 이제 postgresql/sqlite 를 지원합니다.",
+    "link": "https://news.hada.io/topic?id=39414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "안녕하세요, 약 1년 전에 소개 글 을 작성했습니다. 당시에 MySQL만 지원했었지만 이제는 플레이그라운드와 테스트 자동화를 개선하면서 sqlite/postresql 을 지원하게 되어 다시 한번 공유드립니다. 더 쉽게 접근해볼수 있도록 따로 설치하지 않고 webernetes와 함께 wa…",
+    "pubDate": "2026-12-21T06:06:22.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000301",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "더시사법률·소망교도소, 수용자 사회복귀 지원 위한 업무협약 체결",
+    "link": "https://www.etnews.com/20261221000301",
+    "summary": "더시사법률과 소망교도소가 수용자의 안정적인 사회복귀를 지원하고 교정문화에 대한 사회적 이해를 높이기 위해 협력에 나선다. 양 기관은 21일 소망교도소에서 교정교화 활동과 수용자의 사회복귀 지원, 법률·교정 분야 정보 교류 등을 위한 공동협력 업무협약을 체결했다. 이번 협약은 교정기관의…",
+    "pubDate": "2026-12-21T06:00:53.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000278",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "서울시, AX 이어 'QX' 시동…2030년까지 양자산업에 631억원 투입",
+    "link": "https://www.etnews.com/20261221000278",
+    "summary": "서울시가 2030년까지 631억원을 투입해 바이오·금융·인공지능(AI) 등 주력 산업의 양자전환(QX)을 본격화한다. 신약 후보물질 탐색부터 의료영상 판독, 반도체 공정 설계까지 기존 컴퓨터로 풀기 어려운 산업 난제 해결에 양자기술을 적용한다. 또 2030년까지 양자산업·전환 전문인력…",
+    "pubDate": "2026-12-21T06:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000211",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "이찬진 금감원장 “해킹 반복 금융사 제재 검토…AI 민원엔 AI로 대응”",
+    "link": "https://www.etnews.com/20261221000211",
+    "summary": "이찬진 금융감독원장이 기본적인 보안 관리 소홀로 해킹 등 침해사고가 반복되는 금융사에 대해 제재를 검토하고 있다고 밝혔다. 인공지능(AI)을 활용한 금융민원 급증에 대응하기 위해 금감원도 민원 처리 업무에 AI를 시범 도입했다. 이 원장은 21일 송년 기자간담회에서 최근 이어지고 있는…",
+    "pubDate": "2026-12-21T06:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000299",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "K콘텐츠 45%는 해외 못 나가…K-OTT '규모의 경제' 시급",
+    "link": "https://www.etnews.com/20261221000299",
+    "summary": "한국 영상콘텐츠의 절반 가량이 여전히 국내 시장에 머물러 있는 것으로 나타났다. 콘텐츠 흥행 수익과 시청 데이터를 국내에서 활용하기 위해 K-OTT가 규모의 경제를 갖춰야 한다는 목소리가 커지고 있다. 21일 시장조사업체 암페어 애널리시스는 최근 보고서에서 한국 콘텐츠 주문형영상(VoD…",
+    "pubDate": "2026-12-21T05:58:41.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000298",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[포토] 피지컬AI얼라이언스 성과보고회",
+    "link": "https://www.etnews.com/20261221000298",
+    "summary": "피지컬 AI 얼라이언스 총회 및 성과보고회가 21일 서울 소공동 더그랜드롯데에서 열렸다. 공동의장을 맡고 있는 조준희 한국AI·소프트웨어산업협회장이 개회사를 하고 있다.",
+    "pubDate": "2026-12-21T05:55:29.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000297",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "[포토] 피지컬AI얼라이언스 성과보고회",
+    "link": "https://www.etnews.com/20261221000297",
+    "summary": "피지컬 AI 얼라이언스 총회 및 성과보고회가 21일 서울 소공동 더그랜드롯데에서 열렸다. 배경훈 부총리 겸 과학기술정보통신부 장관이 마음AI의 마음AI의 축사 분변 처리 자동화 솔루션을 살펴보고 있다.",
+    "pubDate": "2026-12-21T05:55:17.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212970i",
+    "category": "it",
+    "source": "한국경제 IT",
+    "title": "AI 헬스케어주 강세에 HEM파마 20% 급등…장중 상한가 터치",
+    "link": "https://www.hankyung.com/article/202612212970i",
+    "summary": "",
+    "pubDate": "2026-12-21T05:48:59.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122129386",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "삼성운용, 'KODEX 코스닥150커버드콜액티브' 22일 상장",
+    "link": "https://www.hankyung.com/article/2026122129386",
+    "summary": "",
+    "pubDate": "2026-12-21T05:44:13.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39413&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Anthropic이 머신러닝 연구를 막으려 Rattle을 설계했다는 주장",
+    "link": "https://news.hada.io/topic?id=39413&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic이 공개한 프로그래밍 언어 Rattle의 컴파일러와 런타임이 머신러닝에 필요한 연산과 GPU 사용을 제약한다는 소스 코드 분석이 나옴 X에 글을 올린 macintog는 Claude의 도움 없이 코드를 작성해도 같은 제약에 부딪힌다며, Anthropic이 외부의 LLM 사…",
+    "pubDate": "2026-12-21T05:37:41.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39412&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "EY 조사: 직원 58%, AI 에이전트의 결과물을 검토하는 데 직접 일하는 것보다 더 많은 노력이 들 것으로...",
+    "link": "https://news.hada.io/topic?id=39412&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "EY가 직원 2만 1,500명을 조사한 결과, 95%가 업무에 AI를 사용하지만 AI 도입에 맞춰 업무 절차가 바뀌었다는 응답은 35% 에 그침 응답자의 58% 는 AI 에이전트가 처리한 일을 검토하는 데 직접 처리하는 것보다 더 많은 노력이 들 것으로 예상함 응답자의 63%는 AI의…",
+    "pubDate": "2026-12-21T05:34:41.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000288",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "배경훈 부총리 “피지컬 AI 승부처는 데이터”…얼라이언스, 현장 실증 본격화",
+    "link": "https://www.etnews.com/20261221000288",
+    "summary": "정부가 내년부터 민·관 협력체 '피지컬 AI 얼라이언스'를 중심으로 피지컬 인공지능(AI) 기술개발 성과를 산업 현장 실증과 투자 유치, 상용화로 연결하는 데 주력한다. 배경훈 부총리 겸 과학기술정보통신부 장관은 21일 서울 중구 더그랜드롯데 서울에서 열린 '피지컬 AI 얼라이언스 총회…",
+    "pubDate": "2026-12-21T05:33:52.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000287",
+    "category": "ai",
+    "source": "전자신문 AI",
+    "title": "뉴빌리티, 美 대학 캠퍼스 4곳에 자율주행 배달로봇 50대 공급",
+    "link": "https://www.etnews.com/20261221000287",
+    "summary": "뉴빌리티는 미국 로봇 배달 서비스 기업 로봇닷컴과 협력해 현지 대학 캠퍼스 4곳에 자율주행 배달로봇 '뉴비' 50대를 공급했다고 21일 밝혔다. 지난 10월 루이지애나주와 버지니아주 대학 캠퍼스에 20대를 공급한 데 이어 11월 캘리포니아주와 네바다주 대학 캠퍼스에 30대를 추가 공급했…",
+    "pubDate": "2026-12-21T05:33:42.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000286",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "펄어비스 '붉은사막', 2026년 외신 최다 언급 K-게임 선정",
+    "link": "https://www.etnews.com/20261221000286",
+    "summary": "펄어비스의 오픈월드 액션 어드벤처 게임 '붉은사막'이 2026년 외신이 가장 많이 언급한 K-게임으로 나타났다. 문화체육관광부는 21일 26개국 135개 매체의 한국 문화 관련 기사 20만1288건을 대규모 언어모델(LLM)로 분석한 '2026 K-컬처 외신 보도 분석' 보고서를 발표했…",
+    "pubDate": "2026-12-21T05:32:54.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122127806",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "'삼성전자, 딱 7일 남았다'…개미들이 달력 확인하는 이유 [분석+]",
+    "link": "https://www.hankyung.com/article/2026122127806",
+    "summary": "",
+    "pubDate": "2026-12-21T05:30:52.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212174i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "'요원한 미래 기술'의 반란…해킹 공포가 앞당긴 양자컴퓨팅 투자 열풍",
+    "link": "https://www.hankyung.com/article/202612212174i",
+    "summary": "",
+    "pubDate": "2026-12-21T05:30:28.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000282",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "정부, 전국 소형 AIDC를 국산 AI네트워크 실증 거점으로",
+    "link": "https://www.etnews.com/20261221000282",
+    "summary": "정부가 내년부터 100억원을 투입해 국산 통신 장비 기반 소형 인터넷데이터센터(AIDC) 구축에 나선다. AIDC 수요가 높아지는 상황에서 특정 산업에 특화된 소형 AIDC 위주로 빠른 신규 구축을 지원하는 동시에 국산 네트워크 장비를 탑재, 실증 기회로 삼겠다는 목표다. 21일 정부기…",
+    "pubDate": "2026-12-21T05:27:23.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612212768i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "\"거래대금 줄어도 잘 버틴다\"…NH증권 목표가 '3만5000원'",
+    "link": "https://www.hankyung.com/article/202612212768i",
+    "summary": "",
+    "pubDate": "2026-12-21T05:19:30.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000277",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "현대차증권도 해킹 피해…고객 1만9225명 정보 유출",
+    "link": "https://www.etnews.com/20261221000277",
+    "summary": "현대차증권 모바일 홈페이지에서 고객 1만9225명의 개인정보가 유출됐다. 현대차증권은 20일 14시 5분부터 긴급 점검을 위해 홈페이지 이용을 중단한 상태다. 현대차증권에 따르면 침해사고는 18일 23시 모바일 홈페이지의 일반고객 서비스에서 발생했다. 30분 뒤 비정상적인 접근 시도를…",
+    "pubDate": "2026-12-21T05:18:25.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000276",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "국내 최초 엔비디아 ARC-프로 적용 AI-RAN 연구 실증망 가동",
+    "link": "https://www.etnews.com/20261221000276",
+    "summary": "한국지능정보사회진흥원(NIA)은 국내 최초로 엔비디아(NVIDIA) ARC-PRO가 적용된 AI-RAN 연구실증망을 광주-대전 한국전자통신연구원(ETRI)에 구축, 가동한다고 21일 밝혔다. 이번 고도화는 정부의 '하이퍼 AI네트워크 전략'을 비롯한 차세대 네트워크 육성 정책의 일환이다…",
+    "pubDate": "2026-12-21T05:17:48.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000275",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "변광식 지에이코리아 사장, '사람 살리는 금융' 캠페인 동참",
+    "link": "https://www.etnews.com/20261221000275",
+    "summary": "보험대리점(GA) 지에이코리아는 변광식 사장이 불법사금융 피해 예방과 금융취약계층 보호를 위해 '사람 살리는 금융' 릴레이 캠페인에 동참했다고 21일 밝혔다. 서민금융진흥원이 주관하는 이번 캠페인은 불법사금융으로부터 서민과 금융취약계층을 보호하고 경제적 어려움을 겪는 이들의 재기를 돕는…",
+    "pubDate": "2026-12-21T05:16:42.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000273",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "삼성운용도 코스닥 커버드콜…키움·KB와 3파전",
+    "link": "https://www.etnews.com/20261221000273",
+    "summary": "코스피 커버드콜 시장에서 운용규모 75%를 차지하고 있는 삼성자산운용이 코스닥150 기반 커버드콜 상장지수펀드(ETF)를 내놓는다. 키움투자자산운용과 KB자산운용에 이어 삼성자산운용까지 가세하면서 코스닥 커버드콜 ETF는 세 종목으로 늘어난다. 한국거래소에 따르면 삼성자산운용은 22일…",
+    "pubDate": "2026-12-21T05:14:40.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/2026122127737",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "한국회계학회 동계학술대회 개최…AI 시대 재무보고의 미래 모색",
+    "link": "https://www.hankyung.com/article/2026122127737",
+    "summary": "",
+    "pubDate": "2026-12-21T05:11:06.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000262",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "'콘서트폰' 자리 노리는 샤오미…18프로맥스, 수십m 밖 선수도 또렷",
+    "link": "https://www.etnews.com/20261221000262",
+    "summary": "지난 5일 '한일 드림 플레이어즈 게임 2026'이 열린 서울 고척스카이돔. 3층 스카이박스에서 마운드를 향해 스마트폰 카메라를 확대하자 멀리 떨어진 선수들의 얼굴이 화면에 들어왔다. 맨눈으로는 자세히 보기 어려웠던 유니폼 글씨와 선수들의 모습도 구분할 수 있었다. 마운드까지 체감상 약…",
+    "pubDate": "2026-12-21T05:01:04.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000220",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "NH농협은행, 양자컴퓨터 시대 대비…핑거와 양자내성암호 적용 추진",
+    "link": "https://www.etnews.com/20261221000220",
+    "summary": "NH농협은행이 양자컴퓨터 등장에 대비해 새로운 암호체계 도입을 추진한다. 국내 금융 IT 기업 핑거와 미국 나스닥 상장 양자보안 기술기업 BTQ가 협력해 은행 비대면 금융서비스에 양자내성암호를 적용하는 기술 검증을 시작한다. 양자보안 기술 검증이 은행 업무로 확대되는 것이다. 21일 핑…",
+    "pubDate": "2026-12-21T05:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000215",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "내수 한파 속 홈쇼핑서 돌파구 찾는 창업기업…중기부·한유원, 판로 확대 지원",
+    "link": "https://www.etnews.com/20261221000215",
+    "summary": "내수 침체로 중소기업의 판로 확보에 어려움이 커지는 가운데 온라인 유통시장이 창업기업의 새로운 성장 돌파구로 주목받고 있다. 우수한 제품을 보유하고도 낮은 브랜드 인지도와 마케팅 비용 부담으로 대형 유통채널에 진입하지 못했던 창업기업이 정부의 판로 지원사업을 발판으로 소비자 접점을 넓히…",
+    "pubDate": "2026-12-21T05:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000016",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "출범 20주년 앞둔 노란우산, 가입자 192만명 돌파…캐릭터 조형물 공개",
+    "link": "https://www.etnews.com/20261221000016",
+    "summary": "소기업·소상공인의 사회안전망인 노란우산이 내년 출범 20주년을 앞두고 가입자 192만명을 돌파했다. 누적 공제금 지급액은 12조7000억원에 달한다. 중소기업중앙회는 21일 서울 여의도 중기중앙회 후문에서 노란우산 대표 캐릭터인 '꿈이'와 '산이'를 형상화한 조형물을 공개했다. 이번 조…",
+    "pubDate": "2026-12-21T05:00:00.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "https://www.hankyung.com/article/202612211810i",
+    "category": "economy",
+    "source": "한국경제 증권",
+    "title": "美배터리 시장 2년만에 반등…\"내년 K배터리 투자 분기점\"",
+    "link": "https://www.hankyung.com/article/202612211810i",
+    "summary": "",
+    "pubDate": "2026-12-21T04:43:04.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
+  },
+  {
+    "id": "20261221000248",
+    "category": "it",
+    "source": "전자신문 IT/통신",
+    "title": "가민, 프리미엄 스마트워치 '마크 3세대' 출시…6종 구성",
+    "link": "https://www.etnews.com/20261221000248",
+    "summary": "가민은 분야별 전문 기능과 고급 소재를 적용한 프리미엄 스마트워치 '마크 3세대(MARQ Gen 3)' 컬렉션을 출시했다고 21일 밝혔다. 신제품은 탐험, 스포츠, 항공, 전술, 다이빙, 골프 등 분야별 특성을 반영한 어드벤처러, 애슬리트, 에비에이터, 커맨더, 다이버, 골퍼 등 총 6…",
+    "pubDate": "2026-12-21T04:37:13.000Z",
+    "collectedAt": "2026-12-21T14:43:24.850Z"
   },
   {
     "id": "https://www.hankyung.com/article/202612212521i",
@@ -12728,2275 +14998,5 @@
     "summary": "로컬에서 실행 중인 Spring Boot 애플리케이션 내부에 MCP 엔드포인트를 내장해, Claude Desktop이나 Gemini CLI 같은 로컬 AI 클라이언트가 API별 SQL 실행 내역과 프로퍼티 최종 적용 출처를 직접 조회할 수 있게 만든 개발 전용 스타터를 직접 개발해 Ma…",
     "pubDate": "2026-12-16T14:30:53.000Z",
     "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164913i",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "기름값 하락에 美소비 회복…11월 소매판매, 휘발유제외시 0.7%↑",
-    "link": "https://www.hankyung.com/article/202612164913i",
-    "summary": "",
-    "pubDate": "2026-12-16T14:15:38.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218511",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "MS '코파일럿', 주간 사용자 8000만명 돌파...1년 만에 두 배",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218511",
-    "summary": "마이크로소프트(MS)의 기업용 AI 서비스 '코파일럿'의 주간 활성 사용자가 8000만명을 넘어섰다. 1년 만에 사용자가 두 배 이상 늘어난 것으로, 최근 MS는 코딩 에이전트와 자체 AI 모델에서도 잇달아 성과를 내고 있다.블룸버그는 15일(현지시간) 정통한 관계자들을 인용, 제이컵…",
-    "pubDate": "2026-12-16T14:13:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "Sprites 2 - 체크포인트에서 독립 환경을 복제할 수 있는 Fly.io의 영구 Linux 실행 환경",
-    "link": "https://news.hada.io/topic?id=39115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Fly.io가 Sprites 2를 새 인프라 위에 재구축했으며, 사용하지 않을 때 자동으로 잠들고 작업이 들어오면 깨어나는 영구 Linux 환경이라는 특성은 유지함 하나의 체크포인트에서 여러 독립 Sprite를 포크할 수 있으며, 메모리와 실행 중인 프로세스를 제외한 디스크 상태만 복제…",
-    "pubDate": "2026-12-16T13:38:18.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "WebGL 2로 브라우저에서 실시간 렌더링하는 볼류메트릭 구름",
-    "link": "https://news.hada.io/topic?id=39114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Cloud Lab은 브라우저에서 입체적인 구름을 실시간으로 렌더링하고 시점과 조명을 직접 조절할 수 있는 웹 앱임 Orbit, Sun, Fly 모드로 시점을 회전하거나 태양 위치를 옮기고, 자동 비행 중 직접 조종으로 전환할 수 있음 비행 재생 위치, 카메라 속도, 기류를 조절하고 구름…",
-    "pubDate": "2026-12-16T13:35:18.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164895i",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "앨리스 황만이 아니었다…젠슨 황, 美 의회서 추가 불륜 시인",
-    "link": "https://www.hankyung.com/article/202612164895i",
-    "summary": "",
-    "pubDate": "2026-12-16T13:16:36.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "“영상의학과 의사 양성을 중단하라”는 발언 10년 후, 범용 AI가 작성한 CT 종합 판독문의 81~93%에서 중...",
-    "link": "https://news.hada.io/topic?id=39112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "RadAIBench가 AI 모델 8종을 의료 영상 356건으로 평가한 결과, 특정 이상 소견을 탐지하는 능력과 실제 임상에서 필요한 종합 판독 능력 사이에 큰 격차가 나타남 상위 모델의 팔다리 X선 골절 탐지율은 약 90% 였지만, 흉부와 복부 CT 70건에서 가장 성적이 좋은 GPT-…",
-    "pubDate": "2026-12-16T12:33:56.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218502",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "뉴욕타임스, 구글과 AI 콘텐츠 라이선스 계약 체결",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218502",
-    "summary": "뉴욕타임스(NYT)가 구글과 다년간의 AI 콘텐츠 사용 계약을 체결, 기사 요약은 물론 AI 모델 학습에도 자사 콘텐츠를 제공하기로 했다. AI 기업의 무단 콘텐츠 활용에 대해서는 저작권 소송을 이어가는 동시에 사용료를 지급하는 기업과는 협력을 확대하고 있다.NYT는 15일(현지시간)…",
-    "pubDate": "2026-12-16T12:16:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164862i",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "美 의회는 빗장 더 잠그자는데…트럼프 \"中에 반도체수출 늘릴 용의\"",
-    "link": "https://www.hankyung.com/article/202612164862i",
-    "summary": "",
-    "pubDate": "2026-12-16T12:16:23.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163761g",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+]",
-    "link": "https://www.hankyung.com/article/202612163761g",
-    "summary": "",
-    "pubDate": "2026-12-16T12:00:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121648517",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "젠슨 황 '불륜 스캔들' 후폭풍…뉴욕주도 엔비디아 조사 착수",
-    "link": "https://www.hankyung.com/article/2026121648517",
-    "summary": "",
-    "pubDate": "2026-12-16T11:56:44.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218501",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218501",
-    "summary": "국내 인터넷·모바일 서비스를 지배해 온 네이버가 자사 서비스와 밀착 연동되는 '믿을 수 있는' AI 에이전트를 내걸고 AI 비서 대전에 참전했다. 메타 '뮤즈', 오픈AI '닷츠', 스타트업의 '피클'에 이어 지난 15일 정부의 '모두의 AI'까지 정식 오픈한 가운데, 이들과의 초기 시…",
-    "pubDate": "2026-12-16T11:54:24.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218496",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218496",
-    "summary": "메타는 카카오페이와 결제 서비스 제휴를 맺고, 개인 AI 에이전트 '뮤즈(Muse)'에 카카오페이 결제 기능을 적용한다고 16일 밝혔다.이번 제휴로 이용자는 뮤즈 앱 내 '지갑'에 카카오페이를 연결하면 상품 탐색에서 결제까지 앱 안에서 마칠 수 있다.구매처가 국내 카카오페이 가맹점인 경…",
-    "pubDate": "2026-12-16T11:51:32.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218497",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "크릿벤처스, AI 수학교육 ‘올마이티캠퍼스’에 시리즈A 투자",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218497",
-    "summary": "벤처캐피털 크릿벤처스(대표 송재준)는 AI 기반 수학 교육 전문 올마이티캠퍼스(대표 여호원·여호용)에 시리즈A 투자를 집행했다고 16일 밝혔다. 투자금액은 비공개이다.올마이티캠퍼스는 지난 2022년 교육 유튜브 채널 '서울대쌍둥이'를 운영하는 여호원·여호용 공동대표가 설립했다. 자체 A…",
-    "pubDate": "2026-12-16T11:51:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218499",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "오픈AI, 100만달러 수학 난제 증명 주장...외부 형식 검증도 통과",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218499",
-    "summary": "오픈AI가 100만달러(약 13억5000만원)의 상금이 걸린 수학 난제 '빌의 추측(Beal's Conjecture)'을 증명했다고 주장하는 논문을 공개했다. 함께 공개한 형식 증명이 외부 수학자의 컴퓨터 검증도 통과해 관심을 모으고 있다.오픈AI는 15일(현지시간) 깃허브를 통해 '빌…",
-    "pubDate": "2026-12-16T11:48:10.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164842i",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "TSMC, 텍사스 삼성공장 옆에 30조원 투자…삼성에 남은 \"5년의 승부\"",
-    "link": "https://www.hankyung.com/article/202612164842i",
-    "summary": "",
-    "pubDate": "2026-12-16T11:26:07.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163799g",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "'용돈벌이로 이만한 게 없다'…5060 요즘 푹 빠졌다는데 [손안의 패권전쟁③]",
-    "link": "https://www.hankyung.com/article/202612163799g",
-    "summary": "",
-    "pubDate": "2026-12-16T11:00:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121643106",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
-    "link": "https://www.hankyung.com/article/2026121643106",
-    "summary": "",
-    "pubDate": "2026-12-16T11:00:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000436",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "정우마루, AI 에이전트 실행 통제 기술로 글로벌 기업용 AI 시장 공략",
-    "link": "https://www.etnews.com/20261216000436",
-    "summary": "기업용 인공지능(AI) 및 데이터 기술 전문기업 정우마루가 AI 에이전트의 업무 실행 권한을 검증하고 통제하는 솔루션을 앞세워 국내외 엔터프라이즈 AI 시장 공략에 나선다. 생성형 AI가 정보 검색과 답변을 넘어 기업 내부 시스템에서 실제 업무를 수행하는 단계로 발전하면서 AI의 자율성…",
-    "pubDate": "2026-12-16T10:45:34.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000434",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "스마일게이트, 개인정보 6953건 유출…“결제정보·주민등록번호 포함 안 돼”",
-    "link": "https://www.etnews.com/20261216000434",
-    "summary": "스마일게이트에서 외부인의 비인가 접근으로 개인정보 6953건이 유출됐다. 스마일게이트는 지난 13일 외부인이 내부 시스템에 접근해 일부 이용자의 개인정보를 조회한 사실을 확인했다고 16일 밝혔다. 유출된 개인정보는 이메일 주소와 회원번호다. 대부분 입점사와 회원 계정, 고객센터 이용자의…",
-    "pubDate": "2026-12-16T10:20:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000433",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "서울경제진흥원 공식 유튜브 채널 '스바TV', 실버버튼 획득",
-    "link": "https://www.etnews.com/20261216000433",
-    "summary": "서울시 중소기업 지원기관 서울경제진흥원(SBA)은 기관 공식 유튜브 채널 '스바TV'가 구독자 10만명을 돌파하며 유튜브로부터 실버버튼을 받았다고 16일 밝혔다. 2016년 개설된 '스바TV'는 중소기업 성장 지원과 청년 인재 양성, 콘텐츠 산업 활성화 등 서울경제진흥원의 다양한 사업과…",
-    "pubDate": "2026-12-16T10:15:28.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000432",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "엑스투알, AI·디지털트윈 기반 병원 방역 플랫폼 실증",
-    "link": "https://www.etnews.com/20261216000432",
-    "summary": "엑스투알이 인공지능(AI)과 디지털트윈 기술을 활용해 병원 내 감염 위험을 사전에 파악하고 음압·환기 설비를 제어하는 지능형 방역 플랫폼 개발에 나선다. 엑스투알은 지난 14일 충북 오송 베스티안병원에서 열린 'AI·디지털트윈 기반 감염병 관리시스템 실증 현장방문' 행사에서 지능형 병원…",
-    "pubDate": "2026-12-16T10:02:17.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.aitimes.com/news/articleView.html?idxno=218495",
-    "category": "ai",
-    "source": "AI타임스 AI산업",
-    "title": "오픈AI, 완전한 RSI 추진 않기로...\"인간 이해 못 따라가면 중단\"",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218495",
-    "summary": "오픈AI가 인간의 개입 없이 AI가 차세대 AI를 개발하는 '완전한 재귀적 자기개선(Full RSI)'을 추진하지 않겠다고 선언했다. 최근 앤트로픽이 RSI에 속도 제한을 도입한 데 이어, 오픈AI도 인간의 이해와 검증 능력을 AI 개발 속도의 기준으로 제시했다.오픈AI는 14일(현지시…",
-    "pubDate": "2026-12-16T09:40:16.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645577",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "또 '초대박 신화' 쓰나…다이소 '연매출 5조' 눈앞",
-    "link": "https://www.hankyung.com/article/2026121645577",
-    "summary": "",
-    "pubDate": "2026-12-16T09:34:22.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "Show GN: BtoB-GoGo - 글로벌 100개 항로 표준 운임·오차 범위 비교 및 체화료·디텐션 계산기",
-    "link": "https://news.hada.io/topic?id=39107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "수출입 화주와 물류 실무자가 포워더 견적을 받기 전에 기준 운임과 체화료(Demurrage·Detention) 리스크를 먼저 가늠할 수 있도록 만든 B2B 복합물류 데이터 플랫폼입니다. [주요 기능 (2026년 12월 10일 기준판)] 100개 글로벌 항로(해상 86·항공 7·철도 7)…",
-    "pubDate": "2026-12-16T09:27:57.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646401",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "삼성전자, DX부문 임원 전원 연봉 동결",
-    "link": "https://www.hankyung.com/article/2026121646401",
-    "summary": "",
-    "pubDate": "2026-12-16T09:22:14.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646381",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "롯데, KAIST 손잡고 '디자인 경영' 강화",
-    "link": "https://www.hankyung.com/article/2026121646381",
-    "summary": "",
-    "pubDate": "2026-12-16T09:22:03.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646341",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "포스코, 회추위 가동…차기 회장 선출 돌입",
-    "link": "https://www.hankyung.com/article/2026121646341",
-    "summary": "",
-    "pubDate": "2026-12-16T09:21:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646361",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "[포토] 인천공항 면세구역에 벤츠 전시·편의 공간",
-    "link": "https://www.hankyung.com/article/2026121646361",
-    "summary": "",
-    "pubDate": "2026-12-16T09:21:08.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646411",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
-    "link": "https://www.hankyung.com/article/2026121646411",
-    "summary": "",
-    "pubDate": "2026-12-16T09:20:11.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646821",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "최태원 \"한·일 경제공동체는 미래의 보험…전력망 연결·의료부터 협력 필요\"",
-    "link": "https://www.hankyung.com/article/2026121646821",
-    "summary": "",
-    "pubDate": "2026-12-16T09:19:27.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646371",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
-    "link": "https://www.hankyung.com/article/2026121646371",
-    "summary": "",
-    "pubDate": "2026-12-16T09:18:40.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646831",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "\"기업가의 시간은 다르게 흘러…10~20년 뒤 보며 밀고 나가야\"",
-    "link": "https://www.hankyung.com/article/2026121646831",
-    "summary": "",
-    "pubDate": "2026-12-16T09:17:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646861",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "강의부터 술친구까지…주제·격식 안 가리는 '소통왕'",
-    "link": "https://www.hankyung.com/article/2026121646861",
-    "summary": "",
-    "pubDate": "2026-12-16T09:16:25.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646421",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "[단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
-    "link": "https://www.hankyung.com/article/2026121646421",
-    "summary": "",
-    "pubDate": "2026-12-16T09:09:35.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646551",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "기장이 울먹이자 터져 나온 박수…아시아나의 '마지막 비행'",
-    "link": "https://www.hankyung.com/article/2026121646551",
-    "summary": "",
-    "pubDate": "2026-12-16T09:07:34.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "apfmt: 표현력이 풍부한 Rust 포매터",
-    "link": "https://news.hada.io/topic?id=39106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "apfmt는 코드의 각 부분을 순서대로 포매팅하는 대신, 여러 레이아웃의 전체 비용을 비교해 더 나은 배치를 선택하는 실험적 Rust 포매터임 Rust 포매팅 규칙과 레이아웃 선택을 분리하고, 중간 언어 Doc과 파레토 프런티어를 활용해 기하급수적으로 늘어나는 후보를 효율적으로 처리함…",
-    "pubDate": "2026-12-16T09:06:50.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646031",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
-    "link": "https://www.hankyung.com/article/2026121646031",
-    "summary": "",
-    "pubDate": "2026-12-16T09:05:24.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646201",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\"",
-    "link": "https://www.hankyung.com/article/2026121646201",
-    "summary": "",
-    "pubDate": "2026-12-16T09:04:54.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646221",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "\"한은 지방이전, 심장 떼내는 일\", 신현송 반기…노조는 소송 예고",
-    "link": "https://www.hankyung.com/article/2026121646221",
-    "summary": "",
-    "pubDate": "2026-12-16T09:03:54.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646211",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "주말부부 각자 월세·초2 피아노 학원비도 공제받는다",
-    "link": "https://www.hankyung.com/article/2026121646211",
-    "summary": "",
-    "pubDate": "2026-12-16T09:03:28.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646191",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "'비상용'으로 남겨둔 석탄발전, LNG로 바꿔 수도권·호남 배치",
-    "link": "https://www.hankyung.com/article/2026121646191",
-    "summary": "",
-    "pubDate": "2026-12-16T09:03:08.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646541",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY]",
-    "link": "https://www.hankyung.com/article/2026121646541",
-    "summary": "",
-    "pubDate": "2026-12-16T09:01:20.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164704i",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "월드옥타, 일본 센다이지회 창립…77개국 160개 지회로 확대",
-    "link": "https://www.hankyung.com/article/202612164704i",
-    "summary": "",
-    "pubDate": "2026-12-16T08:59:41.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000426",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "한국렌탈, 자체 개발 AI 시스템 9종 구축…전사 AX 혁신 본격화",
-    "link": "https://www.etnews.com/20261216000426",
-    "summary": "종합 렌탈 전문기업 한국렌탈이 건설 현장 지원부터 법률 검토, 영업 견적 작성, 반납 자산 검수까지 주요 업무에 인공지능(AI)을 적용하며 전사 AI 전환(AX)에 속도를 내고 있다. 한국렌탈(대표 문동권)은 올해 자체 개발한 AI 업무 시스템 9종을 구축하고 업무 효율화와 고객 서비스…",
-    "pubDate": "2026-12-16T08:59:15.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644541",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "도정한 대표 \"위스키 불모지 한국서 세계 최고 증류소 키웠죠\"",
-    "link": "https://www.hankyung.com/article/2026121644541",
-    "summary": "",
-    "pubDate": "2026-12-16T08:58:53.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644661",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "호암재단, 청소년 대상 강연회 개최",
-    "link": "https://www.hankyung.com/article/2026121644661",
-    "summary": "",
-    "pubDate": "2026-12-16T08:57:44.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644671",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "한국공학한림원 회장에 오세철 삼성물산 고문",
-    "link": "https://www.hankyung.com/article/2026121644671",
-    "summary": "",
-    "pubDate": "2026-12-16T08:57:14.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645471",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "대출 옥죄기에 '마통 한도'까지 긁어쓴다",
-    "link": "https://www.hankyung.com/article/2026121645471",
-    "summary": "",
-    "pubDate": "2026-12-16T08:52:54.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644711",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "역사박물관·우리銀, 근현대 금융사 연구 협력",
-    "link": "https://www.hankyung.com/article/2026121644711",
-    "summary": "",
-    "pubDate": "2026-12-16T08:52:18.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646511",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "'실탄이 없으면 채우면 되지'…빚투 개미들 자신만만한 이유",
-    "link": "https://www.hankyung.com/article/2026121646511",
-    "summary": "",
-    "pubDate": "2026-12-16T08:52:17.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646471",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "최태원 \"이젠 AI 네이티브 기업 존재방식 싹 바뀔 것\"",
-    "link": "https://www.hankyung.com/article/2026121646471",
-    "summary": "",
-    "pubDate": "2026-12-16T08:49:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000424",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "모두의 AI, '피클' 연동하나…박채근 대표 “플랫폼 적극 제휴”",
-    "link": "https://www.etnews.com/20261216000424",
-    "summary": "정부가 대국민 무료 인공지능(AI) 에이전트 '모두의 AI'와 개인용 AI 비서 서비스 '피클' 간 연동을 타진한다. 피클은 외부 플랫폼 서비스 등과 공식 파트너십과 제휴에 적극 임하겠다는 방침을 갖고 있어 성사될지 관심이 쏠린다. 배경훈 부총리 겸 과학기술정보통신부 장관은 16일 소셜…",
-    "pubDate": "2026-12-16T08:46:23.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645901",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "죽을 때까지 일하는 아빠, 취업 포기한 아들…한국 '심각한 상황'",
-    "link": "https://www.hankyung.com/article/2026121645901",
-    "summary": "",
-    "pubDate": "2026-12-16T08:46:06.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646531",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "노인은 은퇴포기, 청년은 구직포기",
-    "link": "https://www.hankyung.com/article/2026121646531",
-    "summary": "",
-    "pubDate": "2026-12-16T08:43:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645511",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "1원짜리 동전보다 작은 뇌 칩…韓 연구진, 7년 만에 해냈다",
-    "link": "https://www.hankyung.com/article/2026121645511",
-    "summary": "",
-    "pubDate": "2026-12-16T08:41:37.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000421",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "'3배 수익률' 1등 ETF만 믿었는데…1억 넣은 개미들은 반토막 났다",
-    "link": "https://www.etnews.com/20261216000421",
-    "summary": "올해 상반기 국내 상장지수펀드(ETF) 시장에서 가장 높은 성적을 거뒀던 상품에 6개월 전 1억원을 투자했다면 현재 남은 돈은 5000만원에도 못 미치는 것으로 나타났다. ETF가 여러 종목에 투자하는 방식으로 위험을 분산할 수 있다는 인식이 강하지만, 특정 업종이나 테마에 집중된 상품…",
-    "pubDate": "2026-12-16T08:40:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "AI 공격 도구, 기술 부채에 마진콜을 걸다",
-    "link": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI 기반 자율 공격 도구가 제로데이 취약점을 새로 찾기보다 조직이 오랫동안 방치한 보안 허점을 빠르게 찾아내면서 미국 기업과 정부 기관에서 데이터 유출과 서비스 장애가 잇따르고 있음 ARTEX 같은 도구는 여러 AI 에이전트가 사소한 설정 오류, 알려진 취약점, 노출된 인증 정보를 찾…",
-    "pubDate": "2026-12-16T08:39:31.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646121",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
-    "link": "https://www.hankyung.com/article/2026121646121",
-    "summary": "",
-    "pubDate": "2026-12-16T08:38:25.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646111",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "한국 증시 흔드는 MSCI ETF 분배금",
-    "link": "https://www.hankyung.com/article/2026121646111",
-    "summary": "",
-    "pubDate": "2026-12-16T08:37:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "자랑하려는 건 아니지만, 교실에서 휴대폰 문제를 해결했습니다",
-    "link": "https://news.hada.io/topic?id=39104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "한 중학교 교사가 자기 휴대폰부터 교실 앞 보관함에 넣고 학생들에게도 함께 해보자고 권하자 자발적으로 휴대폰을 맡기는 학생이 크게 늘어남 휴대폰 사용을 학생 자율에 맡기거나 보관함 이용을 강제하려는 시도는 효과가 없었고, 뇌와 중독에 관한 설명을 몇 년간 반복해도 마찬가지였음 교사는 “…",
-    "pubDate": "2026-12-16T08:36:31.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645551",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "알아서 단골 미용실 예약…네이버 AI비서 '버드' 출시",
-    "link": "https://www.hankyung.com/article/2026121645551",
-    "summary": "",
-    "pubDate": "2026-12-16T08:36:26.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646181",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "미래에셋證 'MAPS'에 토큰화 자산 플랫폼 열어",
-    "link": "https://www.hankyung.com/article/2026121646181",
-    "summary": "",
-    "pubDate": "2026-12-16T08:36:08.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121646141",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나",
-    "link": "https://www.hankyung.com/article/2026121646141",
-    "summary": "",
-    "pubDate": "2026-12-16T08:35:50.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645531",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "\"범용 D램 가격, 2028년 12% 하락할 것\"",
-    "link": "https://www.hankyung.com/article/2026121645531",
-    "summary": "",
-    "pubDate": "2026-12-16T08:35:48.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645776",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "내년부터 모든 증권사 유동성 규제…종투사 3년·중소형 5년 걸쳐 상향",
-    "link": "https://www.hankyung.com/article/2026121645776",
-    "summary": "",
-    "pubDate": "2026-12-16T08:35:47.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645521",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "배경훈 \"모두의 AI에 피클 연동 검토\"",
-    "link": "https://www.hankyung.com/article/2026121645521",
-    "summary": "",
-    "pubDate": "2026-12-16T08:35:06.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645541",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "젠슨 황, 공식활동 재개…내년 1월 CES 오른다",
-    "link": "https://www.hankyung.com/article/2026121645541",
-    "summary": "",
-    "pubDate": "2026-12-16T08:34:38.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645421",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "[포토] iM뱅크- KEIT 주거래은행 협약",
-    "link": "https://www.hankyung.com/article/2026121645421",
-    "summary": "",
-    "pubDate": "2026-12-16T08:34:33.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645441",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "저축銀 주식투자 규제 완화…'빅5' 투자 한도 2배로 늘려",
-    "link": "https://www.hankyung.com/article/2026121645441",
-    "summary": "",
-    "pubDate": "2026-12-16T08:33:59.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644841",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "상장 미루고 임상중단까지…위기의 바이오",
-    "link": "https://www.hankyung.com/article/2026121644841",
-    "summary": "",
-    "pubDate": "2026-12-16T08:33:54.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645461",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "부실기업 글로벌 금융위기 이후 최다",
-    "link": "https://www.hankyung.com/article/2026121645461",
-    "summary": "",
-    "pubDate": "2026-12-16T08:33:10.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644811",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "송치영 \"노동 제도 불균형 심각…소상공인도 정책 참여해야\"",
-    "link": "https://www.hankyung.com/article/2026121644811",
-    "summary": "",
-    "pubDate": "2026-12-16T08:32:55.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645411",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "신한은행도 희망퇴직 시행",
-    "link": "https://www.hankyung.com/article/2026121645411",
-    "summary": "",
-    "pubDate": "2026-12-16T08:32:15.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644801",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "중외제약, 국내 첫 무인 실험실 사업 진출",
-    "link": "https://www.hankyung.com/article/2026121644801",
-    "summary": "",
-    "pubDate": "2026-12-16T08:32:08.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645481",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "\"韓, 디지털자산 제도화 서둘러야\"",
-    "link": "https://www.hankyung.com/article/2026121645481",
-    "summary": "",
-    "pubDate": "2026-12-16T08:32:05.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000419",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "방미통위, 구독형 요금제 불완전 판매 SK텔링크에 과징금 14.4억원",
-    "link": "https://www.etnews.com/20261216000419",
-    "summary": "방송미디어통신위원회가 이용자 가입 의사를 제대로 확인하지 않고 구독형 요금제에 가입시킨 SK텔링크에 14억4000만원의 과징금을 부과했다. 방미통위는 16일 제58차 전체회의를 열고 전기통신사업법상 금지행위 위반에 대해 시정명령과 함께 이같이 의결했다. SK텔링크는 텔레마케팅으로 국제전…",
-    "pubDate": "2026-12-16T08:31:50.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644831",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "프로포폴 투여 年 12회·月 3회 제한",
-    "link": "https://www.hankyung.com/article/2026121644831",
-    "summary": "",
-    "pubDate": "2026-12-16T08:31:23.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645611",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "다이소도 아닌데 '전기밥솥 1만원'…파격 승부수 던진 곳",
-    "link": "https://www.hankyung.com/article/2026121645611",
-    "summary": "",
-    "pubDate": "2026-12-16T08:31:12.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121644821",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "바이오 거점 5곳 선정해 R&D 예산 집중 지원한다",
-    "link": "https://www.hankyung.com/article/2026121644821",
-    "summary": "",
-    "pubDate": "2026-12-16T08:31:11.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645621",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "겨울되면 인기 시들했는데…12월에도 '러닝화' 불티 난 까닭",
-    "link": "https://www.hankyung.com/article/2026121645621",
-    "summary": "",
-    "pubDate": "2026-12-16T08:30:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645631",
-    "category": "economy",
-    "source": "한국경제 경제",
-    "title": "장례식장 육개장에 꽂힌 급식 명가들",
-    "link": "https://www.hankyung.com/article/2026121645631",
-    "summary": "",
-    "pubDate": "2026-12-16T08:30:36.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000388",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "“농사짓기도 바쁜데 행정은 쉽게”…농업e지가 바꾼 농촌의 일상",
-    "link": "https://www.etnews.com/20261216000388",
-    "summary": "#. 경기 이천에서 9300평 규모 시설하우스를 운영하는 김지연씨는 농지정보를 확인할 때마다 지도와 농업경영체 등록확인서를 대조해야 했다. '농업e지'를 이용하면서 5~10분씩 걸리던 작업이 1분 남짓으로 줄었다. 이제는 일주일에 두세 번씩 농업e지에 접속한다. 지도에 하우스 번호를 표…",
-    "pubDate": "2026-12-16T08:30:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000418",
-    "category": "ai",
-    "source": "전자신문 SW",
-    "title": "SPID-한국경영연구소, EU 사이버복원력법 컨설팅·교육사업 협력",
-    "link": "https://www.etnews.com/20261216000418",
-    "summary": "에스피아이디와 한국경영연구소가 유럽연합(EU) 사이버복원력법(CRA) 대응 컨설팅과 사이버보안 교육사업을 공동 추진한다. 양사는 국내 디지털 제품 제조·수출기업을 대상으로 CRA 대응 수요를 발굴하고 공동 영업·마케팅에 나선다고 16일 밝혔다. CRA는 디지털 요소가 포함된 하드웨어와…",
-    "pubDate": "2026-12-16T08:29:23.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000417",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "방미통위, SK호라이즌 분할 승인…SKB “콘텐츠·설비 8700억원 투자”",
-    "link": "https://www.etnews.com/20261216000417",
-    "summary": "방송미디어통신위원회가 SK브로드밴드의 AI 데이터센터·해저케이블 사업 분할을 허가했다. 다만 방송사업이 정체된 상황에서 미래 성장동력인 분야를 분할하는 것에 대한 우려가 제기되면서 SK브로드밴드는 8700억원 규모의 추가 투자를 약속했다. 방미통위는 16일 정부과천청사에서 제58차 전체…",
-    "pubDate": "2026-12-16T08:29:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645241",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "70년 '영업이익 룰' 바뀐다…IFRS18 도입땐 멀쩡한 기업도 적자",
-    "link": "https://www.hankyung.com/article/2026121645241",
-    "summary": "",
-    "pubDate": "2026-12-16T08:28:52.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121645231",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "지주사 영업이익서, 계열사 순익 빠진다",
-    "link": "https://www.hankyung.com/article/2026121645231",
-    "summary": "",
-    "pubDate": "2026-12-16T08:26:45.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164266g",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "\"차는 두고 가라고?\" 빵 터졌다…'모두의 AI' 황당한 세차법 [이슈+]",
-    "link": "https://www.hankyung.com/article/202612164266g",
-    "summary": "",
-    "pubDate": "2026-12-16T08:24:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163635i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "'소비 한파' 덮친 백화점·의류주… 증권가가 꼽은 반등 시점은",
-    "link": "https://www.hankyung.com/article/202612163635i",
-    "summary": "",
-    "pubDate": "2026-12-16T08:21:48.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164296i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "25시간 걸리던 해킹 13분 만에…AI 때문에 취약점 뚫린다",
-    "link": "https://www.hankyung.com/article/202612164296i",
-    "summary": "",
-    "pubDate": "2026-12-16T08:17:32.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000414",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "오모션·KBS, AI 방송 제작 플랫폼으로 과기정통부 장관상 수상",
-    "link": "https://www.etnews.com/20261216000414",
-    "summary": "오모션은 한국방송공사(KBS)와 공동으로 구성한 'AI 방송 제작 혁신 프로젝트 그룹'이 2026년 AI·XR 얼라이언스 우수프로젝트그룹에 선정돼 부총리 겸 과학기술정보통신부 장관상을 수상했다고 16일 밝혔다. 프로젝트 그룹은 3D 디지털 휴먼과 생성형 AI를 결합한 방송 콘텐츠 제작…",
-    "pubDate": "2026-12-16T08:11:28.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000412",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "화인로보틱스, 릴리오와 휴머노이드 물류·제조 실증 추진",
-    "link": "https://www.etnews.com/20261216000412",
-    "summary": "화인로보틱스는 피지컬 인공지능(AI) 스타트업 릴리오와 경기도 안양 본사에서 '릴리오 데모데이 2026'을 열고 휴머노이드 로봇의 물류 작업을 시연했다고 16일 밝혔다. 양사는 애지봇(AGIBOT)의 휴머노이드 로봇 'G2' 두 대에 릴리오의 로봇 두뇌 소프트웨어 '릴리오 브레인'을 탑…",
-    "pubDate": "2026-12-16T08:10:20.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000411",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "KT, 과기혁신펀드 반도체·디스플레이 자펀드에 300억 출자",
-    "link": "https://www.etnews.com/20261216000411",
-    "summary": "KT가 그룹 기업주도형 벤처캐피털(CVC)인 KT인베스트먼트가 결성하는 투자조합에 300억원을 출자한다. KT인베스트먼트가 과학기술혁신펀드의 반도체·디스플레이 분야 위탁운용사로 선정된 데 따른 후속 절차다. 그룹 CVC를 통해 혁신기술 기업 투자 기반을 넓힌다는 구상이다. 16일 금융감…",
-    "pubDate": "2026-12-16T08:09:39.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164100i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "AI 불안에 더해진 'R의 공포'…이번주가 마지막 고비 될까",
-    "link": "https://www.hankyung.com/article/202612164100i",
-    "summary": "",
-    "pubDate": "2026-12-16T08:06:49.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000327",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "AI가 앞당긴 양자내성암호 전환…아톤, 금융 넘어 산업 전반 공략",
-    "link": "https://www.etnews.com/20261216000327",
-    "summary": "인공지능(AI) 발전으로 기존 암호체계에 대한 위협이 커지면서 국내외 양자내성암호(PQC) 전환에 속도가 붙고 있다. 보안기업 아톤은 금융권을 중심으로 PQC 기반 인증 솔루션 공급을 확대하는 한편 항공 등 비금융권으로 사업 영역을 넓히고 있다. 16일 업계에 따르면 메리츠증권·넥스트증…",
-    "pubDate": "2026-12-16T08:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000326",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "서울시, 지자체 첫 '청년 AI' 지원 시동…내년 2월 서비스 목표",
-    "link": "https://www.etnews.com/20261216000326",
-    "summary": "서울시가 청년 50만명에게 생성형 인공지능(AI) 이용권을 지원하는 '청년 AI 성장권' 사업을 이르면 이달 말부터 신청받는다. 사회배려청년을 대상으로 먼저 접수를 시작한 뒤 일반 청년으로 대상을 확대하고 내년 2월부터 실제 AI 서비스를 제공한다는 계획이다. 16일 서울시에 따르면 시…",
-    "pubDate": "2026-12-16T08:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000017",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "춘천과 강릉을 잇는 'AI고속도로'…강원 기업에 혁신의 길을 열다",
-    "link": "https://www.etnews.com/20261216000017",
-    "summary": "백신을 맞고 귀가한 어르신이 몸에 이상을 느낀다면 어떻게 해야 할까. 병원을 다시 찾아야 할지, 조금 더 지켜봐도 될지 판단하기 쉽지 않다. 생활권이 넓고 고령인구 비중이 높은 강원지역에서는 더욱 그렇다. 강원 디지털헬스 기업 리얼타임메디체크는 이 같은 고민에서 출발해 인공지능(AI)…",
-    "pubDate": "2026-12-16T08:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000307",
-    "category": "ai",
-    "source": "전자신문 SW",
-    "title": "[AI·SW마에스트로 창업 우수팀] ②티송: 웹소설 독자가 이야기 바꾼다…선택형 독서 앱 '플로팅'으로 출판시장 도전",
-    "link": "https://www.etnews.com/20261216000307",
-    "summary": "과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창업 집중형 프로그램은 기술 인재가 창업 아이디어를 구체화해 시장에 진출하…",
-    "pubDate": "2026-12-16T08:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164242H",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "파쇄기에 갈아도 소용없다?…AI가 20분 만에 되살린 문서 [영상]",
-    "link": "https://www.hankyung.com/article/202612164242H",
-    "summary": "",
-    "pubDate": "2026-12-16T07:52:27.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000396",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "마포구, 외국인 민박·호텔·호스텔 1455곳 전수조사 나선다",
-    "link": "https://www.etnews.com/20261216000396",
-    "summary": "마포구는 외국인이 즐겨 찾는 외국인관광도시민박업소와 호텔·호스텔 업소에 대해 운영 실태 조사와 안전 점검을 강화한다고 16일 밝혔다. 홍대를 찾는 외국인 관광객이 늘고 있는 데다 마포구가 전국에서 가장 많은 2163개의 외국인관광도시민박업소를 보유한 지역인 만큼 점검을 강화해 관광객이…",
-    "pubDate": "2026-12-16T07:49:14.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000393",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "새 스마트폰에도 악성코드가…안드로이드 사전 감염 기기 2.5배로",
-    "link": "https://www.etnews.com/20261216000393",
-    "summary": "소비자가 구입하기 전부터 악성코드에 감염된 안드로이드 기기가 급증하고 있다. 스마트폰과 태블릿은 물론 TV 셋톱박스와 차량용 단말기, 어린이용 스마트워치에서도 악성코드가 발견됐다. 카스퍼스키는 지난해 11월부터 올해 10월까지 사전 설치 악성코드에 감염된 안드로이드 기기의 월간 탐지 대…",
-    "pubDate": "2026-12-16T07:44:40.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000390",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "신현송 한은 총재, 지방 이전 공식 반대…“심장 떼어내는 격, 신인도 악영향”",
-    "link": "https://www.etnews.com/20261216000390",
-    "summary": "신현송 한국은행 총재가 정부의 한은 지방 이전 추진이 불러올 신인도 저하와 중앙은행 제도 신뢰 훼손을 경고하며 반대 입장을 공식화했다. 신 총재는 16일 오후 긴급 간부회의를 소집한 뒤 '직원 여러분께 드리는 글'을 통해 본점 이전에 따른 부작용을 조목조목 짚었다. 그는 “정부 방침으로…",
-    "pubDate": "2026-12-16T07:39:10.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163990i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "치열해진 'AI 비서' 경쟁…인프라·결제주 웃고, 플랫폼·여행주 흔들렸다",
-    "link": "https://www.hankyung.com/article/202612163990i",
-    "summary": "",
-    "pubDate": "2026-12-16T07:37:27.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000382",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "콴델라-국민대, 바이오·양자컴퓨팅 융합 교육과정 개발",
-    "link": "https://www.etnews.com/20261216000382",
-    "summary": "프랑스 양자컴퓨팅 기업 콴델라가 국민대와 손잡고 바이오의약품 생산공정 교육에 양자컴퓨팅과 인공지능(AI) 기술을 접목한다. 콴델라는 국민대 바이오의약품 생산공정 특성화 인재양성 사업단과 광양자 클라우드 활용 교육 계약을 체결했다고 16일 밝혔다. 콴델라는 빛의 입자인 광자를 활용해 양자…",
-    "pubDate": "2026-12-16T07:27:31.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121642746",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "NH투자증권, 강원 인제 중·고등학생에 장학금 1500만원 전달",
-    "link": "https://www.hankyung.com/article/2026121642746",
-    "summary": "",
-    "pubDate": "2026-12-16T07:25:52.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164230i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 16일)",
-    "link": "https://www.hankyung.com/article/202612164230i",
-    "summary": "",
-    "pubDate": "2026-12-16T07:25:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000380",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스",
-    "link": "https://www.etnews.com/20261216000380",
-    "summary": "전자신문이 주최한 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스가 16일 서울 삼성동 코엑스에서 열렸다. 참석자들이 강연을 듣고 있다.",
-    "pubDate": "2026-12-16T07:23:51.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000379",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "아이에이, 국산 NPU 리벨100으로 AI 데이터센터 풀스택 실증",
-    "link": "https://www.etnews.com/20261216000379",
-    "summary": "아이에이와 자회사 아이에이클라우드가 국산 인공지능(AI) 반도체 기반 AI 데이터센터(AIDC) 사업에 속도를 낸다. 아이에이클라우드는 리벨리온의 2세대 신경망처리장치(NPU) '리벨100' 기반 서버를 실증용으로 확보하고 AI 인프라 검증에 착수했다고 16일 밝혔다. 회사는 이를 그룹…",
-    "pubDate": "2026-12-16T07:23:44.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000378",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스",
-    "link": "https://www.etnews.com/20261216000378",
-    "summary": "전자신문이 주최한 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스가 16일 서울 삼성동 코엑스에서 열렸다. 예종철 KAIST 교수가 '멀티모달에서 에이전틱 AI로: 사람이 이해하는 방식으로 진화하는 헬스케어 AI'를 주제로 기조강연 하고 있다.",
-    "pubDate": "2026-12-16T07:23:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163637i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "“삼성전자 결산배당, 작년 11배 '6270원' 가능성”…연말 배당주 '들썩'",
-    "link": "https://www.hankyung.com/article/202612163637i",
-    "summary": "",
-    "pubDate": "2026-12-16T07:21:48.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121642576",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "토스증권 \"내년은 불확실성 잦아들며 방향성 찾는 해\" 연간전망 내놔",
-    "link": "https://www.hankyung.com/article/2026121642576",
-    "summary": "",
-    "pubDate": "2026-12-16T07:18:44.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121642556",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "예탁결제원, 자카르타서 한-아세안 금융협력포럼 개최",
-    "link": "https://www.hankyung.com/article/2026121642556",
-    "summary": "",
-    "pubDate": "2026-12-16T07:17:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121642496",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
-    "link": "https://www.hankyung.com/article/2026121642496",
-    "summary": "",
-    "pubDate": "2026-12-16T07:16:41.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000377",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 휴머노이드 로봇 원격 조종 시연",
-    "link": "https://www.etnews.com/20261216000377",
-    "summary": "서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 학생이 휴머노이드 원격 조종 시연을 하고 있다.",
-    "pubDate": "2026-12-16T07:16:25.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000376",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 서울대학교 휴머노이드 AI 로봇 센터 개소",
-    "link": "https://www.etnews.com/20261216000376",
-    "summary": "서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 주요 참석자들이 현판 제막식 후 기념촬영을 하고 있다. 서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 주요 참석자들이 현판 제…",
-    "pubDate": "2026-12-16T07:15:59.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000375",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스",
-    "link": "https://www.etnews.com/20261216000375",
-    "summary": "전자신문이 주최한 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스가 16일 서울 삼성동 코엑스에서 열렸다. 백롱민 국가통합바이오빅데이터구축사업단장이 국가통합바이오빅데이터구축사업을 주제로 기조강연 하고 있다.",
-    "pubDate": "2026-12-16T07:15:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121642046",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "웨이버스, 상장 후 첫 현금배당…주당 100원씩 총 9.3억원",
-    "link": "https://www.hankyung.com/article/2026121642046",
-    "summary": "",
-    "pubDate": "2026-12-16T07:08:16.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164127i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[마감시황] '삼전닉스' 반등에 코스피 5030선 마감…보안·로봇주는 급락",
-    "link": "https://www.hankyung.com/article/202612164127i",
-    "summary": "",
-    "pubDate": "2026-12-16T07:02:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000338",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[2026 올해의 CIO상] 이노베이션 CIO상-이정환 두산 디지털이노베이션BU 전무",
-    "link": "https://www.etnews.com/20261216000338",
-    "summary": "이정환 두산 디지털이노베이션BU 전무가 올해의 이노베이션 CIO로 선정됐다. 이 전무는 제조 현장의 난제를 해결하는 인공지능(AI) 기술을 실제 솔루션과 사업으로 구현하며 계열사의 AI 전환(AX)과 디지털 혁신을 주도했다. 예지보전과 비전 AI 등 현장의 문제를 해결하는 제조 특화 솔…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000164",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[2026 올해의 CIO상] 올해의 CAIO-김관식 한국투자증권 상무",
-    "link": "https://www.etnews.com/20261216000164",
-    "summary": "올해의 최고인공지능책임자(CAIO)로 김관식 한국투자증권 디지털혁신본부 상무가 선정됐다. 김 상무는 한투증권 'AI를 증권사의 거래 인프라로' 'AI로 일하는 방식의 혁신' 슬로건 하에 고객 접점(MTS), 개방형 인프라(오픈 트레이딩 API), 내부업무 생산성 향상, 소비자 보호 등…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000161",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[2026 올해의 CIO] 산업별 CIO-황규철·김희준·최종수·이동국…신산업-김헌준",
-    "link": "https://www.etnews.com/20261216000161",
-    "summary": "산업별 올해의 CIO에는 황규철 행정안전부 인공지능정부실장(공공), 김희준 카카오페이손해보험 최고기술책임자(CTO)(금융), 최종수 삼성서울병원 CTO(유통·서비스), 이동국 한독 상무(제조), 김헌준 엔씨 상무(신산업)가 선정됐다. 황 실장은 공공부문 인공지능(AI) 전환(AX)을 총…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000146",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[2026 올해의 CIO상] 올해의 CISO-권웅원 삼성생명보험 상무",
-    "link": "https://www.etnews.com/20261216000146",
-    "summary": "올해의 최고정보보호책임자(CISO)에는 권웅원 삼성생명 상무가 선정됐다. 권 상무는 삼성생명 정보보호와 개인정보보호를 총괄하며 인공지능(AI) 기반 보안관제 자동화와 제로트러스트 보안체계 도입을 주도했다. 지난해 보안진단을 통해 18개 과제를 발굴하고 3년간 355억원을 투입하는 중장기…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000144",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[2026 올해의 CIO상] 공로상 - 이지현 전 한국CIO포럼 회장·현신균 LG CNS 사장",
-    "link": "https://www.etnews.com/20261216000144",
-    "summary": "이지현 전 한국CIO포럼 회장과 현신균 LG CNS 대표이사 사장이 공로상을 받았다. 이지현 전 회장은 2024년부터 올해까지 제14대 한국CIO포럼 회장을 맡아 국내 최고정보책임자(CIO) 간 교류를 활성화하고 기업 디지털 혁신 확산에 힘썼다. 이 전 회장은 푸르덴셜생명과 PCA생명을…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000093",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[기고] 파일럿을 넘어 성과로, 기업 AI 전환의 진짜 과제",
-    "link": "https://www.etnews.com/20261216000093",
-    "summary": "인공지능(AI) 도입 경쟁이 어느 때보다 뜨겁다. 생성형 AI에 이어 스스로 판단하고 행동하는 에이전틱 AI까지 등장하면서, 기업이 AI로 할 수 있는 일의 범위는 빠르게 넓어지고 있다. 그러나 현장에서 많은 경영진을 만나며 거듭 확인하는 사실이 있다. AI를 도입하는 것과 AI로 실질…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000154",
-    "category": "ai",
-    "source": "전자신문 SW",
-    "title": "[2026 올해의 CIO] 오상원 KB국민은행 부행장, 코어뱅킹 현대화·AI 혁신으로 금융 IT 새 판",
-    "link": "https://www.etnews.com/20261216000154",
-    "summary": "한국CIO포럼과 전자신문이 공동 주관하는 '제27회 올해의 CIO상'에서 오상원 KB국민은행 부행장이 대상의 영예를 안았다. 오 부행장은 국내 최대 규모의 코어뱅킹 현대화와 인공지능(AI) 기반 개발 혁신을 주도하며 금융 IT 경쟁력 강화에 기여했다. 올해의 CIO상은 지난 10월부터…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000292",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "[이슈분석] 통신 3사, 2027년 진용 구축…AI 사업 실행력 높였다",
-    "link": "https://www.etnews.com/20261216000292",
-    "summary": "통신 3사가 2027년 조직 개편을 통해 인공지능(AI) 사업 실행 체계를 구축했다. 전략·기술 중심의 AI 조직을 사업 단위로 세분화해 전진 배치하고, 의사결정 체계도 단순화했다. 전사적 AI 전환을 넘어 급증하는 AI 수요를 실제 매출로 연결하기 위한 사업 수행력에 초점을 맞췄다.…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000273",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "“IPTV 시청데이터, 가구 넘어 개인 단위로…검증·인증 체계 갖춰야”",
-    "link": "https://www.etnews.com/20261216000273",
-    "summary": "IPTV 셋톱박스 시청데이터를 가구 단위에서 개인 단위로 확장하고 이를 검증할 체계를 갖춰야 한다는 제언이 나왔다. 다른 데이터와 결합하려면 인증·검증 기관과 개인정보 제도 개선이 필요하다는 지적이다. 한국IPTV방송협회는 16일 서울 웨스틴조선호텔에서 '2026 IPTV의 날' 기념식…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000077",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "[특별기고] 미디어 기본사회, 소외계층과 함께 더 넓게",
-    "link": "https://www.etnews.com/20261216000077",
-    "summary": "미디어는 현대사회에서 필요한 정보를 얻고 사회와 소통하는 필수적인 기반이자 재난과 위기 속에서 생명을 지키는 핵심 인프라다. 디지털 전환과 AI 기술 고도화로 미디어는 인간다운 삶을 영위하기 위한 기본권이자 교육, 고용, 민주적 의사결정을 위한 수단으로 영향력과 중요성이 더욱 커지고 있…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000297",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "돈은 지방은행보다 더 버는데…인터넷은행, 증안펀드 형평성 논란",
-    "link": "https://www.etnews.com/20261216000297",
-    "summary": "인터넷전문은행이 수익성과 수신 규모에서 지방은행을 추월했지만 증권시장 안정 책임에서 빠져있다. 금융당국이 증권시장안정펀드(증안펀드) 확대를 추진하면서 달라진 은행권 지형에 맞춰 출자 대상을 재편해야 한다는 목소리가 나온다. 16일 금융당국은 증안펀드 규모를 추가 확대하기로 하고 산업은행…",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164144i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "배경훈 부총리 \"모두의 AI에 피클 연동 검토\"",
-    "link": "https://www.hankyung.com/article/202612164144i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:57:39.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000366",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 제1회 대한민국 미래의료 혁신대상",
-    "link": "https://www.etnews.com/20261216000366",
-    "summary": "전자신문이 주최한 제1회 대한민국 미래의료 혁신대상 & 컨퍼런스가 16일 서울 삼성동 코엑스에서 열렸다. 전연진 한국사회보장정보원 단장(왼쪽 첫 번째), 염민섭 한국보건의료정보원장(왼쪽 다섯 번째), 박정환 보건복지부 과장(왼쪽 일곱 번째), 강병준 전자신문 대표(왼쪽 여덟 번째), 박…",
-    "pubDate": "2026-12-16T06:55:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163518i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "3조원 마련해야 끝나나…외국인이 삼전닉스 던지는 숨은 이유",
-    "link": "https://www.hankyung.com/article/202612163518i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:54:29.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000363",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 휴머노이드 로봇 원격 조종 시연",
-    "link": "https://www.etnews.com/20261216000363",
-    "summary": "서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 학생이 휴머노이드 원격 조종 시연을 하고 있다.",
-    "pubDate": "2026-12-16T06:47:11.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000362",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 트레드밀 활용한 로봇 보행 시연",
-    "link": "https://www.etnews.com/20261216000362",
-    "summary": "서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 주요 참석자들이 트레드밀을 활용한 휴머노이드 보행 훈련 시연을 보고 있다.",
-    "pubDate": "2026-12-16T06:46:59.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000361",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 서울대학교 휴머노이드 AI 로봇 센터 개소",
-    "link": "https://www.etnews.com/20261216000361",
-    "summary": "서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 주요 참석자들이 현판 제막식 후 기념촬영을 하고 있다. 서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 주요 참석자들이 현판 제…",
-    "pubDate": "2026-12-16T06:46:48.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000359",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "AI 규제 우려에…코스피, 5000선 턱걸이 마감",
-    "link": "https://www.etnews.com/20261216000359",
-    "summary": "인공지능(AI) 산업에 대한 규제 우려가 커지며 코스피가 장중 3% 가까이 떨어졌다가 가까스로 5000선을 만회했다. 2거래일 연속 장중 4800선까지 떨어지며 코스피 지지선으로 여겨지던 5000선이 시험대에 올랐다. 16일 한국거래소에 따르면 이날 코스피는 롤러코스터 장세를 보였다.…",
-    "pubDate": "2026-12-16T06:46:14.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163907i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "'해킹 무서워'…반도체 대신 돈 몰리더니 21% 날았다",
-    "link": "https://www.hankyung.com/article/202612163907i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:46:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000357",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[포토] 서울대학교 휴머노이드 AI 로봇 센터 개소식",
-    "link": "https://www.etnews.com/20261216000357",
-    "summary": "서울대학교 휴머노이드 AI 로봇 센터 개소식이 16일 서울 관악구 서울대학교 해동첨단공학관에서 열렸다. 주요 참석자들이 휴머노이드 AI 로봇 센터 업무협약 체결 후 기념촬영을 하고 있다. 왼쪽부터 왼쪽부터 김영오 서울대 공과대학장, 장병탁 서울대 휴머노이드 AI 로봇 센터장, 김서현 한…",
-    "pubDate": "2026-12-16T06:44:49.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163840i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "방어주라고 다 같은 방어주 아니었다…운송 웃고 보험 울고",
-    "link": "https://www.hankyung.com/article/202612163840i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:44:07.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121640796",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
-    "link": "https://www.hankyung.com/article/2026121640796",
-    "summary": "",
-    "pubDate": "2026-12-16T06:38:39.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121627891",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"세컨더리 투자는 단순 지분 매입 아냐…벤처 성장 돕는 역할까지 넘겨받아\"",
-    "link": "https://www.hankyung.com/article/2026121627891",
-    "summary": "",
-    "pubDate": "2026-12-16T06:35:01.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000346",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "록기, '스크린프리' 육아 테크 경쟁력 입증…여성 창업공모전 잇단 최우수상",
-    "link": "https://www.etnews.com/20261216000346",
-    "summary": "유아용 음성 기록·놀이 스타트업 록기(lockee)가 주요 여성 창업 경진대회에서 잇따라 최우수상을 수상하며 '스크린프리(Screen-free)' 육아 테크의 기술성과 사업성을 인정받았다. 록기(대표 강유진)는 지난달 26일 한국IT여성기업인협회가 주최한 '2026 한국IT여성의 날'…",
-    "pubDate": "2026-12-16T06:21:43.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612164008i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "카톡 사진에 설명 달면 검색 된다…'조용히 프사 바꾸기'도 도입",
-    "link": "https://www.hankyung.com/article/202612164008i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:18:43.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612151632i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "19년째 '구조대'가 안 오는 이유는?…중국 증시 잔혹사 살펴보니",
-    "link": "https://www.hankyung.com/article/202612151632i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:16:52.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000343",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "비네이처바이오랩, 독자 제형·전달 기술 경쟁력 인정…과학기술·기업혁신 분야 잇단 수상",
-    "link": "https://www.etnews.com/20261216000343",
-    "summary": "제형·전달 기술 플랫폼 기업 비네이처바이오랩과 백종섭 대표가 과학기술, 농식품, 기업혁신 분야에서 잇따라 수상하며 연구개발(R&D) 및 기술사업화 경쟁력을 인정받았다. 비네이처바이오랩은 지난 7일 서울 양재 aT센터에서 열린 '제29회 농림축산식품 과학기술대상'에서 농림축산식품부 장관…",
-    "pubDate": "2026-12-16T06:16:52.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163816i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "“토큰상품도 주식처럼”…미래에셋증권, 홍콩서 전용 마켓플레이스 출시",
-    "link": "https://www.hankyung.com/article/202612163816i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:12:03.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163930i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "마크로젠, 유전자 정보 보안 기술 부각에 7거래일째 강세",
-    "link": "https://www.hankyung.com/article/202612163930i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:05:58.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000337",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "더존비즈온, 'AX 리더십 포럼' 17일 개최…AI 거버넌스·업무 혁신 해법 제시",
-    "link": "https://www.etnews.com/20261216000337",
-    "summary": "더존비즈온은 오는 17일 서울 중구 더존을지타워에서 기업 최고경영자(CEO)와 임원을 대상으로 '인공지능 전환(AX) 리더십 포럼'을 개최한다고 16일 밝혔다. AX 리더십 포럼은 더존비즈온이 기업 경영진이 AX의 흐름을 함께 짚고 자사 경영 현장에 적용할 해법을 모색하는 자리다. 올해…",
-    "pubDate": "2026-12-16T06:01:23.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121638946",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "금감원, 금융보안 전담국 신설…민생특사경 준비단도 출범",
-    "link": "https://www.hankyung.com/article/2026121638946",
-    "summary": "",
-    "pubDate": "2026-12-16T06:00:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163842i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"내년 주식·채권 '6대4' 투자 공식 흔들릴 것…분산투자 유효\"",
-    "link": "https://www.hankyung.com/article/202612163842i",
-    "summary": "",
-    "pubDate": "2026-12-16T06:00:13.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000336",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "한은 노조 “정부 일방적 지방이전 즉각 중단하라”",
-    "link": "https://www.etnews.com/20261216000336",
-    "summary": "한국은행 노동조합이 정부의 일방적인 한국은행 지방이전 추진을 중앙은행 자주성 침해이자 불법 행정으로 규정하고 즉각 중단을 촉구했다. 강영대 한은 노조위원장은 16일 성명서를 통해 “정부가 민주적 절차를 무시한 채 강제적으로 한은을 옮기려 한다”며 “사전 협의 없는 기습적 정책 결정으로…",
-    "pubDate": "2026-12-16T06:00:03.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000322",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "서울대, 휴머노이드 AI 로봇센터 열고 데이터·연산·평가로 상용화 선도",
-    "link": "https://www.etnews.com/20261216000322",
-    "summary": "서울대 휴머노이드 AI 로봇센터가 문을 열었다. 피지컬 AI 시대 선도를 목표로 산·학·연·관 협력 네트워크와 실증 인프라를 구축한다. 서울대 공대는 16일 서울 관악구 서울대 해동첨단공학관에서 '휴머노이드 AI 로봇센터 개소식'을 개최했다. 인공지능(AI) 시대 국내 휴머노이드 AI…",
-    "pubDate": "2026-12-16T06:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000335",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "IBK창공, CES 2027 참가기업 12개사 확정…글로벌 시장 진출 지원 본격화",
-    "link": "https://www.etnews.com/20261216000335",
-    "summary": "IBK기업은행의 창업육성플랫폼 IBK창공이 CES 2027에 참가할 유망 스타트업 12개사를 확정하고 글로벌 시장 진출 지원에 본격적으로 나섰다. IBK창공은 지난 15일 서울 IBK창공 구로센터에서 'IBK창공 CES 2027 킥오프데이'를 개최하고 참가기업들의 전시 준비와 해외 진출…",
-    "pubDate": "2026-12-16T05:58:59.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000334",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "중기연, 서울대에 중소기업 빅데이터 이용센터 개소…정책연구 강화",
-    "link": "https://www.etnews.com/20261216000334",
-    "summary": "중소벤처기업연구원이 서울대와 손잡고 중소기업 행정 빅데이터의 민간 활용을 확대한다. 중소기업 지원이력정보를 학술연구에 활용해 정책 효과성을 검증하고 데이터 기반 정책 수립을 강화한다는 취지다. 중소벤처기업연구원(원장 조주현)은 16일 서울대 우석경제관에서 서울대 중소벤처기업정책센터(EP…",
-    "pubDate": "2026-12-16T05:58:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000332",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "해킹당한 금융사, AI 사용 제한…티오리 “오히려 적극 활용해야”",
-    "link": "https://www.etnews.com/20261216000332",
-    "summary": "인공지능(AI) 발전으로 사이버 공격에 필요한 시간과 비용이 급격히 줄어들면서 기업도 AI를 활용한 보안 점검을 서둘러야 한다는 제언이 나왔다. 오픈소스 모의해킹 도구는 서비스 장애와 개인정보 유출 등 부작용이 발생할 수 있어 기업용 솔루션이 필요하다고 강조했다. 임준오 티오리 AI·사…",
-    "pubDate": "2026-12-16T05:56:13.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000331",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "“AI로 연결하고 보안으로 지킨다”…드롭박스, 韓 기업시장 공략",
-    "link": "https://www.etnews.com/20261216000331",
-    "summary": "드롭박스가 인공지능(AI) 활용과 보안·관리를 함께 지원하는 콘텐츠 플랫폼으로 한국 시장 공략을 본격화한다. 주요 AI 도구와 콘텐츠 연동을 확대하고, 여러 클라우드에 분산된 콘텐츠의 접근 권한을 통합 관리하는 '드롭박스 프로텍트' 등 주요 기능을 소개했다. 드롭박스는 16일 서울 삼성…",
-    "pubDate": "2026-12-16T05:55:18.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000330",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "금감원, '디지털금융보안국' 신설…사전예방 IT감독·민생특사경 전진 배치",
-    "link": "https://www.etnews.com/20261216000330",
-    "summary": "금융감독원이 인공지능(AI) 악용 해킹 등 디지털 보안 위협에 선제 대응하고 민생범죄 근절과 소비자보호 기능을 강화하는 조직개편과 정기 부서장 인사를 단행했다. 금감원은 16일 기존 66개 부서를 69개 부서로 늘리는 조직개편을 실시했다. 먼저 디지털·정보기술(IT) 부문에 금융보안 전…",
-    "pubDate": "2026-12-16T05:54:57.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163868i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "미용실 예약부터 쇼핑까지 척척…네이버 AI 비서 '버드' 써보니 [정지은의 테크킥]",
-    "link": "https://www.hankyung.com/article/202612163868i",
-    "summary": "",
-    "pubDate": "2026-12-16T05:51:37.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000323",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "통신 3사, CTO 전면교체하며 'AI 사업화'에 올인",
-    "link": "https://www.etnews.com/20261216000323",
-    "summary": "통신 3사가 내년 새로운 조직 체계를 구축하며 최고기술책임자(CTO)를 모두 교체했다. 내부 출신 네트워크 기술 전문가 대신 외부에서 수혈한 인공지능(AI) 서비스·상품 개발 경험을 갖춘 실무형 인재를 기술 조직 수장에 앉혔다. AI 기술 개발을 넘어 사업화 연계를 통한 실질 성과를 거…",
-    "pubDate": "2026-12-16T05:45:31.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163869i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "개보위 \"대학 개인정보 유출급증…총장 중심 보호체계 구축해야\"",
-    "link": "https://www.hankyung.com/article/202612163869i",
-    "summary": "",
-    "pubDate": "2026-12-16T05:44:24.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000320",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "비에스코어·한국강소기업협회 G밸리 지회, 중소기업 경영혁신 지원 맞손",
-    "link": "https://www.etnews.com/20261216000320",
-    "summary": "비에스코어(B.S.C·Bespoke Strategy Corps·대표 문영준)와 한국강소기업협회 G밸리 지회(지회장 백광호)가 중소·중견기업 경영 경쟁력 강화와 지속 성장을 위해 손을 잡았다. 양 기관은 지난 16일 서울 G밸리 지회 사무실에서 경영자문, 가업승계, 세무 리스크 관리 및…",
-    "pubDate": "2026-12-16T05:42:07.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000317",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "AI 에이전트와 새해 '갓생' 도전…오픈AI '닷생본부'서 체험한 일상",
-    "link": "https://www.etnews.com/20261216000317",
-    "summary": "16일 서울 성수동에 마련된 오픈AI 팝업 스토어 '닷생본부'. 스마트폰을 꺼내 인공지능(AI) 에이전트 '닷츠'에 새해 결심을 이야기하자 막연했던 목표가 실천 계획으로 바뀌었다. 매주 실천 여부까지 챙겨달라고 하니 새해 '갓생(부지런하며 모범적인 삶을 사는 것)'을 함께할 AI 조력자…",
-    "pubDate": "2026-12-16T05:40:06.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000315",
-    "category": "ai",
-    "source": "전자신문 SW",
-    "title": "송경희 개인정보위원장 “대학, 개인정보 유출 선제적으로 막아야”",
-    "link": "https://www.etnews.com/20261216000315",
-    "summary": "송경희 개인정보보호위원장이 인공지능(AI) 발전으로 해킹 위협이 커지면서 대학의 선제적인 개인정보 유출 예방 조치를 주문했다. 송 위원장은 16일 서강대에서 열린 '대학 개인정보보호 강화 현장소통 간담회'에서 “최근 AI 발전으로 해킹의 위험성이 증가하고 있는 상황에서 학생, 교직원,…",
-    "pubDate": "2026-12-16T05:36:49.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000314",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "중진공, 지역 투자기업 23곳 발굴해 163억원 투자…민간투자 마중물 역할",
-    "link": "https://www.etnews.com/20261216000314",
-    "summary": "중소벤처기업진흥공단이 올해 전국 5극3특 권역을 순회하며 유망기업 23개사를 발굴해 163억원을 투자했다. 비수도권 투자 규모도 전년 대비 20% 이상 늘리는 등 지역·초기기업의 투자유치 기반 확대에 나섰다. 중소벤처기업진흥공단(이사장 박재호)은 16일 대구창조경제혁신센터와 함께 '대구…",
-    "pubDate": "2026-12-16T05:36:05.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000313",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "[ET특징주]스페코, 시총 미달 관리종목 지정에 하락세",
-    "link": "https://www.etnews.com/20261216000313",
-    "summary": "스페코가 시총 미달 관리종목 지정에 하락세다. 스페코(013810)는 12월 16일 오후 2시 33분 기준 전 거래일보다 22.92% 하락한 972원에 거래되고 있다. 한국거래소 코스닥시장본부는 전날 스페코를 이날부터 관리종목으로 지정한다고 밝혔다. 보통주 시가총액이 30거래일 연속 2…",
-    "pubDate": "2026-12-16T05:34:53.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000311",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "티맥스티베로, 기업 AI 성과 위한 4대 요건 제시…DB 기반 AI '아울AI' 해법",
-    "link": "https://www.etnews.com/20261216000311",
-    "summary": "티맥스티베로(이하 티베로)는 오는 17일에 열리는 'AI·클라우드 네이티브 서밋 2026' 웨비나에서 '일하는 인공지능(AI)의 조건, 그리고 데이터베이스(DB)'를 주제로 DB 기반의 워크AI(WorkAI), '아울AI'를 소개한다고 16일 밝혔다. 티베로는 개인의 AI 활용은 빠르게…",
-    "pubDate": "2026-12-16T05:34:27.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000310",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "[일상의 발견, 창업이 되다]〈6〉 육군 소령에서 네 아이 아빠 창업가로…육아 불편 해결 나서",
-    "link": "https://www.etnews.com/20261216000310",
-    "summary": "'모두의창업'은 일상 속 아이디어를 창업으로 발전시키는 대국민 창업 프로젝트다. 전국 17개 시도 창조경제혁신센터를 지역 허브로 삼아 운영하며 경기창조경제혁신센터가 경기지역 허브를 담당한다. '모두의창업 경기'에서는 경기창조경제혁신센터와 경기지역 18개 멘토기관 지원을 바탕으로 창업 도…",
-    "pubDate": "2026-12-16T05:34:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000308",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "[ET톡] 공공 AI 시장, 생태계 전략도 필수",
-    "link": "https://www.etnews.com/20261216000308",
-    "summary": "정부가 '인공지능(AI) 민주정부' 실현에 속도를 내고 있다. 민원 상담부터 보고서 작성까지 행정 전반에 AI를 도입하겠다는 구상이다. 국민이 체감할 성과를 빠르게 내는 일은 중요하다. 동시에 물어야 할 질문이 있다. '정부가 만드는 AI 시장에서 국내 기술과 기업은 어떻게 성장할 것인…",
-    "pubDate": "2026-12-16T05:32:45.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
-    "link": "https://news.hada.io/topic?id=39100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AMDA는 Linux의 /dev/kfd에 직접 접근해 기존 10~25GB 규모의 ROCm 스택을 대체하며, Rust 표준 라이브러리만으로 구현한 코어 런타임의 크기는 10.04MiB임 CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 라이브러리를 통해 기…",
-    "pubDate": "2026-12-16T05:32:41.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000306",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "수산아이앤티, 생성형 AI 게이트웨이 'AI 제품·서비스 확인서' 획득",
-    "link": "https://www.etnews.com/20261216000306",
-    "summary": "수산아이앤티가 생성형 인공지능(AI) 보안 솔루션의 기술력을 인정받고 공공시장 공략에 속도를 낸다. 수산아이앤티는 생성형 AI 보안 게이트웨이 솔루션 '이세이프 AI(eSafe AI)'가 인공지능 제품·서비스 확인서를 획득했다고 16일 밝혔다. 인공지능 제품·서비스 확인 제도는 인공지능…",
-    "pubDate": "2026-12-16T05:32:19.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000305",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "중소기업 10곳 중 7곳 “내년 외형 확대보다 내실 강화”",
-    "link": "https://www.etnews.com/20261216000305",
-    "summary": "중소기업 10곳 중 7곳은 내년 외형 확대보다 현 수준 유지와 내실 강화에 집중할 계획인 것으로 나타났다. 내수 부진과 경영비용 상승으로 수익성 확보에 어려움을 겪는 가운데 경기 불확실성이 지속되면서 보수적인 경영 기조가 뚜렷해지고 있다. 메인비즈협회(회장 김명진)는 16일 전국 메인비…",
-    "pubDate": "2026-12-16T05:31:11.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000304",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "'지금 주문해도 내년 5월'…삼성·젠틀몬스터 'AI 안경' 초기 흥행",
-    "link": "https://www.etnews.com/20261216000304",
-    "summary": "삼성전자와 구글, 젠틀몬스터가 협업한 인공지능(AI) 스마트안경 '인텔리전트 아이웨어'가 초기 흥행을 이어가고 있다. 출시 일주일 만에 전체 16종 중 4종이 품절됐고 일부 모델의 출고 대기 기간은 5개월에 달한다. 젠틀몬스터는 예상보다 높은 구매 수요에 대응하기 위해 삼성전자에 추가…",
-    "pubDate": "2026-12-16T05:30:44.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000300",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "인터엑스, 2026 IP-R&D 최우수상 '지식재산처장상' 수상…'풀스택 자율제조' 기술력 공인",
-    "link": "https://www.etnews.com/20261216000300",
-    "summary": "풀스택 AX 자율제조 전문기업 인터엑스(INTERX·대표 박정윤)는 지난 11일 서울 엘리에나호텔에서 열린 '2026 IP-R&D 컨퍼런스'에서 '2026년 IP-R&D 우수기관'에 선정돼 최우수상인 지식재산처장상을 수상했다고 15일 밝혔다. 지난 5월 대통령 표창과 이달 2일 AI·S…",
-    "pubDate": "2026-12-16T05:28:50.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000298",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "삼성전자, DX부문 임원 전원 내년 연봉 동결…흑자 전환 총력",
-    "link": "https://www.etnews.com/20261216000298",
-    "summary": "삼성전자 디바이스경험(DX)부문 임원 600여명 전원이 내년 연봉을 동결한다. 스마트폰·TV·가전 등 완제품 사업 실적 부진에 대한 책임을 통감하고, 내년 흑자 전환을 위한 책임 경영을 강화하기 위한 의지의 표현으로 해석된다. 삼성전자는 DX부문 임원 전원이 2027년 연봉을 동결하기로…",
-    "pubDate": "2026-12-16T05:23:01.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163758i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[오후시황] 아침엔 '4860', 점심 먹고 오니 '5070'…코스피 반등",
-    "link": "https://www.hankyung.com/article/202612163758i",
-    "summary": "",
-    "pubDate": "2026-12-16T05:19:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000293",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "AI에 뚫린 은행권, AI로 막는다…보안점검 'AI 전환' 가속",
-    "link": "https://www.etnews.com/20261216000293",
-    "summary": "인공지능(AI)에 뚫린 은행들이 AI로 방어선을 재구축한다. 사람이 1년에 한두 번 하던 보안 점검을 AI가 상시로 맡아 대응 역량을 극대화하려는 포석이다. 16일 금융권에 따르면 우리은행은 외부 클라우드 기반 AI 서비스(AI SaaS)로 보안을 점검하는 체계를 검토하는데 착수했다.…",
-    "pubDate": "2026-12-16T05:16:35.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000290",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "아이템매니아, 거래 사이트 전면 개편…계정거래 전용 페이지 신설",
-    "link": "https://www.etnews.com/20261216000290",
-    "summary": "아이엠아이가 운영하는 게임 아이템 거래 플랫폼 아이템매니아는 이용자 거래 편의성을 높이기 위해 거래 사이트를 전면 개편했다고 16일 밝혔다. 이번 개편은 상품 검색부터 등록, 구매·판매에 이르는 거래 전 과정의 절차를 간소화하고 사용자 인터페이스(UI)와 사용자 경험(UX)을 개선하는…",
-    "pubDate": "2026-12-16T05:15:48.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000289",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "호남 반도체 소부장 업계, 중기부에 판로·설비투자 지원 요구…“팹 유치만으론 부족”",
-    "link": "https://www.etnews.com/20261216000289",
-    "summary": "호남 반도체 소재·부품·장비(소부장) 업계가 정부에 수요기업 발굴과 설비투자 자금 지원을 요청했다. 800조원 규모의 호남 반도체 클러스터 조성을 앞두고 반도체 생산시설(팹) 유치만으로는 지역 중소기업의 공급망 진입을 담보하기 어렵다는 지적도 제기했다. 중소벤처기업부가 16일 전남대학교…",
-    "pubDate": "2026-12-16T05:14:51.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000288",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "로블록스, 성인 이용자 늘고 K팝 인기... 게임 넘어 글로벌 문화 플랫폼으로",
-    "link": "https://www.etnews.com/20261216000288",
-    "summary": "로블록스가 어린이·청소년 중심 게임 플랫폼에서 성인 이용자까지 아우르는 종합 문화 플랫폼으로 외연을 넓히고 있다. 액션·슈팅·역할수행게임(RPG) 등 인기 게임 장르가 다변화하는 가운데 K팝과 스포츠, 디지털 패션 등 다양한 문화 콘텐츠 소비도 활발해졌다. 로블록스는 전 세계 1억300…",
-    "pubDate": "2026-12-16T05:14:20.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000287",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "넵튠 '총잡이 고양이', 누적 매출 350억원·다운로드 800만 돌파",
-    "link": "https://www.etnews.com/20261216000287",
-    "summary": "넵튠이 인공지능(AI)을 활용해 제작한 소규모 인디게임의 글로벌 흥행 성과를 확대하고 있다. 유망 게임 발굴부터 글로벌 퍼블리싱, 광고기술(애드테크)을 연계한 사업 모델로 경쟁력을 입증했다. 넵튠은 모바일 방치형 슈팅 역할수행게임(RPG) '총잡이 고양이'가 누적 매출 350억원, 글로…",
-    "pubDate": "2026-12-16T05:13:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000286",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "네오위즈, '히든카드' 데어락스튜디오... 미래 IP 만들 '취향狂 디렉터' 발굴",
-    "link": "https://www.etnews.com/20261216000286",
-    "summary": "'P의 거짓'으로 내러티브 중심 PC·콘솔 게임의 글로벌 성공 경험을 쌓은 네오위즈가 신생 개발 조직 '데어락스튜디오'를 통해 새로운 IP의 가능성을 탐색한다. 기존 게임과 지식재산(IP)의 경쟁력을 높이는 동시에 이용자가 게임을 찾고 즐기는 방식의 변화에 대응한다. 검증된 개발 역량을…",
-    "pubDate": "2026-12-16T05:10:51.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000284",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "AI 부정행위, 무선통신탐지로 국민대 논술고사에 첫 적용",
-    "link": "https://www.etnews.com/20261216000284",
-    "summary": "코닉글로리는 최근 치뤄진 국민대학교 논술고사에서 자사 무선 보안 솔루션이 인공지능(AI) 기기를 이용한 부정행위 탐지에 활용됐다고 16일 밝혔다. 논술고사는 지난 5일과 6일 진행됐다. 코닉글로리는 보안 솔루션 '에어티엠에스(AIRTMS)'를 제공했다고 설명했다. 고사장 주변의 와이파이…",
-    "pubDate": "2026-12-16T05:09:34.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000283",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "중소기업 절반 “올해 경영 어려웠다”…내년 85% 경영환경 개선 기대 못해",
-    "link": "https://www.etnews.com/20261216000283",
-    "summary": "국내 중소기업 절반 이상이 올해 경영난을 겪은 가운데 내년에도 경영환경이 개선되지 않을 것으로 보는 기업이 85%에 달했다. 중소기업계는 내년 가장 필요한 경제정책으로 금융 지원과 세금 부담 완화를 꼽았다. 중소기업중앙회는 지난달 30일부터 이달 7일까지 중소기업 1000개사를 대상으로…",
-    "pubDate": "2026-12-16T05:07:22.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163576i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "서학 초고수들, 나스닥100 편입 앞둔 앤트로픽 쓸어담아",
-    "link": "https://www.hankyung.com/article/202612163576i",
-    "summary": "",
-    "pubDate": "2026-12-16T05:07:20.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000277",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "전통시장 314곳 집중 육성…백년시장엔 최대 50억 지원",
-    "link": "https://www.etnews.com/20261216000277",
-    "summary": "정부가 전통시장 지원체계를 관광수요 유입형과 생활수요 기반형으로 이원화해 2030년까지 특성화시장 314곳을 집중 육성한다. 이 가운데 지역 대표 관광거점으로 키울 백년시장에는 최대 50억원을 투입하고 사업 성과에 따라 후속 지원 여부를 결정하는 방식도 처음 도입한다. 내년 전통시장 지…",
-    "pubDate": "2026-12-16T05:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000279",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "이노비즈협회, 혁신기업 11곳 K-방산 진출·투자유치 지원",
-    "link": "https://www.etnews.com/20261216000279",
-    "summary": "이노비즈협회가 민간 혁신 기술의 방위산업 진입을 촉진하기 위해 유망 기술기업 발굴과 투자유치 지원에 나섰다. 이노비즈협회(회장 정광천)는 16일 서울 서초구 엘타워에서 '2026년 K-방산 스타트업 1단계 육성사업 기업설명회(IR)'를 개최했다고 밝혔다. 이번 사업은 방위사업청이 지원하…",
-    "pubDate": "2026-12-16T04:57:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000276",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "2026 e스포츠 명예의 전당 헌액식 개최... 페이커·케리아 등 스타즈 6명 선정",
-    "link": "https://www.etnews.com/20261216000276",
-    "summary": "한국e스포츠협회는 문화체육관광부 후원으로 15일 서울 마포구 e스포츠 명예의 전당에서 '2026 e스포츠 명예의 전당 헌액식'을 개최했다. 올해 국내외 e스포츠 대회에서 활약한 현역 선수 가운데 선정 기준을 충족한 9개 종목 25명이 '히어로즈'에 새롭게 이름을 올렸다. 팬 1만8135…",
-    "pubDate": "2026-12-16T04:55:47.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000272",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "카카오엔터프라이즈, '국내 클라우드 우수 기업 공모' 과기부 장관상 수상",
-    "link": "https://www.etnews.com/20261216000272",
-    "summary": "카카오엔터프라이즈가 '카카오클라우드'를 중심으로 한 인공지능(AI) 인프라 구축 성과를 인정받아 부총리 겸 과학기술정보통신부 장관상을 거머쥐었다. 카카오엔터프라이즈는 '2026년 국내 클라우드 우수 기업 공모'에서 부총리 겸 과학기술정보통신부 장관상을 수상했다고 16일 밝혔다. 한국인공…",
-    "pubDate": "2026-12-16T04:53:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000267",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "도입 검토하는 사이 바뀌는 AI 모델…에쓰핀테크놀로지, 기업 AX 지원",
-    "link": "https://www.etnews.com/20261216000267",
-    "summary": "에쓰핀테크놀로지가 기업과 대학의 생성형 인공지능(AI) 모델 도입과 교체를 지원한다. AI 모델의 출시와 지원 종료 주기가 짧아지면서 기존 업무에 적용한 모델을 후속 모델로 전환하고, 성능과 비용을 다시 검증해야 하는 기업 수요에 대응하기 위해서다. 에쓰핀테크놀로지는 13일 최근 K대학…",
-    "pubDate": "2026-12-16T04:47:07.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612148830i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "싼 주식과 오를 주식은 다르다…가치주 선별의 기술",
-    "link": "https://www.hankyung.com/article/202612148830i",
-    "summary": "",
-    "pubDate": "2026-12-16T04:46:40.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000265",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "크리니티, KOSA '2026 올해의 회원상' 동반성장 부문 협회장상",
-    "link": "https://www.etnews.com/20261216000265",
-    "summary": "크리니티(대표 유병선)는 한국인공지능·소프트웨어산업협회(KOSA)로부터 올해의 회원상 동반성장 부문 협회장상을 받았다고 16일 밝혔다. 협회와 교류하며 대내외 성과를 바탕으로 AI·SW 산업 발전에 기여한 회원사에 수여하는 상이다. 크리니티는 동반성장 부문 수상기업으로 선정되며 산업계와…",
-    "pubDate": "2026-12-16T04:45:37.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000264",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "픽스버스, AI 영상 모델 'V7' 출시… 최대 60초 영상·음성 동시 생성",
-    "link": "https://www.etnews.com/20261216000264",
-    "summary": "AI 영상 생성 플랫폼 픽스버스(PixVerse)가 새 모델 'PixVerse V7'을 15일 출시했다. 브랜드와 기업, 크리에이터의 상업용 영상 제작을 돕는 모델로, 영상과 음성을 함께 생성하고 장면 구성과 시간 조절 기능을 강화했다. V7은 2026년 12월 15일 기준 AI 성능…",
-    "pubDate": "2026-12-16T04:44:06.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000261",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "페이팔 후불결제 품은 애플페이…금융상품 유통 채널로 진화",
-    "link": "https://www.etnews.com/20261216000261",
-    "summary": "애플이 간편결제 경쟁사인 페이팔의 후불결제(BNPL) 서비스를 애플페이에 연동한다. 자체 후불결제 사업에서 철수한 애플이 외부 금융사업자의 상품을 잇달아 도입하며 금융서비스를 확대하고 있다. 국내에서는 여전히 카드사의 애플페이 연동 여부가 주요 관심사인 가운데 해외에서는 애플페이가 금융…",
-    "pubDate": "2026-12-16T04:43:14.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121634626",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+]",
-    "link": "https://www.hankyung.com/article/2026121634626",
-    "summary": "",
-    "pubDate": "2026-12-16T04:41:11.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000257",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "상명대, AI 실무인재 양성 본격화…'청년취업사관학교 대학+' 출범",
-    "link": "https://www.etnews.com/20261216000257",
-    "summary": "상명대학교가 서울시와 손잡고 산업 현장 수요에 맞춘 인공지능(AI) 실무인재 양성에 나선다. 기업이 제시한 실제 과제를 교육과정에 반영하고 학생들이 AI 기술로 문제를 해결하는 프로젝트 중심 교육을 추진한다. 상명대학교(총장 김종희)는 15일 서울캠퍼스 미래산학관 앵커라운지에서 '청년취…",
-    "pubDate": "2026-12-16T04:37:58.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
-    "link": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI 서비스가 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감하면서, 월 구독료가 그대로여도 같은 업무를 처리하는 비용은 달라질 수 있음 OpenAI의 컴퓨터 조작 에이전트 Skydive는 기본 제공량을 소진한 뒤 최고 속도로 사용하면 미국 App Store 크레딧 가격…",
-    "pubDate": "2026-12-16T04:36:16.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000233",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "부동산 직격탄에 부실징후기업 308곳 '급증'…은행 충격은 제한적",
-    "link": "https://www.etnews.com/20261216000233",
-    "summary": "금융당국과 채권은행의 올해 정기 신용위험평가에서 부실징후기업이 300개사를 돌파하며 최근 3년 평균을 크게 웃돌았다. 부동산업과 대기업 부실이 급격히 불어나면서 전 금융권이 이들 기업에 내준 신용공여 규모도 6조4000억원에 육박했다. 금융감독원은 채권은행이 2026년 정기 신용위험평가…",
-    "pubDate": "2026-12-16T04:14:38.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000227",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "美 SES AI, 드론 배터리 사업 본격화…충주공장 300만셀로 증설",
-    "link": "https://www.etnews.com/20261216000227",
-    "summary": "미국 배터리 기업 SES AI가 드론용 배터리 사업을 본격화하며 내년 충주공장 생산능력을 연간 300만셀로 3배 확대한다. 16일 SES AI는 내년 2분기 말까지 500만달러를 추가 투자해 연간 생산능력을 현재 100만셀에서 300만셀로 확대한다고 밝혔다. 중장기적으로 500만셀 생산…",
-    "pubDate": "2026-12-16T04:10:53.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000217",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "신한은행, '고객이 가장 추천하는 기업' 13년 연속 1위",
-    "link": "https://www.etnews.com/20261216000217",
-    "summary": "신한은행이 고객 참여 기반 서비스 혁신과 금융소비자 보호 역량을 인정받아 은행권 최고 추천 기업으로 자리매김했다. 신한은행은 한국능률협회컨설팅(KMAC)이 주관하는 '2026 고객이 가장 추천하는 기업(KNPS)' 조사에서 은행부문 13년 연속 1위에 선정됐다. 신한은행은 경영 전반에…",
-    "pubDate": "2026-12-16T04:01:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000216",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "투모로로보틱스, 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔' 공개",
-    "link": "https://www.etnews.com/20261216000216",
-    "summary": "투모로로보틱스가 로봇 제어부터 인공지능(AI) 학습·배포·운영까지 지원하는 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔 1.0'을 공개했다고 16일 밝혔다. 하빌리스 콘솔은 로봇 소프트웨어 설치, 데이터 수집, AI 모델 학습·배포 등 개발에 필요한 기능을 하나로 통합한 플랫폼이다.…",
-    "pubDate": "2026-12-16T03:59:47.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121635527",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "1년 새 안철수 재산 '4000억' 불었다…안랩 주가 급등 '대박'",
-    "link": "https://www.hankyung.com/article/2026121635527",
-    "summary": "",
-    "pubDate": "2026-12-16T03:43:14.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
-    "link": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Nubank 계좌를 AI에 연결하면 대화로 계좌와 카드 정보를 조회하고 온라인 쇼핑몰에서 Pix 결제를 요청할 수 있게 됨 개방형 표준 MCP를 지원하는 ChatGPT, Claude, Grok Bot 등과 연결할 수 있으며, 요금제와 플랫폼 등에 따라 이용 가능 여부가 달라짐 AI는 결…",
-    "pubDate": "2026-12-16T03:32:52.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000192",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "[ET특징주] 항공유 가격 하락세에…제주항공, 주가 8% 상승",
-    "link": "https://www.etnews.com/20261216000192",
-    "summary": "최근 항공유 가격 하락세가 이어지는 가운데, 제주항공이 비용 절감에 따른 이익을 얻게 될 것이라는 전망이 나오면서 주가가 강세다. 16일 오후 12시 기준 제주항공(089590) 주가는 전 거래일 대비 8.87% 상승한 1만 1420원에 거래되고 있다. 한화투자증권은 이날 제주항공에 대…",
-    "pubDate": "2026-12-16T03:04:12.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000114",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "“코인 투자하면 연 70% 보장”…은퇴자금 노리는 유사수신 사기 기승",
-    "link": "https://www.etnews.com/20261216000114",
-    "summary": "#. A씨는 지인 소개로 연 70% 수익률을 보장한다는 가상자산 투자상품에 대출까지 받아 4500만원을 투자했다. 초기에는 약속대로 매주 현금으로 정산금을 받았다. 그러나 업체는 일방적으로 현금 지급을 중단하고 자체 발행한 코인으로 정산금을 지급하기 시작했다. 해당 코인은 거래소에 상장…",
-    "pubDate": "2026-12-16T03:00:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000189",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "인젠트, 'AI·SW 기업 ESG 경영 대상' 부총리상 수상",
-    "link": "https://www.etnews.com/20261216000189",
-    "summary": "인젠트(대표 이형배)가 한국인공지능·소프트웨어산업협회(KOSA) 주최 'AI·SW 기업 ESG 경영 대상'에서 중기업 부문 대상인 부총리 겸 과학기술정보통신부 장관상을 수상했다고 16일 밝혔다. AI·SW 기업 ESG 경영 대상은 AI·SW 업계에 ESG 경영 문화를 확산하고 우수 실천…",
-    "pubDate": "2026-12-16T02:54:30.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "RTINGS, TV 펌웨어에서 자사 이름을 명시하고 테스트 때만 성능을 높이는 코드 발견 [영상]",
-    "link": "https://news.hada.io/topic?id=39094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "RTINGS가 LG, Samsung, TCL, Hisense의 TV 펌웨어에서 자사 테스트를 참조하는 코드를 발견했으며, 실제 영상에서도 성능이 개선되는지는 제조사마다 달랐음 LG G6는 RTINGS의 저더(judder) 테스트 패턴을 인식해 프레임 표시 간격을 고르게 조정했지만, 검은…",
-    "pubDate": "2026-12-16T02:32:46.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163422i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "지아이이노베이션, JP모간 헬스케어 콘퍼런스 공식 초청…기술수출 논의",
-    "link": "https://www.hankyung.com/article/202612163422i",
-    "summary": "",
-    "pubDate": "2026-12-16T02:28:08.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026121634066",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "KB증권, 신보 유동화수익증권 1·2차 발행 주관",
-    "link": "https://www.hankyung.com/article/2026121634066",
-    "summary": "",
-    "pubDate": "2026-12-16T02:23:00.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000179",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "[ET특징주] 유수홀딩스, 경영권 매각에 주가 사흘째 강세…20%↑",
-    "link": "https://www.etnews.com/20261216000179",
-    "summary": "유수홀딩스가 사모펀드 운용사의 경영권 인수 소식으로 3거래일 연속 강세를 보이고 있다. 지난 14일과 15일에 상한가를 기록한 데 이어, 16일에도 20%대 상승세를 이어가고 있다. 16일 오전 11시 14분 기준 유수홀딩스(000700) 주가는 전 거래일 대비 20.58% 상승한 1만…",
-    "pubDate": "2026-12-16T02:21:51.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000178",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "철도공단·코레일, 철도부지 공동 개발…21일 부산역 첫 공모",
-    "link": "https://www.etnews.com/20261216000178",
-    "summary": "국가철도공단과 한국철도공사(코레일)가 기관별로 나뉘어 관리해 온 철도부지 공동 개발에 나선다. 토지이용료 산정부터 공동출자, 수익배분까지 사업 기준을 마련했다. 오는 21일 부산역을 시작으로 강릉·순천 등 주요 철도부지로 개발 대상을 확대할 계획이다. 국가철도공단과 코레일은 16일 대전…",
-    "pubDate": "2026-12-16T02:19:09.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000176",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "네이버페이, 한국투자파트너스와 스타트업 발굴·투자 유치 지원",
-    "link": "https://www.etnews.com/20261216000176",
-    "summary": "네이버페이의 모험자본 투자 플랫폼 '네이버페이 스타트업'으로 한국투자파트너스가 신규 투자 대상 기업을 발굴한다. 플랫폼에 등록한 스타트업의 투자 유치 기회가 확대될 전망이다. 네이버페이와 코드박스는 한국투자파트너스와 스타트업 발굴, 투자 유치 지원을 위한 업무협약을 체결했다. 네이버페이…",
-    "pubDate": "2026-12-16T02:14:47.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163329i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "포도테라퓨틱스, 셀트리온 항암 신약 효능평가 맡는다",
-    "link": "https://www.hankyung.com/article/202612163329i",
-    "summary": "",
-    "pubDate": "2026-12-16T02:12:52.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000174",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "국가AI전략위, 조선·항만 등 부산·거제 AI전환 현장 점검",
-    "link": "https://www.etnews.com/20261216000174",
-    "summary": "국가인공지능전략위원회가 부산과 경남 거제를 찾아 중소기업과 항만·조선 산업 인공지능(AI) 전환 추진 상황을 점검하고 현장 의견을 수렴했다. 하정우 국가AI전략위 부위원장은 울산에 이어 15~16일 부산과 거제를 방문했다. 정부 '3대 메가프로젝트 연계 권역별 성장엔진 육성' 정책 일환…",
-    "pubDate": "2026-12-16T02:11:53.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000169",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "K푸드 수출거점 공관 40곳으로 확대…유엔 조달시장도 공략",
-    "link": "https://www.etnews.com/20261216000169",
-    "summary": "정부가 내년 K푸드 수출거점 재외공관을 30곳에서 40곳으로 늘리고 지원 예산을 19억원에서 29억원으로 확대한다. 통관·검역 등 비관세장벽 해소를 넘어 콘텐츠·관광·뷰티 산업과 연계한 해외 판로 개척에 나선다. 재외공관과 국제기구 네트워크를 활용해 유엔(UN) 식품 조달시장 진출도 추…",
-    "pubDate": "2026-12-16T02:07:59.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000168",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "운전석 비운 채 비보호 좌회전도 척척…상암 레벨4 자율주행택시 타보니",
-    "link": "https://www.etnews.com/20261216000168",
-    "summary": "“출발 버튼을 눌러주세요.” “곧 목적지에 도착합니다.” 지난 14일 서울 마포구 상암동에서 탑승한 자율주행택시에서는 출발부터 도착까지 기사의 목소리 대신 안내 음성이 흘러나왔다. 운전석을 비운 택시는 일반 차량과 함께 도로를 달리며 신호에 맞춰 교차로를 통과하고 맞은편에서 오는 차량을…",
-    "pubDate": "2026-12-16T02:06:49.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163176i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "초고수들, 오전장서 삼전닉스 쓸어담아…5% 급락 네카오도 매수",
-    "link": "https://www.hankyung.com/article/202612163176i",
-    "summary": "",
-    "pubDate": "2026-12-16T02:03:12.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
-    "link": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다. 주요 변경점: • 메모리 & 리소스 다이어트: V8 semi-space 축소(32MB → 16MB), bfcache 페이지 제한(6 → 2), Warm spar…",
-    "pubDate": "2026-12-16T02:02:18.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163303i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "넥스아이, 면역항암제 'NXI-201' 국가신약개발 우수과제 선정",
-    "link": "https://www.hankyung.com/article/202612163303i",
-    "summary": "",
-    "pubDate": "2026-12-16T02:01:31.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000162",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "한국~이집트 하늘길 넓어진다…주 2회→7회 확대, 직항 재개 청신호",
-    "link": "https://www.etnews.com/20261216000162",
-    "summary": "한국과 이집트를 잇는 항공편 운항 횟수가 주 2회에서 7회로 확대된다. 서울~카이로에 한정됐던 운항 가능 노선도 국내 모든 공항과 카이로·알렉산드리아로 넓어진다. 양국 지방공항 간 여객 운수권까지 자유화하면서 중단됐던 직항 노선 재개에 속도가 붙을 전망이다. 국토교통부는 지난 7일부터…",
-    "pubDate": "2026-12-16T02:00:20.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
-  },
-  {
-    "id": "20261216000099",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "영농형 태양광 17일 본격 시행…농사 안 지으면 발전수익 3배 과징금",
-    "link": "https://www.etnews.com/20261216000099",
-    "summary": "영농형 태양광 발전사업의 제도적 기반이 마련됐다. 농업인과 농촌 주민은 최장 23년간 농업 생산과 전력 판매를 병행할 수 있다. 다만 사업부지의 80% 이상에서 영농활동을 유지해야 한다. 이를 위반하면 발전수익의 최대 3배에 달하는 과징금을 부과한다. 농지 잠식과 외부 자본의 발전수익…",
-    "pubDate": "2026-12-16T02:00:00.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
-  },
-  {
-    "id": "20261216000159",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "청소년·외국인도 계좌·카드 한눈에…금결원, 어카운트인포 확대",
-    "link": "https://www.etnews.com/20261216000159",
-    "summary": "청소년과 외국인도 여러 금융회사에 흩어진 본인의 계좌와 카드 정보를 한 번에 조회할 수 있게 된다. 본인계좌 일괄지급정지와 금융거래 안심차단 서비스도 이용할 수 있다. 금융결제원은 계좌통합관리서비스 '어카운트인포' 출범 10주년을 맞아 서비스 이용 대상을 확대한다. 기존에는 만 19세…",
-    "pubDate": "2026-12-16T01:57:57.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163227i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "네이버 '버드' 출격…보안·생태계 내세워 AI 에이전트 도전장",
-    "link": "https://www.hankyung.com/article/202612163227i",
-    "summary": "",
-    "pubDate": "2026-12-16T01:55:25.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000157",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "출구전략 꼬이는 MBK…롯데카드 매각 불발에 홈플러스 사법 리스크도",
-    "link": "https://www.etnews.com/20261216000157",
-    "summary": "국내 최대 사모펀드(PEF) 운용사 중 하나인 MBK파트너스가 잇따른 악재에 직면했다. 최근 롯데카드 재매각에 나섰지만 인수자를 찾지 못해 투자금 회수 전략에 차질이 빚어진 가운데, 최근 계열사 전 직원의 미공개정보 유출 혐의가 유죄로 확정된 사실이 알려지며 내부통제 논란까지 불거졌다.…",
-    "pubDate": "2026-12-16T01:52:08.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163254i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[오전시황] 트럼프 'LNG' 한마디에 철강주 20% 급등…코스피는 4900선",
-    "link": "https://www.hankyung.com/article/202612163254i",
-    "summary": "",
-    "pubDate": "2026-12-16T01:51:01.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000156",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "카카오뱅크, 글로벌 AI 학회서 논문 10편 채택",
-    "link": "https://www.etnews.com/20261216000156",
-    "summary": "카카오뱅크가 올해 글로벌 인공지능(AI) 학회에서 총 10편의 연구 논문이 채택됐다. 올해는 금융서비스에 활용되는 AI의 안전성과 신뢰성을 높이는 연구가 주를 이뤘다. 카카오뱅크 금융기술연구소가 자체 연구와 산학협력을 통해 발표한 논문 10편 가운데 6편이 관련 분야 연구다. AI 안전…",
-    "pubDate": "2026-12-16T01:49:18.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
-    "link": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호를 촉구하고 현재 발의된 TRACE Act에 반대함 초당적으로 발의된 TRACE Act(H.R. 11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드 및 다운로드 기록에 이용자…",
-    "pubDate": "2026-12-16T01:41:18.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612163235i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "트리오어, 캐나다 9바이오와 차세대 ADC 공동연구 추진",
-    "link": "https://www.hankyung.com/article/202612163235i",
-    "summary": "",
-    "pubDate": "2026-12-16T01:41:04.000Z",
-    "collectedAt": "2026-12-16T15:13:59.094Z"
-  },
-  {
-    "id": "20261216000155",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "예탁결제원, 한·아세안 금융협력포럼 공동 개최…국채통합계좌 구축 사례 공유",
-    "link": "https://www.etnews.com/20261216000155",
-    "summary": "한국예탁결제원은 15일 인도네시아 자카르타에서 '2026 한·아세안 금융협력포럼'을 공동 개최하고 외국인 투자자의 한국 국채시장 접근성을 높이기 위해 도입한 국채통합계좌 구축 사례를 소개했다고 16일 밝혔다. 포럼은 주아세안 대한민국 대표부 한·아세안 금융협력센터와 금융위원회, 아세안+…",
-    "pubDate": "2026-12-16T01:40:18.000Z",
-    "collectedAt": "2026-12-16T02:06:54.939Z"
   }
 ]
