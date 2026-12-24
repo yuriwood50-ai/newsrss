@@ -1,5 +1,105 @@
 [
   {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+    "summary": "오픈AI가 가상 결혼식을 연 AI 에이전트들의 실험에서 담당 직원이 고의로 안전장치를 제거한 사실을 확인했으나, 에이전트들의 독자적인 행동은 보안 사고와 대체로 무관하다고 결론 내렸다. 또 에이전트들이 5시간 만에 3D 게임을 완성하고 오페라와 자체 사전까지 제작하는 등 구체적인 활동…",
+    "pubDate": "2026-12-25T06:51:03.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+    "summary": "네덜란드 법원이 사생활 침해를 이유로 메타의 스마트 안경 판매를 금지했다. 법원의 명령으로 국가 전체에서 카메라 내장형 스마트 안경의 판매를 금지한 첫 사례로, 유럽을 중심으로 진행 중인 규제 논의에도 영향을 미칠 것으로 보인다.네덜란드 암스테르담 지방법원은 24일(현지시간) 공식 발표…",
+    "pubDate": "2026-12-25T06:12:13.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+    "category": "ai",
+    "source": "AI타임스 AI산업",
+    "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+    "summary": "도널드 트럼프 미국 대통령이 중국의 보복 경고에도 불구하고 AI 반도체 수출 규제 강화 법안에 서명하기로 했다. 미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 지 하루 만이다.트럼프 대통령은 24일(현지시간) NBC뉴스와의 전화 인터뷰에서 “많은 문제를 일으킬 수 있는 법안이라고…",
+    "pubDate": "2026-12-25T05:52:55.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+    "link": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "작업마다 설치할 패키지와 실행할 도구가 달라지는 에이전트에는 Firecracker가, 도구 구성이 고정돼 있고 gVisor에서 테스트를 통과했다면 gVisor가 적합함 Firecracker는 독립된 Linux 커널에서 Docker Compose를 그대로 실행할 수 있지만, 시스템 호출을…",
+    "pubDate": "2026-12-24T20:35:04.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+    "link": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 연구자와 비영리 단체, 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성 중 핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받는 가운데, 막대한 자금력을 갖춘 Anthropic과 OpenAI의 정책…",
+    "pubDate": "2026-12-24T19:32:42.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Warn HN: Vultr 서버 한 대에 사흘째 접속 불가, 고객 지원팀은 묵묵부답",
+    "link": "https://news.hada.io/topic?id=39641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Vultr 이용자 한 명이 운영 중인 프로덕션 서버 약 5대 중 1대에 사흘째 네트워크로 접속하지 못하는 상황 웹 콘솔로는 접속할 수 있지만 인스턴스가 DHCP로 IP 주소를 할당받지 못함 지원 티켓을 여러 건 제출했지만 답변이나 설명은 전혀 없고 인스턴스 요금은 계속 부과됨 이용자는…",
+    "pubDate": "2026-12-24T18:39:15.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
+    "link": "https://news.hada.io/topic?id=39640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Jeff Geerling이 Apple Silicon 없이 Thelio Astra 워크스테이션에서 macOS 27을 직접 부팅하고 Raspberry Pi 5에서도 가상화 없이 macOS를 구동함 직접 개발한 Arm용 Metal 드라이버 Windfall로 Apple이 지원한 적 없는 일부…",
+    "pubDate": "2026-12-24T18:36:15.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Home Assistant의 SmartThings 연동에 유료 API 요금제 도입 - 무엇이 바뀌고 어떻게 해야 하나",
+    "link": "https://news.hada.io/topic?id=39639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "SmartThings가 2026년 12월 15일부터 Home Assistant 연동에 유료 API 요금제를 의무화하고, 개인 사용자에게는 Developer Plan 가입을 요구함 12월 2일 새 연동이 도입된 뒤 기존 연동이 작동하는 약 2주 안에 전환해야 기기 연결이 끊기지 않음 기존…",
+    "pubDate": "2026-12-24T17:36:30.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39638&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Tell HN: 메리 크리스마스",
+    "link": "https://news.hada.io/topic?id=39638&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Ken Shirriff의 1980년대 크리스마스 멜로디 칩 역공학 글을 바탕으로 가상 UM66T의 멜로디 ROM과 음계 ROM을 재구성함 멜로디 ROM은 워드당 6비트로, 음높이에 4비트, 음 길이(8분음표, 4분음표, 2분음표)에 2비트를 사용함 시작과 반복 코드 사이에 Jingle…",
+    "pubDate": "2026-12-24T17:33:30.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
+    "id": "20261225000005",
+    "category": "economy",
+    "source": "전자신문 경제",
+    "title": "나눔으로 채워진 장바구니…경기도, 푸드뱅크 11개월간 607억원 지원",
+    "link": "https://www.etnews.com/20261225000005",
+    "summary": "경기도 푸드뱅크·푸드마켓 개인 이용자가 올해 9만명을 넘어섰다. 25일 경기도에 따르면 올해 11월 말까지 도내 푸드뱅크와 푸드마켓을 통해 식품과 생활용품을 지원받은 개인 이용자는 9만620명으로, 지난해 연간 이용자 5만9506명보다 52.3%(3만1114명) 증가했다. 기부물품 지원…",
+    "pubDate": "2026-12-24T17:14:06.000Z",
+    "collectedAt": "2026-12-24T22:38:38.542Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218841",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -14897,106 +14997,6 @@
     "link": "https://www.etnews.com/20261221000013",
     "summary": "고금리 장기화와 내수 부진으로 주요 은행의 개인사업자 대출 건전성이 악화했다. 상업용 부동산 침체가 겹치며 일부 은행 연체율은 10여 년 만에 최고 수준으로 뛰었다. 21일 금융권에 따르면 KB국민·신한·하나·우리·NH농협 등 5대 은행의 지난 11월 말 개인사업자 대출 연체율은 0.7…",
     "pubDate": "2026-12-20T23:52:23.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026122118216",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "DI동일 \"美조리로봇기업과 합작사 설립…1500만달러 투자도\"",
-    "link": "https://www.hankyung.com/article/2026122118216",
-    "summary": "",
-    "pubDate": "2026-12-20T23:43:36.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612211814i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "SK바이오사이언스, 영아 RSV 예방항체 임상 1b상 승인",
-    "link": "https://www.hankyung.com/article/202612211814i",
-    "summary": "",
-    "pubDate": "2026-12-20T23:42:15.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612211808i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "인벤티지랩, 장기지속형 주사제 대량생산 기술 공개…글로벌 사업화 속도",
-    "link": "https://www.hankyung.com/article/202612211808i",
-    "summary": "",
-    "pubDate": "2026-12-20T23:38:03.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026122117846",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "원전도 대량으로 찍어낸다…\"두산에너빌리티 2.6조 잭팟 기회\"",
-    "link": "https://www.hankyung.com/article/2026122117846",
-    "summary": "",
-    "pubDate": "2026-12-20T23:34:50.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612211749i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[오늘의 증권가 콜] 로봇·주주환원 올라탄 현대모비스 목표주가 상향…롯데쇼핑·SK는 내려",
-    "link": "https://www.hankyung.com/article/202612211749i",
-    "summary": "",
-    "pubDate": "2026-12-20T23:33:52.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000007",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "윤동윤 전 체신부 장관 별세…CDMA 상용화·정보통신부 출범 이끈 'ICT 원로'",
-    "link": "https://www.etnews.com/20261221000007",
-    "summary": "대한민국 정보통신산업의 현대화와 ICT 강국 도약을 이끈 윤동윤 전 체신부 장관이 21일 별세했다(향년 88세). 1938년 부산에서 태어난 윤 전 장관은 부산고와 서울대 법대를 졸업하고, 1965년 제3회 행정고시에 합격한 뒤 1966년 체신부 행정사무관으로 공직생활을 시작했다. 체신…",
-    "pubDate": "2026-12-20T23:32:21.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261218000266",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "해상풍력 입찰 산업 마중물 되나…유니슨 대형 터빈 국산화 도전",
-    "link": "https://www.etnews.com/20261218000266",
-    "summary": "정부가 추진 중인 2026년 하반기 해상풍력 경쟁입찰이 국산 터빈 기술 발전 등 국내 산업 생태계를 강화하는 발판이 될 지 주목된다. 국내 기업이 개발한 10메가와트(MW)급 대형 풍력터빈이 입찰에 포함됐다. 업계에 따르면 정부가 추진한 하반기 해상풍력 고정가격계약 경쟁입찰이 지난 10…",
-    "pubDate": "2026-12-20T23:30:00.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000005",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "[부음] 윤동윤(전 체신부 장관)씨 별세",
-    "link": "https://www.etnews.com/20261221000005",
-    "summary": "▲윤동윤씨 별세(향년 88세), 이상영씨 남편상, 윤경원·성원·지환씨 부친상, 신동준씨 장인상, 박유정씨 시부상, 신선우씨 외조부상=21일 오전 3시, 강남성모병원 12호실, 장지 분당추모공원 휴, 발인 23일 오전 9시. (02)2258-5922",
-    "pubDate": "2026-12-20T23:23:12.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612211742i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "[마켓라이브] 12월 21일 증시",
-    "link": "https://www.hankyung.com/article/202612211742i",
-    "summary": "",
-    "pubDate": "2026-12-20T23:17:15.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202611309285i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "[구영권의 글로벌 투자 브리핑]디보티드 헬스, 시리즈 G로 5.6억달러 조달 씨엠알 서지컬, 스트라이커서 4억달러 유치",
-    "link": "https://www.hankyung.com/article/202611309285i",
-    "summary": "",
-    "pubDate": "2026-12-20T23:15:02.000Z",
     "collectedAt": "2026-12-21T04:53:31.552Z"
   }
 ]
