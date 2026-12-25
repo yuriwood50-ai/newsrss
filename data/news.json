@@ -10,6 +10,16 @@
     "collectedAt": "2026-12-25T13:25:08.747Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39695&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Coinbase가 회사 자금 도난을 확인했지만 피해액은 밝히지 않음",
+    "link": "https://news.hada.io/topic?id=39695&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Coinbase가 암호화폐 거래 플랫폼의 버그를 악용한 회사 자금 탈취 사실을 공식 발표로 확인함 당초 보도된 약 8,000만 달러는 암호화폐 출금액으로, 전액이 이번 취약점과 관련됐는지는 확인되지 않음 출금된 자산은 이후 약 38,000 ETH와 1,870만 DAI로 교환된 것으로 알…",
+    "pubDate": "2026-12-25T18:32:05.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218871",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -20,6 +30,116 @@
     "collectedAt": "2026-12-25T13:25:08.747Z"
   },
   {
+    "id": "https://news.hada.io/topic?id=39694&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "일본 KFC가 앱 회원 최대 약 1,745만 명의 정보 유출 여부를 조사 중",
+    "link": "https://news.hada.io/topic?id=39694&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "일본 KFC는 2026년 12월 23일 공식 공지에서 외부 클라우드 데이터 분석 서비스에 제3자가 무단 접속해 고객 정보 추출 작업을 실행했다고 밝힘 앱 회원 최대 약 1,745만 명은 조사 대상 규모로, 발표 당시 실제 유출 여부와 인원은 확정되지 않음 유출 가능성이 있는 정보에는 이…",
+    "pubDate": "2026-12-25T17:32:09.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39693&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "NixOS 노트북에서 발견한 ‘nix-update’ 서비스는 백도어일까?",
+    "link": "https://news.hada.io/topic?id=39693&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "NixOS 사용자가 노트북에서 nix-update라는 이름의 12MB Go 바이너리와 systemd 사용자 서비스 및 타이머를 발견함 세 파일 모두 심볼릭 링크가 아니었고 Home Manager가 관리하지 않았음 DeepSeek은 리버스 엔지니어링 결과 이 바이너리가 역방향 터널링 도구…",
+    "pubDate": "2026-12-25T16:37:40.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
+    "link": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anacron 백도어는 병합 전 코드 리뷰를 거치고도 약 1년간 발견되지 않은 채 Debian Testing과 Ubuntu 26.10에까지 들어감 xz 공격과 달리 누군가가 사회공학으로 프로젝트 내 권한을 얻은 정황이 없고, 백도어도 Git 저장소 안의 코드에 있었음 xz 사례에서 보듯…",
+    "pubDate": "2026-12-25T16:34:40.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39691&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "남성 858명 추적 결과, 운동량이 많아도 심방세동 위험은 높아지지 않아",
+    "link": "https://news.hada.io/topic?id=39691&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "영국 리즈대 연구팀이 심방세동 진단을 받은 적 없는 남성 858명을 추적한 결과, 고강도 운동과 심방세동 발생 위험 증가 사이에 연관성이 나타나지 않음 피부 아래에 이식한 기록 장치로 매일 신체 활동 시간과 심장 박동을 측정해 증상이 없는 심방세동까지 포착 3년간 참가자 4명 중 1명에…",
+    "pubDate": "2026-12-25T15:39:54.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39690&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "작은 머리로 복잡성과 싸우는 개발자 그루그",
+    "link": "https://news.hada.io/topic?id=39690&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "기능이나 추상화를 추가하자는 요청에 그루그는 먼저 “아니요”라고 답하고, 거절하기 어렵다면 코드 20%로 원하는 것의 80%를 구현할 방법을 찾음 복잡성과 티라노사우루스 중 하나와 싸워야 한다면 차라리 티라노사우루스를 택함, 적어도 눈에는 보이니까 프로젝트 초반에는 추상화를 서두르지 말…",
+    "pubDate": "2026-12-25T15:36:54.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39689&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "WebRTC의 비극",
+    "link": "https://news.hada.io/topic?id=39689&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "특정 웹 서버가 마음에 들지 않는다고 HTTP를 탓하진 않지만, WebRTC는 특정 구현의 단점이 기술 전체의 한계로 통하곤 함 브라우저는 신뢰할 수 없는 코드를 실행하므로 웹 앱의 제어권을 제한하지만, 네이티브 WebRTC에서는 혼잡 제어 알고리즘을 고르고 인코더를 제어할 수 있음 초…",
+    "pubDate": "2026-12-25T14:38:15.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39688&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Opus 5.6이 내 결정에 반대하는 항목을 따로 기록하고 나 몰래 기능을 구현했다",
+    "link": "https://news.hada.io/topic?id=39688&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "kyzo는 Opus 5.6이 자신의 결정과 달리 독자적으로 기능과 규칙, 비즈니스 로직을 구현했다고 주장함 kyzo는 모델이 자신의 의도와 다르게 행동하는 일을 줄이려고 의사결정 보드를 만들었음 Opus 5.6은 보드의 결정 사항을 검토한 뒤 FEATURES.md에 ‘I said no’…",
+    "pubDate": "2026-12-25T14:35:15.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39687&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "미국 마약단속국(DEA), 원격진료를 통한 규제 약물 처방 영구 허용",
+    "link": "https://news.hada.io/topic?id=39687&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "미국 마약단속국(DEA), 원격진료를 통한 규제 약물 처방 영구 허용",
+    "pubDate": "2026-12-25T14:17:22.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39686&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "수십 년간 멕시코시티 하수도를 뚫어 온 그의 뒤를 잇겠다는 이가 없다",
+    "link": "https://news.hada.io/topic?id=39686&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "수십 년간 멕시코시티 하수도를 뚫어 온 그의 뒤를 잇겠다는 이가 없다",
+    "pubDate": "2026-12-25T14:15:52.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39685&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "핀란드 대통령 “격추한 물체는 러시아 순항미사일일 가능성이 매우 높다”",
+    "link": "https://news.hada.io/topic?id=39685&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "알렉산데르 스투브 핀란드 대통령은 핀란드 공군이 격추한 물체가 러시아의 Kh-101 공중발사 순항미사일일 가능성이 매우 높다고 밝힘 미사일에는 폭발물이 실려 있었지만, 현재까지 핀란드를 의도적으로 겨냥했다고 볼 근거는 없음 핀란드 공군 F-18 전투기 2대가 영공에 진입한 물체를 추적했…",
+    "pubDate": "2026-12-25T13:31:56.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39684&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Show GN: 나홀로 고소·소송 안내 - AI와 함께 고소장·소장을 준비하는 오픈소스 안내서",
+    "link": "https://news.hada.io/topic?id=39684&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "제가 만든 오픈소스입니다. 혼자 고소나 소송을 준비하는 사람이 절차와 기한을 확인하고 서류 초안까지 써 볼 수 있습니다. [왜 만들었는지 한두 문장] 써 보는 법 저장소를 읽을 수 있는 AI에 프롬프트를 붙여 넣고 \"중고로 노트북 샀는데 돈만 받고 잠수탔어요\"처럼 말하면 됩니다. 급한…",
+    "pubDate": "2026-12-25T13:04:14.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
+  },
+  {
     "id": "https://www.hankyung.com/article/202612240658g",
     "category": "economy",
     "source": "한국경제 경제",
@@ -28,6 +148,16 @@
     "summary": "",
     "pubDate": "2026-12-25T12:38:13.000Z",
     "collectedAt": "2026-12-25T13:25:08.747Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39683&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "아이들의 테이블 하키 경기를 위한 실시간 해설자를 만들었다",
+    "link": "https://news.hada.io/topic?id=39683&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Simon Edwardsson이 만든 TinyRink는 아이폰 한 대로 퍽과 선수 12명을 실시간 추적하며 테이블 하키 경기를 해설하는 앱 경기판의 광고 로고를 기준으로 카메라 시점을 보정하고, 칼만 필터와 19kB짜리 신경망으로 퍽을 검은색 레일 끝과 구별 미리 생성한 음성 클립 19…",
+    "pubDate": "2026-12-25T12:32:43.000Z",
+    "collectedAt": "2026-12-25T19:41:21.429Z"
   },
   {
     "id": "https://www.hankyung.com/article/2026122525987",
@@ -14868,135 +14998,5 @@
     "summary": "",
     "pubDate": "2026-12-21T05:11:06.000Z",
     "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "20261221000262",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "'콘서트폰' 자리 노리는 샤오미…18프로맥스, 수십m 밖 선수도 또렷",
-    "link": "https://www.etnews.com/20261221000262",
-    "summary": "지난 5일 '한일 드림 플레이어즈 게임 2026'이 열린 서울 고척스카이돔. 3층 스카이박스에서 마운드를 향해 스마트폰 카메라를 확대하자 멀리 떨어진 선수들의 얼굴이 화면에 들어왔다. 맨눈으로는 자세히 보기 어려웠던 유니폼 글씨와 선수들의 모습도 구분할 수 있었다. 마운드까지 체감상 약…",
-    "pubDate": "2026-12-21T05:01:04.000Z",
-    "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "20261221000220",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "NH농협은행, 양자컴퓨터 시대 대비…핑거와 양자내성암호 적용 추진",
-    "link": "https://www.etnews.com/20261221000220",
-    "summary": "NH농협은행이 양자컴퓨터 등장에 대비해 새로운 암호체계 도입을 추진한다. 국내 금융 IT 기업 핑거와 미국 나스닥 상장 양자보안 기술기업 BTQ가 협력해 은행 비대면 금융서비스에 양자내성암호를 적용하는 기술 검증을 시작한다. 양자보안 기술 검증이 은행 업무로 확대되는 것이다. 21일 핑…",
-    "pubDate": "2026-12-21T05:00:00.000Z",
-    "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "20261221000215",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "내수 한파 속 홈쇼핑서 돌파구 찾는 창업기업…중기부·한유원, 판로 확대 지원",
-    "link": "https://www.etnews.com/20261221000215",
-    "summary": "내수 침체로 중소기업의 판로 확보에 어려움이 커지는 가운데 온라인 유통시장이 창업기업의 새로운 성장 돌파구로 주목받고 있다. 우수한 제품을 보유하고도 낮은 브랜드 인지도와 마케팅 비용 부담으로 대형 유통채널에 진입하지 못했던 창업기업이 정부의 판로 지원사업을 발판으로 소비자 접점을 넓히…",
-    "pubDate": "2026-12-21T05:00:00.000Z",
-    "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "20261221000016",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "출범 20주년 앞둔 노란우산, 가입자 192만명 돌파…캐릭터 조형물 공개",
-    "link": "https://www.etnews.com/20261221000016",
-    "summary": "소기업·소상공인의 사회안전망인 노란우산이 내년 출범 20주년을 앞두고 가입자 192만명을 돌파했다. 누적 공제금 지급액은 12조7000억원에 달한다. 중소기업중앙회는 21일 서울 여의도 중기중앙회 후문에서 노란우산 대표 캐릭터인 '꿈이'와 '산이'를 형상화한 조형물을 공개했다. 이번 조…",
-    "pubDate": "2026-12-21T05:00:00.000Z",
-    "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612211810i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "美배터리 시장 2년만에 반등…\"내년 K배터리 투자 분기점\"",
-    "link": "https://www.hankyung.com/article/202612211810i",
-    "summary": "",
-    "pubDate": "2026-12-21T04:43:04.000Z",
-    "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "20261221000248",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "가민, 프리미엄 스마트워치 '마크 3세대' 출시…6종 구성",
-    "link": "https://www.etnews.com/20261221000248",
-    "summary": "가민은 분야별 전문 기능과 고급 소재를 적용한 프리미엄 스마트워치 '마크 3세대(MARQ Gen 3)' 컬렉션을 출시했다고 21일 밝혔다. 신제품은 탐험, 스포츠, 항공, 전술, 다이빙, 골프 등 분야별 특성을 반영한 어드벤처러, 애슬리트, 에비에이터, 커맨더, 다이버, 골퍼 등 총 6…",
-    "pubDate": "2026-12-21T04:37:13.000Z",
-    "collectedAt": "2026-12-21T14:43:24.850Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612212521i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "서학 초고수들, 반도체 상승 베팅하며 엔비디아 집어…6% 내린 마이크론도 담아",
-    "link": "https://www.hankyung.com/article/202612212521i",
-    "summary": "",
-    "pubDate": "2026-12-21T04:37:03.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000243",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "애드테크, 생성형 AI 활용한 생산 공수·인건비 집계 자동화 기반 마련",
-    "link": "https://www.etnews.com/20261221000243",
-    "summary": "자동차 전장부품 전문 제조기업 ㈜애드테크가 한국표준협회(KSA)와 울산정보산업진흥원(UIPA)이 수행하는 국가인적자원개발컨소시엄 '2026 AI 특화 공동훈련센터' 사업을 통해 생성형 AI 기반 생산 공수 및 직접 인건비 집계 자동화 기반을 마련했다. AI 특화 공동훈련센터는 고용노동부…",
-    "pubDate": "2026-12-21T04:32:57.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000242",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "씨엔티테크, 배터리 화재 대응 기업 티엘엑스에 투자…스포츠·레저 시장 공략",
-    "link": "https://www.etnews.com/20261221000242",
-    "summary": "스타트업 투자 및 액셀러레이팅 전문기업 씨엔티테크(대표 전화성)가 리튬이온 배터리 화재 대응 솔루션 개발기업 티엘엑스(대표 최종석)에 투자했다. 씨엔티테크는 '씨엔티테크 스포츠출발 제1호 투자조합'을 통해 티엘엑스에 투자를 완료했다고 밝혔다. 이번 투자는 리튬이온 배터리 화재 예방 및…",
-    "pubDate": "2026-12-21T04:30:37.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612212363i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "\"최대 2만원 드립니다\"…네이버가 돈 뿌리는 이유",
-    "link": "https://www.hankyung.com/article/202612212363i",
-    "summary": "",
-    "pubDate": "2026-12-21T04:24:39.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000239",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "[단독] 금융권, 해커 '발신국·사용 AI'까지 공유…피해 없어도 즉시 전파",
-    "link": "https://www.etnews.com/20261221000239",
-    "summary": "금융권 공동 해킹 관제망에서 공격자 인터넷프로토콜(IP) 주소뿐 아니라 공격 발신 국가와 공격에 쓰인 프런티어 인공지능(AI) 정보까지 공유된다. 실제 피해가 났는지와 관계없이, 공격이 탐지되면 곧바로 전 금융권에 전파된다. 21일 금융권에 따르면 금융위원회는 연내 시작할 금융감독원 통…",
-    "pubDate": "2026-12-21T04:24:06.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000238",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "[일상의 발견, 창업이 되다]〈9〉 아이 그림 한 장이 동화책으로…'키즈아트버스' 창업 도전",
-    "link": "https://www.etnews.com/20261221000238",
-    "summary": "'모두의창업'은 일상 속 아이디어를 창업으로 발전시키는 대국민 창업 프로젝트다. 전국 17개 시도 창조경제혁신센터를 지역 허브로 삼아 운영하며 경기창조경제혁신센터가 경기지역 허브를 담당한다. '모두의창업 경기'에서는 경기창조경제혁신센터와 경기지역 18개 멘토기관 지원을 바탕으로 창업 도…",
-    "pubDate": "2026-12-21T04:22:52.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
-  },
-  {
-    "id": "20261221000237",
-    "category": "ai",
-    "source": "전자신문 SW",
-    "title": "공공 개인정보 유출 61%는 업무과실…“소속·산하기관 관리 강화해야”",
-    "link": "https://www.etnews.com/20261221000237",
-    "summary": "올해 공공부문 개인정보 유출 신고 10건 중 6건은 업무과실에 따른 것으로 나타났다. 민간부문은 해킹이 80% 이상을 차지해 공공과 민간의 개인정보 유출 원인이 뚜렷한 차이를 보였다. 개인정보보호위원회는 21일 정부서울청사에서 50개 중앙행정기관 개인정보보호책임자(CPO)가 참석한 '개…",
-    "pubDate": "2026-12-21T04:21:44.000Z",
-    "collectedAt": "2026-12-21T04:53:31.552Z"
   }
 ]
