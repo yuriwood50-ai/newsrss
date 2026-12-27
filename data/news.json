@@ -1,5 +1,125 @@
 [
   {
+    "id": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+    "link": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "ytimesy의 파일 편집 실험에서 GPT와 Claude는 Bash만으로 120회 모두 통과했고, read, write, edit를 추가로 제공해도 결과는 같았음 Bash만 쓴 쪽이 10개 과제 모두에서 입력 토큰을 덜 썼고, 절감 폭은 20~38% 네 가지 도구를 모두 제공한 120회…",
+    "pubDate": "2026-12-27T21:53:30.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39818&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인",
+    "link": "https://news.hada.io/topic?id=39818&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "토요타가 전기차용 전고체 배터리 개발 단계를 넘어 생산 라인 준비에 착수하고 2027~2028년 출시 목표를 재확인함 초기 생산량은 제한적이며 본격적인 양산은 2030년 무렵으로 예상함 토요타는 자체 개발한 소재와 배터리 설계로 충전과 방전을 반복할 때 내부에 생기는 균열을 줄일 방법을…",
+    "pubDate": "2026-12-27T21:50:30.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+    "link": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "제네바대 연구팀이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별함 같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석함 연구팀이 비교 기준으로 제시한 대장내시경의 암 검출률은 94…",
+    "pubDate": "2026-12-27T21:47:30.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39816&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "Dolphin 에뮬레이터 2612 - JIT 재컴파일로 인한 게임 끊김 감소",
+    "link": "https://news.hada.io/topic?id=39816&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "게임큐브와 Wii 에뮬레이터 Dolphin 2612는 PowerPC 명령어를 더 빠르게 번역해 JIT 재컴파일로 인한 게임 끊김을 줄임 NBA Live 2005와 06에서는 데이터 캐시를 갱신할 때 번역한 코드까지 지우던 우회 처리를 제거하자 메뉴에서 JIT 끊김이 완전히 사라짐 Qua…",
+    "pubDate": "2026-12-27T21:44:30.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
+    "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "인텔이 출시를 앞둔 GPU D270에서 vLLM과 SGLang으로 최신 AI 모델을 구동하고 초기 추론 성능을 공개함 Xe3P 아키텍처 기반으로 최대 480GB의 LPDDR5X 메모리를 지원하며, 전력 한도는 350W로 설계됨 인텔 자체 시험에서 Qwen4-35B-A3B를 실행한 D27…",
+    "pubDate": "2026-12-27T21:41:30.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39813&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "초미세 칩 배선에서 구리보다 전도성이 높은 NbP",
+    "link": "https://news.hada.io/topic?id=39813&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "스탠퍼드대 연구팀이 초미세 배선에서 인화 나이오븀(NbP)의 전도성과 에너지 효율이 구리보다 높음을 확인함 구리 배선은 가늘어질수록 표면이 전자의 흐름을 방해해 전도 효율이 떨어짐 반면 NbP 나노리본은 폭이 좁아질수록 전기 비저항이 낮아짐 실험에 사용한 가장 작은 나노리본은 폭 5~6…",
+    "pubDate": "2026-12-27T20:47:07.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "미 하원에 일부 AI 모델 다운로드 시 신원 확인을 요구하는 법안 발의",
+    "link": "https://news.hada.io/topic?id=39812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "미국 민주당과 공화당 하원의원들이 Hugging Face, GitHub 등 플랫폼에 일부 AI 모델을 올리거나 내려받기 전 사용자 등록을 의무화하는 TRACE Act를 공동 발의함 해외 우려 기관이 개발하거나 제공한 AI 모델이 일정 요건을 충족하면 미세 조정, 증류, 양자화 등을 거친…",
+    "pubDate": "2026-12-27T20:44:06.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "구글, Gemini의 암호 해독 제한…일부 수학 연구도 포함",
+    "link": "https://news.hada.io/topic?id=39811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "구글 딥마인드가 최신 Gemini 모델인 Carbon과 Neon에 암호 해독을 제한하는 안전장치를 적용하기 시작함 널리 사용되는 암호 체계를 직접 해독하는 작업뿐 아니라 암호의 안전성에 영향을 줄 수 있는 일부 수학 및 계산 복잡도 연구도 제한 대상 구글은 AI와 양자컴퓨터의 발전으로…",
+    "pubDate": "2026-12-27T20:41:06.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39810&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "제40회 카오스 커뮤니케이션 콩그레스 - Model Citizens",
+    "link": "https://news.hada.io/topic?id=39810&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "40C3 공식 안내 페이지에서 공식 무대 프로그램과 커뮤니티 행사를 아우르는 전체 일정을 제공함 참가자가 직접 모임을 열거나 5분짜리 라이트닝 토크에 참여할 수 있음 발표 영상은 media.ccc.de 아카이브에서 시청할 수 있음 자원봉사자로 등록하거나 Hub에서 커뮤니티 모임과 프로젝…",
+    "pubDate": "2026-12-27T20:38:06.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39808&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "개인정보 유출 타임라인 &#039;오늘도 털렸어?&#039; 10일 운영 삽질기 (도메인 이전, 네이버 색인, 무인 수집)",
+    "link": "https://news.hada.io/topic?id=39808&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "지난주에 국내 개인정보 유출 타임라인 사이트(https://leakedtoday.com)를 공개하고 열흘 정도 직접 운영해 봤습니다. 처음 만들 때보다 막상 사람들이 들어오고 나서 부딪힌 문제들이 훨씬 많았는데, 다른 1인 프로젝트 운영하실 때도 꽤 비슷하게 겪으실 것 같아 정리해 봤습…",
+    "pubDate": "2026-12-27T19:38:44.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "IEEE가 전화 발명 150주년을 맞아 온라인 전시를 열었다",
+    "link": "https://news.hada.io/topic?id=39807&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "IEEE가 알렉산더 그레이엄 벨의 전화 특허 150주년을 맞아 첫 전화 통화와 전화 이외의 연구를 다룬 온라인 전시 두 편을 공개함 전화기의 출발점은 서로 다른 주파수의 소리로 여러 메시지를 동시에 보내려던 전신기였음 기존 전신기는 전류를 켰다 끄며 문자를 보냈지만, 벨은 목소리에 따라…",
+    "pubDate": "2026-12-27T19:38:15.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "JSON Huang - GPU에서 JSON을 병렬로 파싱하는 알고리즘",
+    "link": "https://news.hada.io/topic?id=39806&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "GPU에서 유한 상태 머신을 병렬화하면 JSON을 한 바이트씩 순서대로 읽지 않고도 문자열 안의 쉼표와 값을 구분하는 쉼표를 구별할 수 있음 각 스레드는 앞선 바이트의 처리 결과를 기다리지 않고, 문자열 밖, 문자열 안, 이스케이프 상태에서 자기 바이트를 읽었을 때의 결과를 각각 미리…",
+    "pubDate": "2026-12-27T19:35:15.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
     "id": "https://www.aitimes.com/news/articleView.html?idxno=218904",
     "category": "ai",
     "source": "AI타임스 AI산업",
@@ -18,6 +138,26 @@
     "summary": "유럽연합(EU)의 지원을 받아 개발 중인 독자 AI 모델 '유로파(EUROPA)'가 수개월 내 초기 버전을 선보일 예정이다. 유럽은 제조업 등 기존 강점 분야의 AI 도입에 집중해 왔지만, 산업 경쟁력과 기술 주권을 확보하려면 기반이 되는 최첨단 AI 모델 경쟁도 포기해서는 안 된다는…",
     "pubDate": "2026-12-27T18:46:39.000Z",
     "collectedAt": "2026-12-27T12:55:30.473Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39805&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "사다리를 걷어차고 미래를 가로막는 AI 기업들",
+    "link": "https://news.hada.io/topic?id=39805&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "과거에는 복사 방지 기술이 무엇을 복사할 수 있는지, 앱스토어가 무엇을 실행할 수 있는지 통제했다면, 이제 LLM은 무엇을 배우고 만들 수 있는지까지 통제할 수 있음 Anthropic과 OpenAI가 안전을 이유로 경쟁 모델 개발에 자사 AI의 사용을 제한하는 건 Intel이 사용자의…",
+    "pubDate": "2026-12-27T18:36:56.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "category": "it",
+    "source": "긱뉴스",
+    "title": "tinyapps.org - 작고 잘 만든 Windows용 소프트웨어 모음",
+    "link": "https://news.hada.io/topic?id=39804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "tinyapps.org는 용량이 작고 잘 만든 소프트웨어를 모아 온 오래된 카탈로그임 주로 Windows용 프로그램을 다루며 카테고리별로 분류함 현재는 기술 블로그와 문서 보관소를 중심으로 운영함 사이트 검색으로 필요한 자료를 찾을 수 있음 처음 방문하는 사람에게는 FAQ를 먼저 읽도록…",
+    "pubDate": "2026-12-27T18:33:56.000Z",
+    "collectedAt": "2026-12-27T23:38:37.456Z"
   },
   {
     "id": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -14857,146 +14997,6 @@
     "link": "https://www.hankyung.com/article/202612224702i",
     "summary": "",
     "pubDate": "2026-12-22T01:30:38.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000132",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "세무법인 엑스퍼트, '절세트렌드 2027' 7대 키워드 발표… “절세를 넘어 세금 경영의 시대로”",
-    "link": "https://www.etnews.com/20261222000132",
-    "summary": "2027년 절세 시장에 새로운 변화가 예상된다. 인공지능(AI) 기술의 발전과 과세당국의 디지털 전환, 지역균형발전을 위한 세제 개편, 경영환경의 불확실성이 맞물리면서 절세의 패러다임이 단순한 세부담 절감에서 기업의 생존과 성장을 위한 '세금 경영(Tax Management)'으로 전환…",
-    "pubDate": "2026-12-22T01:30:07.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "category": "it",
-    "source": "긱뉴스",
-    "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
-    "link": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터를 꼽음 북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규 건설에 대한 반발은 기존 사업자에게 유리하게 작용 AI 쇼핑 에이전트는 식료품과 여행처럼…",
-    "pubDate": "2026-12-22T01:30:02.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000117",
-    "category": "it",
-    "source": "전자신문 IT/통신",
-    "title": "KT-피클, 차세대 AX사업 맞손…AI 인프라 효율 높인",
-    "link": "https://www.etnews.com/20261222000117",
-    "summary": "KT가 '피클'과 손잡고 AI 인프라와 통신 역량을 활용한 인공지능전환(AX) 사업 협력에 나선다. KT의 AI 비용 최적화 플랫폼과 피클의 AI 서비스를 연계, 인프라 효율을 높이는 방안이 우선 추진될 것으로 예상된다. KT는 22일 서울 종로구 KT 광화문 West사옥에서 개인 AI…",
-    "pubDate": "2026-12-22T01:30:00.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612224723i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "지씨셀, 검체검사 제도 개편 앞두고 바이오물류 사업 확대",
-    "link": "https://www.hankyung.com/article/202612224723i",
-    "summary": "",
-    "pubDate": "2026-12-22T01:19:13.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026122245926",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "한 달여 만에 29만→45만원…70% 폭락에 던진 개미들 '통곡' [종목+]",
-    "link": "https://www.hankyung.com/article/2026122245926",
-    "summary": "",
-    "pubDate": "2026-12-22T01:17:36.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000108",
-    "category": "ai",
-    "source": "전자신문 AI",
-    "title": "AI 안전 주간…레드티밍 챌린지·딥페이크 탐지 등 기술 전시",
-    "link": "https://www.etnews.com/20261222000108",
-    "summary": "일상생활과 산업에서 안전한 인공지능(AI) 활용을 위해 '2026 인공지능 안전 주간'이 올해 처음 마련됐다. 과학기술정보통신부는 22~23일 이틀간 그랜드 인터컨티넨탈 서울 파르나스 오키드홀에서 '2026 인공지능 안전 주간' 개최한다. AI 기술이 우리 일상 전반에 빠르게 확산되는…",
-    "pubDate": "2026-12-22T01:06:31.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612176468i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "내년 신흥국 증시, 다시 전고점 찍을까…JP모건이 찍은 '이 국가들'",
-    "link": "https://www.hankyung.com/article/202612176468i",
-    "summary": "",
-    "pubDate": "2026-12-22T01:00:05.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612213219i",
-    "category": "it",
-    "source": "한국경제 IT",
-    "title": "“셀트리온, 키트루다 특허 만료에 기회…자체 생산·판매망 강점”",
-    "link": "https://www.hankyung.com/article/202612213219i",
-    "summary": "",
-    "pubDate": "2026-12-22T01:00:02.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000092",
-    "category": "ai",
-    "source": "전자신문 SW",
-    "title": "숭실대 동문 법조인 단체'숭실법조회'공식 출범",
-    "link": "https://www.etnews.com/20261222000092",
-    "summary": "숭실대학교(총장 이윤재)는 동문 법조인 모임이 창립 10주년을 맞아 공식 단체인 '숭실법조회'로 새롭게 출범했다고 밝혔다. 숭실법조회는 동문 법조인 간 교류와 협력을 강화하고, 숭실대 법과대학과 연계해 후배 법조 인재 양성을 적극 지원할 계획이다. 숭실대 법과대학 후원으로 열린 출범식은…",
-    "pubDate": "2026-12-22T00:58:12.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000088",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "농협, 준법경영 외부 검증 받는다……준법감시위 출범",
-    "link": "https://www.etnews.com/20261222000088",
-    "summary": "농협이 최고경영진의 준법경영을 감시하는 외부 독립기구를 출범시켰다. 내부 임원을 배제하고 외부 전문가로만 위원회를 구성해 이사회에 직접 제도 개선을 권고할 수 있도록 했다. 농협은 22일 범농협 준법감시위원회를 공식 출범하고 안철상 전 대법관을 초대 위원장으로 선임했다고 밝혔다. 위원회…",
-    "pubDate": "2026-12-22T00:56:27.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/202612224560i",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "美 의회 통과한 'AI칩 수출통제 강화법', 삼전닉스에 미치는 영향은?",
-    "link": "https://www.hankyung.com/article/202612224560i",
-    "summary": "",
-    "pubDate": "2026-12-22T00:53:39.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "https://www.hankyung.com/article/2026122246366",
-    "category": "economy",
-    "source": "한국경제 증권",
-    "title": "\"바이오톡스텍, 3분기 흑자전환…주주보호 과제\"-독립리서치R",
-    "link": "https://www.hankyung.com/article/2026122246366",
-    "summary": "",
-    "pubDate": "2026-12-22T00:51:33.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000078",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "한국기술거래사회, 전문 거래사DB 구축 박차",
-    "link": "https://www.etnews.com/20261222000078",
-    "summary": "한국기술거래사회(회장 김호원)가 잇딴 공식 행사를 통해 현재 활동중인 전문 기술거래사 데이터베이스(DB)를 구축, 활용하는데 박차를 가하고 나섰다. 기술거래회는 지난 11일 서울 코엑스에서 개최된 '2026 코리아 테크 페스티벌' 부대행사로 '전문 기술거래사 DB 구축 방안 설명회'를…",
-    "pubDate": "2026-12-22T00:49:23.000Z",
-    "collectedAt": "2026-12-22T06:09:35.161Z"
-  },
-  {
-    "id": "20261222000074",
-    "category": "economy",
-    "source": "전자신문 경제",
-    "title": "유진투자증권·서울IR, 비상장기업 투자설명회 정례화…매월 유망기업 발굴",
-    "link": "https://www.etnews.com/20261222000074",
-    "summary": "유진투자증권과 서울IR네트워크(서울IR)이 유망 비상장기업을 발굴하고 투자 유치를 지원하기 위해 매월 기업설명회(IR)를 개최한다. 양사는 지난 17일 서울 여의도 유진투자증권 본사에서 첫 '비상장 투자동향 및 유망기업 설명회'를 공동 개최했다고 22일 밝혔다. 설명회는 국내 비상장기업…",
-    "pubDate": "2026-12-22T00:47:44.000Z",
     "collectedAt": "2026-12-22T06:09:35.161Z"
   }
 ]
